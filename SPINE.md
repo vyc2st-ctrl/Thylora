@@ -1,9 +1,9 @@
 # THYLORA HEAD - SPINE FORWARD
-**Checked in:** 2026-11-28 19:55 UTC · **Supabase connector health:** NOT_CHECKED_BY_THIS_WORKFLOW — This GitHub report job does not measure the Supabase connector service health. · **GitHub Actions backend read:** READ_OK — 76 departments; aggregate count only, no department rows read
+**Checked in:** 2026-11-29 07:11 UTC · **Supabase connector health:** NOT_CHECKED_BY_THIS_WORKFLOW — This GitHub report job does not measure the Supabase connector service health. · **GitHub Actions backend read:** READ_OK — 76 departments; aggregate count only, no department rows read
 
 ## Where we left off
-`a82d31a` on `main` · 2026-11-28T18:58:38Z  
-Root House worker: leads 2026-11-28
+`e89e111` on `main` · 2026-11-28T19:55:21Z  
+Spine Forward check-in 2026-11-28T19:55Z
 
 
 ## Data source boundary
