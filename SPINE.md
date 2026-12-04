@@ -1,9 +1,9 @@
 # THYLORA HEAD - SPINE FORWARD
-**Checked in:** 2026-12-04 07:49 UTC · **Supabase connector health:** NOT_CHECKED_BY_THIS_WORKFLOW — This GitHub report job does not measure the Supabase connector service health. · **GitHub Actions backend read:** READ_OK — 76 departments; aggregate count only, no department rows read
+**Checked in:** 2026-12-04 18:33 UTC · **Supabase connector health:** NOT_CHECKED_BY_THIS_WORKFLOW — This GitHub report job does not measure the Supabase connector service health. · **GitHub Actions backend read:** READ_OK — 76 departments; aggregate count only, no department rows read
 
 ## Where we left off
-`251892e` on `main` · 2026-12-03T13:32:13Z  
-Root House worker: leads 2026-12-03
+`3488e4a` on `main` · 2026-12-04T13:33:10-05:00  
+Merge pull request #11 from vyc2st-ctrl/claude/code-gate-v1-20261204
 
 
 ## Data source boundary
@@ -47,7 +47,7 @@ Research worker last ran 2026-12-03T13:32:13.792Z · 0 leads · 0 provider error
 | revenue recorded | 0 |
 | payouts recorded | 0 |
 | images queued | 1 |
-| commits last 7 days | 16 |
+| commits last 7 days | 18 |
 | days since last commit | 0 |
 
 ## All lanes
