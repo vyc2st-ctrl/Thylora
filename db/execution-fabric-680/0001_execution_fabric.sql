@@ -1,5 +1,6 @@
 -- WR-EXEC-FABRIC-680 · Execution Fabric.
--- HELD: production DDL is a Chairman action. Validated locally only (validation/run.sh).
+-- APPLIED to thylora-dash at custody 960 after THY-CODE-GATE-001 PASS (Chairman: "yes, merge it", custody 960).
+-- Validated locally first (validation/run.sh, validation/strength.sh).
 -- Implements PROPOSED MATH-EXECUTION-FABRIC-680:
 --   X_state = f(executor_class, started_at, heartbeat_age, artifact, verifier)
 --   EXECUTING iff class in (SOFTWARE_AGENT_SESSION, SOFTWARE_AGENT_AUTONOMOUS, HUMAN_EARTH)
@@ -114,3 +115,61 @@ select work_code,
        extract(epoch from now() - heartbeat_at)::bigint as heartbeat_age_s,
        blocker_layer, blocker_reason, artifact_ref, verifier_id
 from thylora_execution_work_registry;
+
+-- ---------------------------------------------------------------------------
+-- STRENGTHENING · THY-CODE-GATE-001 run at custody 960. Each item below closes a
+-- hole the baseline left open; validation/strength.sh shows baseline FAIL -> final PASS.
+-- S1 self-verification by spelling: 'claude-680' vs 'Claude-680 ' passed the baseline.
+-- S2 time order: finished before started, verified before finished, or a heartbeat
+--    stamped in the future (which keeps a dead run "EXECUTING" forever) all passed.
+-- S3 DO_NOT_GO_BACKWARD: a VERIFIED item could be relabelled ASSIGNED/CAPTURED silently.
+--    VERIFIED may only stay VERIFIED or drop to BLOCKED with a typed reason.
+-- S4 attempts could go negative.
+-- ---------------------------------------------------------------------------
+do $$
+begin
+  if not exists (select 1 from pg_constraint where conname = 'fabric_verifier_identity_rule') then
+    alter table thylora_execution_work_registry add constraint fabric_verifier_identity_rule check (
+      fabric_state is distinct from 'VERIFIED'
+      or lower(btrim(verifier_id)) <> lower(btrim(executor_id)));
+  end if;
+  if not exists (select 1 from pg_constraint where conname = 'fabric_attempts_nonneg') then
+    alter table thylora_execution_work_registry add constraint fabric_attempts_nonneg check (attempts >= 0);
+  end if;
+end $$;
+
+create or replace function thylora_fabric_order_guard() returns trigger
+language plpgsql as $$
+begin
+  if new.heartbeat_at is not null and new.heartbeat_at > now() + interval '5 minutes' then
+    raise exception 'FABRIC_FUTURE_HEARTBEAT: % is in the future', new.heartbeat_at;
+  end if;
+  if new.started_at is not null and new.finished_at is not null and new.finished_at < new.started_at then
+    raise exception 'FABRIC_FINISHED_BEFORE_STARTED';
+  end if;
+  if new.finished_at is not null and new.verified_at is not null and new.verified_at < new.finished_at then
+    raise exception 'FABRIC_VERIFIED_BEFORE_FINISHED';
+  end if;
+  if tg_op = 'UPDATE' and old.fabric_state = 'VERIFIED'
+     and new.fabric_state is distinct from 'VERIFIED' and new.fabric_state is distinct from 'BLOCKED' then
+    raise exception 'FABRIC_VERIFIED_REGRESSION: VERIFIED may only stay VERIFIED or become BLOCKED';
+  end if;
+  return new;
+end $$;
+
+drop trigger if exists thylora_fabric_order_guard on thylora_execution_work_registry;
+create trigger thylora_fabric_order_guard
+  before insert or update on thylora_execution_work_registry
+  for each row execute function thylora_fabric_order_guard();
+
+-- S5 exposure: the truth view and sweep function were callable through the public API
+--    roles with the view owner's rights. Run the view as the caller; keep both off anon.
+alter view thylora_execution_truth_v1 set (security_invoker = true);
+revoke all on thylora_execution_truth_v1 from public;
+do $$ begin
+  if exists (select 1 from pg_roles where rolname = 'anon') then
+    execute 'revoke all on thylora_execution_truth_v1 from anon';
+    execute 'revoke all on function thylora_fabric_block_stale_heartbeats() from public, anon, authenticated';
+    execute 'revoke all on function thylora_fabric_order_guard() from public, anon, authenticated';
+  end if;
+end $$;

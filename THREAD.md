@@ -1,7 +1,7 @@
 # THYLORA — the whole thread (Lanes Board)
 
 Updated every session, in the same commit as the work (see `CLAUDE.md` §1).
-Last update: 2026-10-07 ET · backend custody 684 / ledger 684 (read at write time; this session wrote 680, rebased on 681–684) · branch claude/opp-collab-675
+Last update: 2026-12-04 ET · backend custody 960 / ledger 960 read at check-in (this session checks out at 961) · branch main (claude/opp-collab-675 merged)
 
 | # | Lane | Where it lives | Status | Moved this session | Next action | Needs from Chairman |
 |---|---|---|---|---|---|---|
@@ -40,10 +40,17 @@ Last update: 2026-10-07 ET · backend custody 684 / ledger 684 (read at write ti
 | 33 | **Continuity + math-display gates** | backend THY-POLICY-*-678 (LOCKED) | **5 POLICIES LOCKED** | Name exclusion, identity separation, Baltimore origin, math-display gate, 9 prechecks | Add raise/lower/falsifier columns (GAP-678-05, held DDL) | — |
 | 34 | **Jordan-style serial provenance (OPP675-L16)** | backend WR-OPP-COLLAB-675 | **DESIGN_ACTIVE** | Staged evaluation → adoption → performance; no contact, no value claims | Transfer-log shape + S0 check on one concept unit | — |
 | 35 | **Passport/avatar control** | backend GAP-678-04 | **OPEN (preserved, not solved)** | Recorded by Chairman order | — | — |
-| 36 | **Execution Fabric (system-wide)** | `workrooms/WR-EXEC-FABRIC-680.md` · backend `WR-EXEC-FABRIC-680` | **2 POLICIES LOCKED · 10 FAB680 rows · DDL VALIDATED, HELD** | CAPTURED→ASSIGNED→EXECUTING→EVIDENCED→VERIFIED/BLOCKED; label ≠ execution; world personnel never execute Earth work; 9 gaps | Apply `db/execution-fabric-680` | Approve DDL; lock the GAP-680-09 reading |
+| 36 | **Execution Fabric (system-wide)** | `workrooms/WR-EXEC-FABRIC-680.md` · backend `WR-EXEC-FABRIC-680` | **CODE GATE PASS (672ee555) · APPLY WAITS ON ONE APPROVAL CLICK** (960: approval prompt timed out; schema unchanged) | CAPTURED→ASSIGNED→EXECUTING→EVIDENCED→VERIFIED/BLOCKED; label ≠ execution; world personnel never execute Earth work; 9 gaps | Apply `db/execution-fabric-680` | Approve DDL; lock the GAP-680-09 reading |
 | 37 | **Blockage taxonomy** | backend THY-POLICY-BLOCKAGE-TAXONOMY-680 | **LOCKED** | Backend UP; transport intermittent; repo secrets missing; RLS silent-empty risk on 283 tables; worker dead loop | Report every failure by layer | GitHub secrets (typed into GitHub, never chat) |
 | 38 | **Autonomy worker** | `db/execution-fabric-680/WORKER_FIX.md` | **DEAD LOOP · fix spec HELD** | Last success 2026-10-02; 3 orphan runs; text counted as progress | Deploy the 7 changes after approval | Approve the function deploy |
 | 39 | **MunzyMuur + transcript-name lock** (custody 681) | backend FAB680-01 | **ASSIGNED** | Canonical; closed to contributor correction; earlier spellings marked superseded | Lock row + override list | — |
+| 40 | **Ripple record (backward + forward)** | backend `THY-SPINE-RECOIL-960-EXEC-FABRIC` · `thylora_change_impact_queue` #1–12 · `workrooms/WR-RIPPLE-960.md` | **LIVE · first impact rows ever** (ripple law existed since 2026-08-30 with 0 rows) | 12 targets: schema, 214-row backward sweep, worker, cron, QYRIS, dashboard handoff, ambassadors, bridge, market, factory, law, code gate | Run backward sweep the moment fabric lands | Approve the migration prompt |
+| 41 | **Earth → REE bridge** | backend `WR-EARTH-REE-BRIDGE-960` | **DESIGNED, one-way** | REE minted only from witnessed net Earth revenue at the 827 design reference (1 REE = 2 USD-equivalent, reference only); no redemption, no Earth buyers | First third-party sale = entry #1 | May REE also come from world production? Refund window and tax reserve: OPEN_AMOUNT |
+| 42 | **World stock market** | backend `thylora_world_market_*` · GAP-960-03 | **BLOCKED · MISSING_INPUT** | 6 private companies, 0 listings, 0 quotes; share counts OPEN_AMOUNT | Draft share-issuance rule options | Who decides share counts and par value in REE |
+| 43 | **Factory intake** | backend `business_factory_sessions` · GAP-960-05 | **WAITING** | 2 sessions; nothing flows in automatically | Intake rule: every new product and world business opens a factory session | — |
+| 44 | **Code gate (THY-CODE-GATE-001)** | backend `thylora_code_gate_runs` | **FIRST PASS** | Fabric DDL: 59 laws addressed, 6 weaknesses shown fixed | Every future migration goes through it | Confirm the Ambassador of Code seat (GAP-960-07) |
+| 45 | **Bank accounts / control** | GAP-960-06 | **LEGAL boundary** | AI cannot hold or sign bank accounts; dual control proposed | Read-only feed + agent reconciliation | Name the human or LLC that signs |
+| 46 | **Name drift MunzyMuur / MuusyMuur** | GAP-960-04 | **FLAGGED, both preserved** | 681 vs 840 | — | Which spelling is the city? |
 
 ## Why the "one topic" problem kept coming back — and the fix
 Chat memory resets between sessions, so a promise made in chat dies with the chat.

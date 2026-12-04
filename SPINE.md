@@ -1,9 +1,9 @@
 # THYLORA HEAD - SPINE FORWARD
-**Checked in:** 2026-12-04 18:33 UTC · **Supabase connector health:** NOT_CHECKED_BY_THIS_WORKFLOW — This GitHub report job does not measure the Supabase connector service health. · **GitHub Actions backend read:** READ_OK — 76 departments; aggregate count only, no department rows read
+**Checked in:** 2026-12-04 18:47 UTC · **Supabase connector health:** NOT_CHECKED_BY_THIS_WORKFLOW — This GitHub report job does not measure the Supabase connector service health. · **GitHub Actions backend read:** READ_ERROR — Aggregate-only Supabase gate failed: fetch failed
 
 ## Where we left off
-`3488e4a` on `main` · 2026-12-04T13:33:10-05:00  
-Merge pull request #11 from vyc2st-ctrl/claude/code-gate-v1-20261204
+`76946e6` on `main` · 2026-12-04T18:36:41+00:00  
+Merge claude/opp-collab-675 into main (Chairman: 'yes, merge it absolutely merge it', custody 960)
 
 
 ## Data source boundary
@@ -30,8 +30,8 @@ Research worker last ran 2026-12-03T13:32:13.792Z · 0 leads · 0 provider error
 ## Mathematics
 | Measure | Value |
 |---|---|
-| lanes total | 24 |
-| lanes waiting on chairman | 18 |
+| lanes total | 46 |
+| lanes waiting on chairman | 33 |
 | family seats named | 0 / 30 |
 | family percent named | 0 |
 | open research tasks | 30 |
@@ -47,7 +47,7 @@ Research worker last ran 2026-12-03T13:32:13.792Z · 0 leads · 0 provider error
 | revenue recorded | 0 |
 | payouts recorded | 0 |
 | images queued | 1 |
-| commits last 7 days | 18 |
+| commits last 7 days | 20 |
 | days since last commit | 0 |
 
 ## All lanes
@@ -77,6 +77,28 @@ Research worker last ran 2026-12-03T13:32:13.792Z · 0 leads · 0 provider error
 | 23 | Ma Sweet (great-grandmother, came out of Canada) | FAMILY_TOLD · photo received | Census + Tennessee death-certificate tests once side and name are known | Kid Wright's mother or Hester Harris's? Her given name? |
 | 24 | Thread sync | POSTED | Every thread reads the bus first | — |
 | 16 | Dashboard | Not this repo | — | — |
+| 25 | Opportunity & Collaboration Department (15 lanes L01–L15) | DESIGN_ACTIVE · 15 lane cards in backend | L01 internal dry-run packet; L03 packet templates; L10 hotel checklist | Which rail is canonical for off-storefront orders; release of one offer when ready |
+| 26 | Rail-independent orders + Cash App | DDL VALIDATED locally, HELD | Read the account's merchant category code (MCC); apply DDL only after Chairman approval | Approve DDL; choose the canonical rail |
+| 27 | Medical-practice systems (L11) | BLOCKED: MISSING_INPUT | Capture his words, then build the 10-stage map | The journey in his own words |
+| 28 | Expansion 676 (17 lanes + 2 recovered) | ALL 17 MOVED · evidence key move_677 | Per-lane next action in the workroom file | See blockers column there |
+| 29 | Family accounts (Loochy) | Chairman account OPEN (pending review, 0) · child accounts BLOCKED | Apply DDL; open child accounts as pending review | IDENTITY/RIGHTS: written consent from each child's parent · LEGAL: Loochy counsel review |
+| 30 | Veyra ↔ REE | Option A recommended | Chairman lock | — |
+| 31 | THE NIGHTSTEP vessel | CANON RECOVERED · 15-row test matrix | NS-001 build sheet | — |
+| 32 | Investigation 001 (Mexica/Aztec), Baltimore Office | 8-PAGE PACKET + 21-ROW CRITIQUE | Opening v2 with the 4 fixes; ingest Exhibit 001 | Exhibit 001 source (which museum, exact caption) |
+| 33 | Continuity + math-display gates | 5 POLICIES LOCKED | Add raise/lower/falsifier columns (GAP-678-05, held DDL) | — |
+| 34 | Jordan-style serial provenance (OPP675-L16) | DESIGN_ACTIVE | Transfer-log shape + S0 check on one concept unit | — |
+| 35 | Passport/avatar control | OPEN (preserved, not solved) | — | — |
+| 36 | Execution Fabric (system-wide) | CODE GATE PASS (672ee555) · APPLY WAITS ON ONE APPROVAL CLICK (960: approval prompt timed out; schema unchanged) | Apply `db/execution-fabric-680` | Approve DDL; lock the GAP-680-09 reading |
+| 37 | Blockage taxonomy | LOCKED | Report every failure by layer | GitHub secrets (typed into GitHub, never chat) |
+| 38 | Autonomy worker | DEAD LOOP · fix spec HELD | Deploy the 7 changes after approval | Approve the function deploy |
+| 39 | MunzyMuur + transcript-name lock (custody 681) | ASSIGNED | Lock row + override list | — |
+| 40 | Ripple record (backward + forward) | LIVE · first impact rows ever (ripple law existed since 2026-08-30 with 0 rows) | Run backward sweep the moment fabric lands | Approve the migration prompt |
+| 41 | Earth → REE bridge | DESIGNED, one-way | First third-party sale = entry #1 | May REE also come from world production? Refund window and tax reserve: OPEN_AMOUNT |
+| 42 | World stock market | BLOCKED · MISSING_INPUT | Draft share-issuance rule options | Who decides share counts and par value in REE |
+| 43 | Factory intake | WAITING | Intake rule: every new product and world business opens a factory session | — |
+| 44 | Code gate (THY-CODE-GATE-001) | FIRST PASS | Every future migration goes through it | Confirm the Ambassador of Code seat (GAP-960-07) |
+| 45 | Bank accounts / control | LEGAL boundary | Read-only feed + agent reconciliation | Name the human or LLC that signs |
+| 46 | Name drift MunzyMuur / MuusyMuur | FLAGGED, both preserved | — | Which spelling is the city? |
 
 ## The world
 **Companies**
