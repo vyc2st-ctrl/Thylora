@@ -1,9 +1,9 @@
 # THYLORA HEAD - SPINE FORWARD
-**Checked in:** 2026-12-04 18:47 UTC · **Supabase connector health:** NOT_CHECKED_BY_THIS_WORKFLOW — This GitHub report job does not measure the Supabase connector service health. · **GitHub Actions backend read:** READ_OK — 76 departments; aggregate count only, no department rows read
+**Checked in:** 2026-12-04 20:42 UTC · **Supabase connector health:** NOT_CHECKED_BY_THIS_WORKFLOW — This GitHub report job does not measure the Supabase connector service health. · **GitHub Actions backend read:** READ_OK — 76 departments; aggregate count only, no department rows read
 
 ## Where we left off
-`e83411e` on `main` · 2026-12-04T18:47:08Z  
-Custody 960: merge 675 branch, code-gate PASS on strengthened execution fabric, ripple record mirror, lanes 40-46
+`2715095` on `main` · 2026-12-04T19:44:20Z  
+Root House worker: leads 2026-12-04
 
 
 ## Data source boundary
@@ -25,7 +25,7 @@ Custody 960: merge 675 branch, code-gate PASS on strengthened execution fabric, 
 | Rosa Delgado-Pryor | enslavement era | STANDING BY | — |
 | Pip | runner | STANDING BY | — |
 
-Research worker last ran 2026-12-03T13:32:13.792Z · 0 leads · 0 provider errors.
+Research worker last ran 2026-12-04T19:44:20.200Z · 0 leads · 0 provider errors.
 
 ## Mathematics
 | Measure | Value |
@@ -47,7 +47,7 @@ Research worker last ran 2026-12-03T13:32:13.792Z · 0 leads · 0 provider error
 | revenue recorded | 0 |
 | payouts recorded | 0 |
 | images queued | 1 |
-| commits last 7 days | 21 |
+| commits last 7 days | 22 |
 | days since last commit | 0 |
 
 ## All lanes
