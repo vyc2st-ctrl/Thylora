@@ -1,9 +1,9 @@
 # THYLORA HEAD - SPINE FORWARD
-**Checked in:** 2026-12-04 20:42 UTC · **Supabase connector health:** NOT_CHECKED_BY_THIS_WORKFLOW — This GitHub report job does not measure the Supabase connector service health. · **GitHub Actions backend read:** READ_OK — 76 departments; aggregate count only, no department rows read
+**Checked in:** 2026-12-04 21:12 UTC · **Supabase connector health:** NOT_CHECKED_BY_THIS_WORKFLOW — This GitHub report job does not measure the Supabase connector service health. · **GitHub Actions backend read:** READ_OK — 76 departments; aggregate count only, no department rows read
 
 ## Where we left off
-`2715095` on `main` · 2026-12-04T19:44:20Z  
-Root House worker: leads 2026-12-04
+`f6b4faa` on `main` · 2026-12-04T16:12:21-05:00  
+The Carry — Stage-1 (The NiteStep) + Stage-2 (P1 records) staged for the backend carry, under the Shared-Floor Gate (2026-12-04)
 
 
 ## Data source boundary
@@ -47,7 +47,7 @@ Research worker last ran 2026-12-04T19:44:20.200Z · 0 leads · 0 provider error
 | revenue recorded | 0 |
 | payouts recorded | 0 |
 | images queued | 1 |
-| commits last 7 days | 22 |
+| commits last 7 days | 23 |
 | days since last commit | 0 |
 
 ## All lanes
