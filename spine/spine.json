@@ -1,10 +1,10 @@
 {
   "header": "THYLORA HEAD - SPINE FORWARD",
-  "checked_in_at": "2026-12-05T21:13:33.621Z",
+  "checked_in_at": "2026-12-05T21:13:48.173Z",
   "left_off": {
-    "commit": "234a81c",
-    "message": "Spine Forward check-in 2026-12-05T20:21Z",
-    "at": "2026-12-05T20:21:28+00:00",
+    "commit": "318a4e5",
+    "message": "Custody 968: fabric applied + backward sweep, Ambassador of Code seat, decisions mirrored as lanes 47-56",
+    "at": "2026-12-05T21:13:34Z",
     "branch": "main"
   },
   "data_source_boundary": {
@@ -39,7 +39,7 @@
     "revenue_recorded": 0,
     "payouts_recorded": 0,
     "images_queued": 1,
-    "commits_last_7_days": 24,
+    "commits_last_7_days": 25,
     "days_since_last_commit": 0
   },
   "working": [
