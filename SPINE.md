@@ -1,9 +1,9 @@
 # THYLORA HEAD - SPINE FORWARD
-**Checked in:** 2026-12-05 21:13 UTC · **Supabase connector health:** NOT_CHECKED_BY_THIS_WORKFLOW — This GitHub report job does not measure the Supabase connector service health. · **GitHub Actions backend read:** READ_OK — 76 departments; aggregate count only, no department rows read
+**Checked in:** 2026-12-05 21:21 UTC · **Supabase connector health:** NOT_CHECKED_BY_THIS_WORKFLOW — This GitHub report job does not measure the Supabase connector service health. · **GitHub Actions backend read:** READ_OK — 76 departments; aggregate count only, no department rows read
 
 ## Where we left off
-`318a4e5` on `main` · 2026-12-05T21:13:34Z  
-Custody 968: fabric applied + backward sweep, Ambassador of Code seat, decisions mirrored as lanes 47-56
+`4000dfe` on `main` · 2026-12-05T21:13:48+00:00  
+Spine Forward check-in 2026-12-05T21:13Z
 
 
 ## Data source boundary
@@ -31,7 +31,7 @@ Research worker last ran 2026-12-05T19:20:33.366Z · 0 leads · 0 provider error
 | Measure | Value |
 |---|---|
 | lanes total | 56 |
-| lanes waiting on chairman | 35 |
+| lanes waiting on chairman | 36 |
 | family seats named | 0 / 30 |
 | family percent named | 0 |
 | open research tasks | 30 |
@@ -47,7 +47,7 @@ Research worker last ran 2026-12-05T19:20:33.366Z · 0 leads · 0 provider error
 | revenue recorded | 0 |
 | payouts recorded | 0 |
 | images queued | 1 |
-| commits last 7 days | 25 |
+| commits last 7 days | 26 |
 | days since last commit | 0 |
 
 ## All lanes
@@ -107,7 +107,7 @@ Research worker last ran 2026-12-05T19:20:33.366Z · 0 leads · 0 provider error
 | 52 | Bet-slip announcer booth | DESIGNED | Choose feed | — |
 | 53 | Maker serial + story | DESIGNED | First product | — |
 | 54 | Dashboard room with team | HANDED TO MUUSY | Muusy builds room | — |
-| 55 | Agents work while Chairman is away | NOT RUNNING | Deploy worker fix next session | — |
+| 55 | Agents work while Chairman is away | RUNNING (partial) | Still open: type the 469 WAITING_EXTERNAL blockers, retries 2/6/18 min, idle-receipt volume in job 5 (worker v114 owned by other threads) | 970 |
 | 56 | Warehouse | NOT READY (0 zones) | Build zones from factory/store products | — |
 
 ## The world

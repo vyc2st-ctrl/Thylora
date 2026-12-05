@@ -1,7 +1,7 @@
 # THYLORA — the whole thread (Lanes Board)
 
 Updated every session, in the same commit as the work (see `CLAUDE.md` §1).
-Last update: 2026-12-05 ET · backend custody 967 / ledger 967 read at check-in; Chairman turn captured at 968; this session checks out at 969 · branch main
+Last update: 2026-12-05 ET · backend custody 970 / ledger 970 read at check-in (Chairman turn 970 "deploy the worker fix"); this session checks out at 971 · branch main
 
 | # | Lane | Where it lives | Status | Moved this session | Next action | Needs from Chairman |
 |---|---|---|---|---|---|---|
@@ -59,7 +59,7 @@ Last update: 2026-12-05 ET · backend custody 967 / ledger 967 read at check-in;
 | 52 | **Bet-slip announcer booth** | backend WR-BETSLIP-BOOTH-968 | **DESIGNED** | We never take bets; licensed score feed | Choose feed | — |
 | 53 | **Maker serial + story** | backend WR-MAKER-SERIAL-968 | **DESIGNED** | Every piece serialized, maker meets buyer | First product | — |
 | 54 | **Dashboard room with team** | handoff THY-HANDOFF-968-CLAUDE-TO-MUUSY-DASHBOARD-ROOM | **HANDED TO MUUSY** | Chairman assigned Muusy | Muusy builds room | — |
-| 55 | **Agents work while Chairman is away** | GAP-968-06 · `db/execution-fabric-680/WORKER_FIX.md` | **NOT RUNNING** | Fabric live, so worker fix is unblocked | Deploy worker fix next session | — |
+| 55 | **Agents work while Chairman is away** | GAP-968-06 · `db/autonomy-fabric-970/` · code gate 81f43191 | **RUNNING (partial)** | Deployed 970: cron job 10 every 5 min makes an hourly proven-state report and a separate verifier checks its SHA-256 on a later tick; first report FAB-AUTO-REPORT-20261205-21 VERIFIED; last success moved 2026-11-10 → 2026-12-05 21:20Z; evidence is append-only | Still open: type the 469 WAITING_EXTERNAL blockers, retries 2/6/18 min, idle-receipt volume in job 5 (worker v114 owned by other threads) | 970 |
 | 56 | **Warehouse** | backend `warehouse_zones` | **NOT READY (0 zones)** | Checked | Build zones from factory/store products | — |
 
 ## Why the "one topic" problem kept coming back — and the fix

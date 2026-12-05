@@ -1,10 +1,10 @@
 {
   "header": "THYLORA HEAD - SPINE FORWARD",
-  "checked_in_at": "2026-12-05T21:13:48.173Z",
+  "checked_in_at": "2026-12-05T21:21:43.719Z",
   "left_off": {
-    "commit": "318a4e5",
-    "message": "Custody 968: fabric applied + backward sweep, Ambassador of Code seat, decisions mirrored as lanes 47-56",
-    "at": "2026-12-05T21:13:34Z",
+    "commit": "4000dfe",
+    "message": "Spine Forward check-in 2026-12-05T21:13Z",
+    "at": "2026-12-05T21:13:48+00:00",
     "branch": "main"
   },
   "data_source_boundary": {
@@ -23,7 +23,7 @@
   },
   "mathematics": {
     "lanes_total": 56,
-    "lanes_waiting_on_chairman": 35,
+    "lanes_waiting_on_chairman": 36,
     "family_seats_named": "0 / 30",
     "family_percent_named": 0,
     "open_research_tasks": 30,
@@ -39,7 +39,7 @@
     "revenue_recorded": 0,
     "payouts_recorded": 0,
     "images_queued": 1,
-    "commits_last_7_days": 25,
+    "commits_last_7_days": 26,
     "days_since_last_commit": 0
   },
   "working": [
@@ -609,11 +609,11 @@
     {
       "n": 55,
       "lane": "Agents work while Chairman is away",
-      "where": "GAP-968-06 · `db/execution-fabric-680/WORKER_FIX.md`",
-      "status": "NOT RUNNING",
-      "moved": "Fabric live, so worker fix is unblocked",
-      "next": "Deploy worker fix next session",
-      "needs": "—"
+      "where": "GAP-968-06 · `db/autonomy-fabric-970/` · code gate 81f43191",
+      "status": "RUNNING (partial)",
+      "moved": "Deployed 970: cron job 10 every 5 min makes an hourly proven-state report and a separate verifier checks its SHA-256 on a later tick; first report FAB-AUTO-REPORT-20261205-21 VERIFIED; last success moved 2026-11-10 → 2026-12-05 21:20Z; evidence is append-only",
+      "next": "Still open: type the 469 WAITING_EXTERNAL blockers, retries 2/6/18 min, idle-receipt volume in job 5 (worker v114 owned by other threads)",
+      "needs": "970"
     },
     {
       "n": 56,
