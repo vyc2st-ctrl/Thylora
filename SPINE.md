@@ -1,9 +1,9 @@
 # THYLORA HEAD - SPINE FORWARD
-**Checked in:** 2026-12-05 20:21 UTC · **Supabase connector health:** NOT_CHECKED_BY_THIS_WORKFLOW — This GitHub report job does not measure the Supabase connector service health. · **GitHub Actions backend read:** READ_OK — 76 departments; aggregate count only, no department rows read
+**Checked in:** 2026-12-05 21:13 UTC · **Supabase connector health:** NOT_CHECKED_BY_THIS_WORKFLOW — This GitHub report job does not measure the Supabase connector service health. · **GitHub Actions backend read:** READ_OK — 76 departments; aggregate count only, no department rows read
 
 ## Where we left off
-`eb18a9b` on `main` · 2026-12-05T19:20:33Z  
-Root House worker: leads 2026-12-05
+`234a81c` on `main` · 2026-12-05T20:21:28+00:00  
+Spine Forward check-in 2026-12-05T20:21Z
 
 
 ## Data source boundary
@@ -30,8 +30,8 @@ Research worker last ran 2026-12-05T19:20:33.366Z · 0 leads · 0 provider error
 ## Mathematics
 | Measure | Value |
 |---|---|
-| lanes total | 46 |
-| lanes waiting on chairman | 33 |
+| lanes total | 56 |
+| lanes waiting on chairman | 35 |
 | family seats named | 0 / 30 |
 | family percent named | 0 |
 | open research tasks | 30 |
@@ -47,7 +47,7 @@ Research worker last ran 2026-12-05T19:20:33.366Z · 0 leads · 0 provider error
 | revenue recorded | 0 |
 | payouts recorded | 0 |
 | images queued | 1 |
-| commits last 7 days | 23 |
+| commits last 7 days | 24 |
 | days since last commit | 0 |
 
 ## All lanes
@@ -88,7 +88,7 @@ Research worker last ran 2026-12-05T19:20:33.366Z · 0 leads · 0 provider error
 | 33 | Continuity + math-display gates | 5 POLICIES LOCKED | Add raise/lower/falsifier columns (GAP-678-05, held DDL) | — |
 | 34 | Jordan-style serial provenance (OPP675-L16) | DESIGN_ACTIVE | Transfer-log shape + S0 check on one concept unit | — |
 | 35 | Passport/avatar control | OPEN (preserved, not solved) | — | — |
-| 36 | Execution Fabric (system-wide) | CODE GATE PASS (672ee555) · APPLY WAITS ON ONE APPROVAL CLICK (960: approval prompt timed out; schema unchanged) | Apply `db/execution-fabric-680` | Approve DDL; lock the GAP-680-09 reading |
+| 36 | Execution Fabric (system-wide) | APPLIED 968 (Chairman approved) · backward sweep done: 237 items → 204 CAPTURED, 20 BLOCKED, 9 ASSIGNED, 4 refused; 96 ACTIVE labels unproven | Apply `db/execution-fabric-680` | Approve DDL; lock the GAP-680-09 reading |
 | 37 | Blockage taxonomy | LOCKED | Report every failure by layer | GitHub secrets (typed into GitHub, never chat) |
 | 38 | Autonomy worker | DEAD LOOP · fix spec HELD | Deploy the 7 changes after approval | Approve the function deploy |
 | 39 | MunzyMuur + transcript-name lock (custody 681) | ASSIGNED | Lock row + override list | — |
@@ -98,7 +98,17 @@ Research worker last ran 2026-12-05T19:20:33.366Z · 0 leads · 0 provider error
 | 43 | Factory intake | WAITING | Intake rule: every new product and world business opens a factory session | — |
 | 44 | Code gate (THY-CODE-GATE-001) | FIRST PASS | Every future migration goes through it | Confirm the Ambassador of Code seat (GAP-960-07) |
 | 45 | Bank accounts / control | LEGAL boundary | Read-only feed + agent reconciliation | Name the human or LLC that signs |
-| 46 | Name drift MunzyMuur / MuusyMuur | FLAGGED, both preserved | — | Which spelling is the city? |
+| 46 | Name drift MunzyMuur / MuusyMuur | DECIDED 968: keep both as generations (Z = newer) | — | Which spelling is the city? |
+| 47 | Ambassador of Code seat | SEATED 968 | World name: naming desk | — |
+| 48 | Family name lock | EXTENDED 968 | Wire gate into every reply path | — |
+| 49 | Trust → holding LLC → operating LLCs | DESIGNED | Form holding LLC, EIN, account | 🔴 Name estate attorney + CPA |
+| 50 | REE from world output + national currencies | LOCKED policy · values OPEN | Atlas nations → reserve baskets | — |
+| 51 | Certification + warning marks | DESIGNED | Naming desk | 🔴 Pick names |
+| 52 | Bet-slip announcer booth | DESIGNED | Choose feed | — |
+| 53 | Maker serial + story | DESIGNED | First product | — |
+| 54 | Dashboard room with team | HANDED TO MUUSY | Muusy builds room | — |
+| 55 | Agents work while Chairman is away | NOT RUNNING | Deploy worker fix next session | — |
+| 56 | Warehouse | NOT READY (0 zones) | Build zones from factory/store products | — |
 
 ## The world
 **Companies**

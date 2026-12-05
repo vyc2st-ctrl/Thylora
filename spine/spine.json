@@ -1,10 +1,10 @@
 {
   "header": "THYLORA HEAD - SPINE FORWARD",
-  "checked_in_at": "2026-12-05T20:21:27.914Z",
+  "checked_in_at": "2026-12-05T21:13:33.621Z",
   "left_off": {
-    "commit": "eb18a9b",
-    "message": "Root House worker: leads 2026-12-05",
-    "at": "2026-12-05T19:20:33Z",
+    "commit": "234a81c",
+    "message": "Spine Forward check-in 2026-12-05T20:21Z",
+    "at": "2026-12-05T20:21:28+00:00",
     "branch": "main"
   },
   "data_source_boundary": {
@@ -22,8 +22,8 @@
     "detail": "76 departments; aggregate count only, no department rows read"
   },
   "mathematics": {
-    "lanes_total": 46,
-    "lanes_waiting_on_chairman": 33,
+    "lanes_total": 56,
+    "lanes_waiting_on_chairman": 35,
     "family_seats_named": "0 / 30",
     "family_percent_named": 0,
     "open_research_tasks": 30,
@@ -39,7 +39,7 @@
     "revenue_recorded": 0,
     "payouts_recorded": 0,
     "images_queued": 1,
-    "commits_last_7_days": 23,
+    "commits_last_7_days": 24,
     "days_since_last_commit": 0
   },
   "working": [
@@ -439,7 +439,7 @@
       "n": 36,
       "lane": "Execution Fabric (system-wide)",
       "where": "`workrooms/WR-EXEC-FABRIC-680.md` · backend `WR-EXEC-FABRIC-680`",
-      "status": "CODE GATE PASS (672ee555) · APPLY WAITS ON ONE APPROVAL CLICK (960: approval prompt timed out; schema unchanged)",
+      "status": "APPLIED 968 (Chairman approved) · backward sweep done: 237 items → 204 CAPTURED, 20 BLOCKED, 9 ASSIGNED, 4 refused; 96 ACTIVE labels unproven",
       "moved": "CAPTURED→ASSIGNED→EXECUTING→EVIDENCED→VERIFIED/BLOCKED; label ≠ execution; world personnel never execute Earth work; 9 gaps",
       "next": "Apply `db/execution-fabric-680`",
       "needs": "Approve DDL; lock the GAP-680-09 reading"
@@ -529,10 +529,100 @@
       "n": 46,
       "lane": "Name drift MunzyMuur / MuusyMuur",
       "where": "GAP-960-04",
-      "status": "FLAGGED, both preserved",
+      "status": "DECIDED 968: keep both as generations (Z = newer)",
       "moved": "681 vs 840",
       "next": "—",
       "needs": "Which spelling is the city?"
+    },
+    {
+      "n": 47,
+      "lane": "Ambassador of Code seat",
+      "where": "backend `thylora_department_personnel` THY-AMB-CODE-001",
+      "status": "SEATED 968",
+      "moved": "Chairman authorized; enforces code gate + check-in/out",
+      "next": "World name: naming desk",
+      "needs": "—"
+    },
+    {
+      "n": 48,
+      "lane": "Family name lock",
+      "where": "backend gate THY-NAME-NORMALIZE-FAMILY-001 (names live only in backend)",
+      "status": "EXTENDED 968",
+      "moved": "Six grandchild spellings + voice variants locked",
+      "next": "Wire gate into every reply path",
+      "needs": "—"
+    },
+    {
+      "n": 49,
+      "lane": "Trust → holding LLC → operating LLCs",
+      "where": "backend WR-TRUST-BANKING-968",
+      "status": "DESIGNED",
+      "moved": "Grandchildren steward, trust owns; dual-control banking locked",
+      "next": "Form holding LLC, EIN, account",
+      "needs": "🔴 Name estate attorney + CPA"
+    },
+    {
+      "n": 50,
+      "lane": "REE from world output + national currencies",
+      "where": "backend WR-REE-SOURCES-968, policy THY-POLICY-WORLD-NATIVE-REE-968",
+      "status": "LOCKED policy · values OPEN",
+      "moved": "Two REE sources; reserve-backed nation currencies",
+      "next": "Atlas nations → reserve baskets",
+      "needs": "—"
+    },
+    {
+      "n": 51,
+      "lane": "Certification + warning marks",
+      "where": "backend WR-CERT-MARK-968",
+      "status": "DESIGNED",
+      "moved": "QR-live seal, revocable; certifier separate from seller",
+      "next": "Naming desk",
+      "needs": "🔴 Pick names"
+    },
+    {
+      "n": 52,
+      "lane": "Bet-slip announcer booth",
+      "where": "backend WR-BETSLIP-BOOTH-968",
+      "status": "DESIGNED",
+      "moved": "We never take bets; licensed score feed",
+      "next": "Choose feed",
+      "needs": "—"
+    },
+    {
+      "n": 53,
+      "lane": "Maker serial + story",
+      "where": "backend WR-MAKER-SERIAL-968",
+      "status": "DESIGNED",
+      "moved": "Every piece serialized, maker meets buyer",
+      "next": "First product",
+      "needs": "—"
+    },
+    {
+      "n": 54,
+      "lane": "Dashboard room with team",
+      "where": "handoff THY-HANDOFF-968-CLAUDE-TO-MUUSY-DASHBOARD-ROOM",
+      "status": "HANDED TO MUUSY",
+      "moved": "Chairman assigned Muusy",
+      "next": "Muusy builds room",
+      "needs": "—"
+    },
+    {
+      "n": 55,
+      "lane": "Agents work while Chairman is away",
+      "where": "GAP-968-06 · `db/execution-fabric-680/WORKER_FIX.md`",
+      "status": "NOT RUNNING",
+      "moved": "Fabric live, so worker fix is unblocked",
+      "next": "Deploy worker fix next session",
+      "needs": "—"
+    },
+    {
+      "n": 56,
+      "lane": "Warehouse",
+      "where": "backend `warehouse_zones`",
+      "status": "NOT READY (0 zones)",
+      "moved": "Checked",
+      "next": "Build zones from factory/store products",
+      "needs": "—"
     }
   ],
   "world": {

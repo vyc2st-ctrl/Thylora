@@ -1,7 +1,7 @@
 # THYLORA — the whole thread (Lanes Board)
 
 Updated every session, in the same commit as the work (see `CLAUDE.md` §1).
-Last update: 2026-12-04 ET · backend custody 960 / ledger 960 read at check-in (this session checks out at 961) · branch main (claude/opp-collab-675 merged)
+Last update: 2026-12-05 ET · backend custody 967 / ledger 967 read at check-in; Chairman turn captured at 968; this session checks out at 969 · branch main
 
 | # | Lane | Where it lives | Status | Moved this session | Next action | Needs from Chairman |
 |---|---|---|---|---|---|---|
@@ -40,7 +40,7 @@ Last update: 2026-12-04 ET · backend custody 960 / ledger 960 read at check-in 
 | 33 | **Continuity + math-display gates** | backend THY-POLICY-*-678 (LOCKED) | **5 POLICIES LOCKED** | Name exclusion, identity separation, Baltimore origin, math-display gate, 9 prechecks | Add raise/lower/falsifier columns (GAP-678-05, held DDL) | — |
 | 34 | **Jordan-style serial provenance (OPP675-L16)** | backend WR-OPP-COLLAB-675 | **DESIGN_ACTIVE** | Staged evaluation → adoption → performance; no contact, no value claims | Transfer-log shape + S0 check on one concept unit | — |
 | 35 | **Passport/avatar control** | backend GAP-678-04 | **OPEN (preserved, not solved)** | Recorded by Chairman order | — | — |
-| 36 | **Execution Fabric (system-wide)** | `workrooms/WR-EXEC-FABRIC-680.md` · backend `WR-EXEC-FABRIC-680` | **CODE GATE PASS (672ee555) · APPLY WAITS ON ONE APPROVAL CLICK** (960: approval prompt timed out; schema unchanged) | CAPTURED→ASSIGNED→EXECUTING→EVIDENCED→VERIFIED/BLOCKED; label ≠ execution; world personnel never execute Earth work; 9 gaps | Apply `db/execution-fabric-680` | Approve DDL; lock the GAP-680-09 reading |
+| 36 | **Execution Fabric (system-wide)** | `workrooms/WR-EXEC-FABRIC-680.md` · backend `WR-EXEC-FABRIC-680` | **APPLIED 968 (Chairman approved) · backward sweep done: 237 items → 204 CAPTURED, 20 BLOCKED, 9 ASSIGNED, 4 refused; 96 ACTIVE labels unproven** | CAPTURED→ASSIGNED→EXECUTING→EVIDENCED→VERIFIED/BLOCKED; label ≠ execution; world personnel never execute Earth work; 9 gaps | Apply `db/execution-fabric-680` | Approve DDL; lock the GAP-680-09 reading |
 | 37 | **Blockage taxonomy** | backend THY-POLICY-BLOCKAGE-TAXONOMY-680 | **LOCKED** | Backend UP; transport intermittent; repo secrets missing; RLS silent-empty risk on 283 tables; worker dead loop | Report every failure by layer | GitHub secrets (typed into GitHub, never chat) |
 | 38 | **Autonomy worker** | `db/execution-fabric-680/WORKER_FIX.md` | **DEAD LOOP · fix spec HELD** | Last success 2026-10-02; 3 orphan runs; text counted as progress | Deploy the 7 changes after approval | Approve the function deploy |
 | 39 | **MunzyMuur + transcript-name lock** (custody 681) | backend FAB680-01 | **ASSIGNED** | Canonical; closed to contributor correction; earlier spellings marked superseded | Lock row + override list | — |
@@ -50,7 +50,17 @@ Last update: 2026-12-04 ET · backend custody 960 / ledger 960 read at check-in 
 | 43 | **Factory intake** | backend `business_factory_sessions` · GAP-960-05 | **WAITING** | 2 sessions; nothing flows in automatically | Intake rule: every new product and world business opens a factory session | — |
 | 44 | **Code gate (THY-CODE-GATE-001)** | backend `thylora_code_gate_runs` | **FIRST PASS** | Fabric DDL: 59 laws addressed, 6 weaknesses shown fixed | Every future migration goes through it | Confirm the Ambassador of Code seat (GAP-960-07) |
 | 45 | **Bank accounts / control** | GAP-960-06 | **LEGAL boundary** | AI cannot hold or sign bank accounts; dual control proposed | Read-only feed + agent reconciliation | Name the human or LLC that signs |
-| 46 | **Name drift MunzyMuur / MuusyMuur** | GAP-960-04 | **FLAGGED, both preserved** | 681 vs 840 | — | Which spelling is the city? |
+| 46 | **Name drift MunzyMuur / MuusyMuur** | GAP-960-04 | **DECIDED 968: keep both as generations (Z = newer)** | 681 vs 840 | — | Which spelling is the city? |
+| 47 | **Ambassador of Code seat** | backend `thylora_department_personnel` THY-AMB-CODE-001 | **SEATED 968** | Chairman authorized; enforces code gate + check-in/out | World name: naming desk | — |
+| 48 | **Family name lock** | backend gate THY-NAME-NORMALIZE-FAMILY-001 (names live only in backend) | **EXTENDED 968** | Six grandchild spellings + voice variants locked | Wire gate into every reply path | — |
+| 49 | **Trust → holding LLC → operating LLCs** | backend WR-TRUST-BANKING-968 | **DESIGNED** | Grandchildren steward, trust owns; dual-control banking locked | Form holding LLC, EIN, account | 🔴 Name estate attorney + CPA |
+| 50 | **REE from world output + national currencies** | backend WR-REE-SOURCES-968, policy THY-POLICY-WORLD-NATIVE-REE-968 | **LOCKED policy · values OPEN** | Two REE sources; reserve-backed nation currencies | Atlas nations → reserve baskets | — |
+| 51 | **Certification + warning marks** | backend WR-CERT-MARK-968 | **DESIGNED** | QR-live seal, revocable; certifier separate from seller | Naming desk | 🔴 Pick names |
+| 52 | **Bet-slip announcer booth** | backend WR-BETSLIP-BOOTH-968 | **DESIGNED** | We never take bets; licensed score feed | Choose feed | — |
+| 53 | **Maker serial + story** | backend WR-MAKER-SERIAL-968 | **DESIGNED** | Every piece serialized, maker meets buyer | First product | — |
+| 54 | **Dashboard room with team** | handoff THY-HANDOFF-968-CLAUDE-TO-MUUSY-DASHBOARD-ROOM | **HANDED TO MUUSY** | Chairman assigned Muusy | Muusy builds room | — |
+| 55 | **Agents work while Chairman is away** | GAP-968-06 · `db/execution-fabric-680/WORKER_FIX.md` | **NOT RUNNING** | Fabric live, so worker fix is unblocked | Deploy worker fix next session | — |
+| 56 | **Warehouse** | backend `warehouse_zones` | **NOT READY (0 zones)** | Checked | Build zones from factory/store products | — |
 
 ## Why the "one topic" problem kept coming back — and the fix
 Chat memory resets between sessions, so a promise made in chat dies with the chat.
