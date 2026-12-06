@@ -1,9 +1,9 @@
 # THYLORA HEAD - SPINE FORWARD
-**Checked in:** 2026-12-06 18:37 UTC · **Supabase connector health:** NOT_CHECKED_BY_THIS_WORKFLOW — This GitHub report job does not measure the Supabase connector service health. · **GitHub Actions backend read:** READ_OK — 76 departments; aggregate count only, no department rows read
+**Checked in:** 2026-12-06 18:38 UTC · **Supabase connector health:** NOT_CHECKED_BY_THIS_WORKFLOW — This GitHub report job does not measure the Supabase connector service health. · **GitHub Actions backend read:** READ_OK — 76 departments; aggregate count only, no department rows read
 
 ## Where we left off
-`feea76a` on `main` · 2026-12-06T17:41:08+00:00  
-Custody 974: world-life engine live, hard gates in CLAUDE.md, agent handoff, lanes 57-60
+`a436e28` on `main` · 2026-12-06T18:38:30+00:00  
+Merge origin/main (spine refresh)
 
 
 ## Data source boundary
@@ -47,7 +47,7 @@ Research worker last ran 2026-12-05T19:20:33.366Z · 0 leads · 0 provider error
 | revenue recorded | 0 |
 | payouts recorded | 0 |
 | images queued | 1 |
-| commits last 7 days | 31 |
+| commits last 7 days | 34 |
 | days since last commit | 0 |
 
 ## All lanes
