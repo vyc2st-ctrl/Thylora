@@ -1,10 +1,10 @@
 {
   "header": "THYLORA HEAD - SPINE FORWARD",
-  "checked_in_at": "2026-12-06T13:44:38.970Z",
+  "checked_in_at": "2026-12-06T17:41:07.741Z",
   "left_off": {
-    "commit": "dfc3e69",
-    "message": "Custody 972: world-life engine (built, gate PASS, deploy held), 20 blocked items reclassified, lanes 57-58",
-    "at": "2026-12-06T13:44:27Z",
+    "commit": "b835394",
+    "message": "Spine Forward check-in 2026-12-06T13:44Z",
+    "at": "2026-12-06T13:44:39+00:00",
     "branch": "main"
   },
   "data_source_boundary": {
@@ -22,8 +22,8 @@
     "detail": "76 departments; aggregate count only, no department rows read"
   },
   "mathematics": {
-    "lanes_total": 58,
-    "lanes_waiting_on_chairman": 38,
+    "lanes_total": 60,
+    "lanes_waiting_on_chairman": 40,
     "family_seats_named": "0 / 30",
     "family_percent_named": 0,
     "open_research_tasks": 30,
@@ -39,7 +39,7 @@
     "revenue_recorded": 0,
     "payouts_recorded": 0,
     "images_queued": 1,
-    "commits_last_7_days": 29,
+    "commits_last_7_days": 30,
     "days_since_last_commit": 0
   },
   "working": [
@@ -627,20 +627,38 @@
     {
       "n": 57,
       "lane": "World clock drives daily life",
-      "where": "WR-WORLD-LIFE-972 · `db/world-life-972/` · code gate 031d13d5",
-      "status": "BUILT, NOT DEPLOYED",
-      "moved": "Engine tested: every resident and hired worker moves through the 33-hour native day; real measured hours become timesheets at the recorded REE rate (projected, not paid)",
-      "next": "Chairman approves the live deploy (session permission refused it)",
-      "needs": "972"
+      "where": "WR-WORLD-LIFE-972 · `db/world-life-972/` · cron job 11",
+      "status": "LIVE",
+      "moved": "Deployed 974 on Chairman approval: 249 people move through the 33-hour native day; measured work hours become timesheets",
+      "next": "Next: each person's own plans and daily context (sick child, etc.) instead of fixed shifts",
+      "needs": "974"
     },
     {
       "n": 58,
       "lane": "No stall on the Chairman / ACTIVE means proven",
-      "where": "WR-NO-STALL-972",
-      "status": "CORRECTED",
-      "moved": "20 blocked items re-read: 6 truly need a Chairman yes/no; 14 were wrongly marked as waiting on him (real cause: no running executor)",
-      "next": "Chairman approves scheduled worker so the 14 + 8 assigned items move",
-      "needs": "972"
+      "where": "WR-NO-STALL-972 · scheduled worker",
+      "status": "READY, PAUSED",
+      "moved": "22 internal items assigned to the scheduled worker; worker created but paused because it has no backend connector",
+      "next": "Chairman adds the Supabase connector to the scheduled task, then turns it on",
+      "needs": "974"
+    },
+    {
+      "n": 59,
+      "lane": "Chairman hard gates",
+      "where": "WR-CHAIRMAN-GATES-974 · CLAUDE.md §4",
+      "status": "LOCKED",
+      "moved": "13 gates every agent loads at check-in",
+      "next": "—",
+      "needs": "974"
+    },
+    {
+      "n": 60,
+      "lane": "Idea ledger",
+      "where": "`IDEA-974-01..50`",
+      "status": "CAPTURED",
+      "moved": "50 ideas from 974 routed to departments",
+      "next": "Departments pick them up one at a time",
+      "needs": "974"
     }
   ],
   "world": {

@@ -1,9 +1,9 @@
 # THYLORA HEAD - SPINE FORWARD
-**Checked in:** 2026-12-06 13:44 UTC · **Supabase connector health:** NOT_CHECKED_BY_THIS_WORKFLOW — This GitHub report job does not measure the Supabase connector service health. · **GitHub Actions backend read:** READ_OK — 76 departments; aggregate count only, no department rows read
+**Checked in:** 2026-12-06 17:41 UTC · **Supabase connector health:** NOT_CHECKED_BY_THIS_WORKFLOW — This GitHub report job does not measure the Supabase connector service health. · **GitHub Actions backend read:** READ_OK — 76 departments; aggregate count only, no department rows read
 
 ## Where we left off
-`dfc3e69` on `main` · 2026-12-06T13:44:27Z  
-Custody 972: world-life engine (built, gate PASS, deploy held), 20 blocked items reclassified, lanes 57-58
+`b835394` on `main` · 2026-12-06T13:44:39+00:00  
+Spine Forward check-in 2026-12-06T13:44Z
 
 
 ## Data source boundary
@@ -30,8 +30,8 @@ Research worker last ran 2026-12-05T19:20:33.366Z · 0 leads · 0 provider error
 ## Mathematics
 | Measure | Value |
 |---|---|
-| lanes total | 58 |
-| lanes waiting on chairman | 38 |
+| lanes total | 60 |
+| lanes waiting on chairman | 40 |
 | family seats named | 0 / 30 |
 | family percent named | 0 |
 | open research tasks | 30 |
@@ -47,7 +47,7 @@ Research worker last ran 2026-12-05T19:20:33.366Z · 0 leads · 0 provider error
 | revenue recorded | 0 |
 | payouts recorded | 0 |
 | images queued | 1 |
-| commits last 7 days | 29 |
+| commits last 7 days | 30 |
 | days since last commit | 0 |
 
 ## All lanes
@@ -109,8 +109,10 @@ Research worker last ran 2026-12-05T19:20:33.366Z · 0 leads · 0 provider error
 | 54 | Dashboard room with team | HANDED TO MUUSY | Muusy builds room | — |
 | 55 | Agents work while Chairman is away | RUNNING (partial) | Still open: type the 469 WAITING_EXTERNAL blockers, retries 2/6/18 min, idle-receipt volume in job 5 (worker v114 owned by other threads) | 970 |
 | 56 | Warehouse | NOT READY (0 zones) | Build zones from factory/store products | — |
-| 57 | World clock drives daily life | BUILT, NOT DEPLOYED | Chairman approves the live deploy (session permission refused it) | 972 |
-| 58 | No stall on the Chairman / ACTIVE means proven | CORRECTED | Chairman approves scheduled worker so the 14 + 8 assigned items move | 972 |
+| 57 | World clock drives daily life | LIVE | Next: each person's own plans and daily context (sick child, etc.) instead of fixed shifts | 974 |
+| 58 | No stall on the Chairman / ACTIVE means proven | READY, PAUSED | Chairman adds the Supabase connector to the scheduled task, then turns it on | 974 |
+| 59 | Chairman hard gates | LOCKED | — | 974 |
+| 60 | Idea ledger | CAPTURED | Departments pick them up one at a time | 974 |
 
 ## The world
 **Companies**

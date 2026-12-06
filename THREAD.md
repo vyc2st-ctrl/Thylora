@@ -1,7 +1,7 @@
 # THYLORA — the whole thread (Lanes Board)
 
 Updated every session, in the same commit as the work (see `CLAUDE.md` §1).
-Last update: 2026-12-06 ET · backend custody 971 / ledger 971 read at check-in; Chairman turn captured at 972; this session checks out at 973 · branch main
+Last update: 2026-12-06 ET · backend custody 973 / ledger 973 read at check-in; Chairman turn captured at 974; this session checks out at 975 · branch main
 
 | # | Lane | Where it lives | Status | Moved this session | Next action | Needs from Chairman |
 |---|---|---|---|---|---|---|
@@ -61,8 +61,10 @@ Last update: 2026-12-06 ET · backend custody 971 / ledger 971 read at check-in;
 | 54 | **Dashboard room with team** | handoff THY-HANDOFF-968-CLAUDE-TO-MUUSY-DASHBOARD-ROOM | **HANDED TO MUUSY** | Chairman assigned Muusy | Muusy builds room | — |
 | 55 | **Agents work while Chairman is away** | GAP-968-06 · `db/autonomy-fabric-970/` · code gate 81f43191 | **RUNNING (partial)** | Deployed 970: cron job 10 every 5 min makes an hourly proven-state report and a separate verifier checks its SHA-256 on a later tick; first report FAB-AUTO-REPORT-20261205-21 VERIFIED; last success moved 2026-11-10 → 2026-12-05 21:20Z; evidence is append-only | Still open: type the 469 WAITING_EXTERNAL blockers, retries 2/6/18 min, idle-receipt volume in job 5 (worker v114 owned by other threads) | 970 |
 | 56 | **Warehouse** | backend `warehouse_zones` | **NOT READY (0 zones)** | Checked | Build zones from factory/store products | — |
-| 57 | **World clock drives daily life** | WR-WORLD-LIFE-972 · `db/world-life-972/` · code gate 031d13d5 | **BUILT, NOT DEPLOYED** | Engine tested: every resident and hired worker moves through the 33-hour native day; real measured hours become timesheets at the recorded REE rate (projected, not paid) | Chairman approves the live deploy (session permission refused it) | 972 |
-| 58 | **No stall on the Chairman / ACTIVE means proven** | WR-NO-STALL-972 | **CORRECTED** | 20 blocked items re-read: 6 truly need a Chairman yes/no; 14 were wrongly marked as waiting on him (real cause: no running executor) | Chairman approves scheduled worker so the 14 + 8 assigned items move | 972 |
+| 57 | **World clock drives daily life** | WR-WORLD-LIFE-972 · `db/world-life-972/` · cron job 11 | **LIVE** | Deployed 974 on Chairman approval: 249 people move through the 33-hour native day; measured work hours become timesheets | Next: each person's own plans and daily context (sick child, etc.) instead of fixed shifts | 974 |
+| 58 | **No stall on the Chairman / ACTIVE means proven** | WR-NO-STALL-972 · scheduled worker | **READY, PAUSED** | 22 internal items assigned to the scheduled worker; worker created but paused because it has no backend connector | Chairman adds the Supabase connector to the scheduled task, then turns it on | 974 |
+| 59 | **Chairman hard gates** | WR-CHAIRMAN-GATES-974 · CLAUDE.md §4 | **LOCKED** | 13 gates every agent loads at check-in | — | 974 |
+| 60 | **Idea ledger** | `IDEA-974-01..50` | **CAPTURED** | 50 ideas from 974 routed to departments | Departments pick them up one at a time | 974 |
 
 ## Why the "one topic" problem kept coming back — and the fix
 Chat memory resets between sessions, so a promise made in chat dies with the chat.
