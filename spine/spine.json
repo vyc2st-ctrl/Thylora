@@ -1,10 +1,10 @@
 {
   "header": "THYLORA HEAD - SPINE FORWARD",
-  "checked_in_at": "2026-12-05T21:22:00.937Z",
+  "checked_in_at": "2026-12-06T07:20:03.680Z",
   "left_off": {
-    "commit": "ac70a13",
-    "message": "Custody 970: deploy autonomous fabric tick — agents make and independently verify an hourly report",
-    "at": "2026-12-05T21:21:49Z",
+    "commit": "1a1c3a8",
+    "message": "Spine Forward check-in 2026-12-05T21:22Z",
+    "at": "2026-12-05T21:22:01Z",
     "branch": "main"
   },
   "data_source_boundary": {

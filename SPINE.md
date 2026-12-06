@@ -1,9 +1,9 @@
 # THYLORA HEAD - SPINE FORWARD
-**Checked in:** 2026-12-05 21:22 UTC · **Supabase connector health:** NOT_CHECKED_BY_THIS_WORKFLOW — This GitHub report job does not measure the Supabase connector service health. · **GitHub Actions backend read:** READ_OK — 76 departments; aggregate count only, no department rows read
+**Checked in:** 2026-12-06 07:20 UTC · **Supabase connector health:** NOT_CHECKED_BY_THIS_WORKFLOW — This GitHub report job does not measure the Supabase connector service health. · **GitHub Actions backend read:** READ_OK — 76 departments; aggregate count only, no department rows read
 
 ## Where we left off
-`ac70a13` on `main` · 2026-12-05T21:21:49Z  
-Custody 970: deploy autonomous fabric tick — agents make and independently verify an hourly report
+`1a1c3a8` on `main` · 2026-12-05T21:22:01Z  
+Spine Forward check-in 2026-12-05T21:22Z
 
 
 ## Data source boundary
