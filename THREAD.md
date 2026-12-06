@@ -71,3 +71,9 @@ Chat memory resets between sessions, so a promise made in chat dies with the cha
 The fix is a file the system reads every time: **`CLAUDE.md`** (full-thread rule +
 Prime Directive) and **this board**, updated in every commit. It stays fixed because it
 lives in the repo, not in a conversation.
+
+### Session 976 (Chairman turn 976, 19,844 chars, captured verbatim)
+- 61 Chairman item ledger — LIVE: ITEM-976-01..50 written, every item has a named world doer + 2 checkers; IDEA-974-01..50 re-seated (0 items without a person, was 50).
+- 62 Agents talking — FOUND: 112 of 125 handoff-bus rows PENDING; MUUSY last backend write custody 900 (Nov 16). Bus repair + gates G14–G21 written in CLAUDE.md §5; backend batch awaiting Chairman approval prompt.
+- 63 Abya Yala Library — DRAFTED: room WR-ABYA-YALA-976 (pending approval write).
+- 64 Batch epochs — DRAFTED: EA-STANDARD-EPOCH-976 (upgrade closes the batch; short code LINE-EPOCH-BATCH-ITEM).

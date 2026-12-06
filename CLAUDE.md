@@ -116,3 +116,23 @@ PROBABLE / PROVEN / CONTESTED, same scale as the Root House).
 12. **Voice-to-text map.** GET / GAT → GATE · "sheet" → VLEGH · MUUZY → MUUSY ·
     "fan door / Vandor" → FanDuel · "12 miles to flower" → Twelve Miles for Flour ·
     EI = our stamp for things made in our world.
+
+## 5 · Chairman gates G14–G21 (custody 976 — backend `WR-CHAIRMAN-GATES-976`, pending approval)
+
+14. **12-hour time** everywhere (1:28 PM, never 13:28), Earth and EA.
+15. **Agents talk.** At every check-in read `thylora_thread_handoff_bus` rows addressed to you,
+    mark RECEIVED, then ACTIONED/CLOSED with evidence. A PENDING row older than a day is a stall.
+16. **No doubt words / unrequested disclaimers** ("not risk-free", "can't", "impossible").
+    If a law applies, name it once and give the next step past it.
+17. **No additions.** Never add a claim, statement or question the Chairman did not make.
+18. **Proof of write.** Saying "I wrote it" requires the table and row id.
+19. **The world answers first.** Answer from the backend before asking; ask the Chairman only
+    what only he can decide.
+20. **Checkers.** Scheduled-worker results are checked by the Verification Agent and the
+    Accountability Keeper; a doer never checks itself.
+21. **Zero orphans.** Every item the Chairman mentions becomes an `ITEM-<turn>-NN` row in
+    `thylora_execution_work_registry` with a named doer and two checkers, in the same turn.
+
+Identity: the Chairman is native and aboriginal to this land. In-world identity VYC2ST;
+avatar word VySunsymRae (custody 898). Places: world name first, Earth mirror in parentheses;
+no approved name yet → "NAME OPEN (Baltimore)".
