@@ -82,3 +82,13 @@ lives in the repo, not in a conversation.
 - 65 Agents see the same backend — ROOT CAUSE FOUND: world-life tables have row security on with zero read policies, so connections signed in as the Chairman (ChatGPT bridge) read them as empty. Fix (3 read policies) blocked by the session safety check; Chairman can paste it.
 - 66 Laws L22–L35 — in CLAUDE.md §6; backend write awaiting Chairman approval prompt.
 - 67 Dashboard release-control PR — building on branch claude/release-control-983 in thylora-executive-dashboard.
+
+## Session 984 (Mon Dec 7 2026, 12:28 PM ET · EA day 142, Aethon 4:28)
+
+- Lane 68 · Laws L36–L43 (LAWS-984) — 🟢 written to backend + CLAUDE.md §7.
+- Lane 69 · ITEM-984-01…39 — 🟢 39 items, each with doer + 2 checkers (31 ASSIGNED, 8 EVIDENCED).
+- Lane 70 · Seats — 🟢 Odessa Mercer (Medicine Questions Writer), Rosalind Quill (Idea Return Keeper).
+- Lane 71 · Shopify drafts (Family Memory Painting, Family Roots Report) — 🔴 waiting: Shopify connector signed out.
+- Lane 72 · PR #43 dashboard release control — 🟢 open, watched; held SQL waits on Chairman.
+- Lane 73 · Agents see the world clock — 🔴 3 read policies waiting for Chairman paste in SQL editor.
+- Lane 74 · Handoff bus — 3 new rows (ack 9 Claude rows, LAWS-984 to all agents, MUUSY dates); 118 PENDING total.

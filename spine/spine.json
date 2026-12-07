@@ -1,10 +1,10 @@
 {
   "header": "THYLORA HEAD - SPINE FORWARD",
-  "checked_in_at": "2026-12-07T15:11:17.715Z",
+  "checked_in_at": "2026-12-07T17:29:10.190Z",
   "left_off": {
-    "commit": "8a6d28d",
-    "message": "Custody 983: laws L22-L35, lanes 65-67",
-    "at": "2026-12-07T15:11:03Z",
+    "commit": "ca4fb67",
+    "message": "Spine Forward check-in 2026-12-07T15:11Z",
+    "at": "2026-12-07T15:11:18+00:00",
     "branch": "main"
   },
   "data_source_boundary": {
@@ -39,7 +39,7 @@
     "revenue_recorded": 0,
     "payouts_recorded": 0,
     "images_queued": 1,
-    "commits_last_7_days": 37,
+    "commits_last_7_days": 38,
     "days_since_last_commit": 0
   },
   "working": [
