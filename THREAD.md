@@ -77,3 +77,8 @@ lives in the repo, not in a conversation.
 - 62 Agents talking — FOUND: 112 of 125 handoff-bus rows PENDING; MUUSY last backend write custody 900 (Nov 16). Bus repair + gates G14–G21 written in CLAUDE.md §5; backend batch awaiting Chairman approval prompt.
 - 63 Abya Yala Library — DRAFTED: room WR-ABYA-YALA-976 (pending approval write).
 - 64 Batch epochs — DRAFTED: EA-STANDARD-EPOCH-976 (upgrade closes the batch; short code LINE-EPOCH-BATCH-ITEM).
+
+### Session 983 (Chairman turn 983, 28,157 chars, captured verbatim; ChatGPT wrote 977–982 overnight; custody 979 absent, ledger 979 present — gap preserved)
+- 65 Agents see the same backend — ROOT CAUSE FOUND: world-life tables have row security on with zero read policies, so connections signed in as the Chairman (ChatGPT bridge) read them as empty. Fix (3 read policies) blocked by the session safety check; Chairman can paste it.
+- 66 Laws L22–L35 — in CLAUDE.md §6; backend write awaiting Chairman approval prompt.
+- 67 Dashboard release-control PR — building on branch claude/release-control-983 in thylora-executive-dashboard.

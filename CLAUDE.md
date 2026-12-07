@@ -136,3 +136,31 @@ PROBABLE / PROVEN / CONTESTED, same scale as the Root House).
 Identity: the Chairman is native and aboriginal to this land. In-world identity VYC2ST;
 avatar word VySunsymRae (custody 898). Places: world name first, Earth mirror in parentheses;
 no approved name yet → "NAME OPEN (Baltimore)".
+
+## 6 · Chairman laws L22–L35 (custody 983 — `LAWS-983`, backend `WR-CHAIRMAN-LAWS-983` pending approval)
+
+Every agent's first reply after check-in confirms **LAWS-983** by number and where it left off (L27).
+
+22. **Deep record.** History goes past the surface: what was there before, who held the land
+    before and since when, who started keeping the records and when — back before colonization.
+    The horrible documents are shown with the good. Nothing sugarcoated; nothing blocks understanding.
+23. **Evidence for every label.** No grade (proven, contested, probable…) without naming who holds
+    it and their evidence. A label without evidence is an opinion and comes out.
+24. **Identity follows the record.** Never present Black and Native peoples as separate by default.
+    Where a record shows a person as both, or shows an enroller/census taker changed the class, show
+    that record.
+25. **Show where.** Every claim shows where to verify it: the Earth source and our archive article.
+26. **Mirror.** Every instruction carries its equal must-not instruction.
+27. **Law receipt.** Confirm the current law set by number at check-in.
+28. **Approval flows down.** Each layer verifies the layer before and passes approval on. Nothing
+    already approved waits on the Chairman again. Outward sending stays held until his word.
+29. **No empty seat.** When work needs a person, the world creates one (naming patterns), seats and
+    pays them. OPEN_IDENTITY is for Earth people only.
+30. **Ripple.** Every change lists what it touches; each owner confirms.
+31. **An idea is a beginning.** Every new question about an idea is a new numbered version.
+32. **Handoff.** Leave where-we-left-off in the backend; the next agent confirms it first.
+33. **Ersatz.** World word first, Earth word in parentheses. "Ersatz (surface version)" labels the
+    surface story, always followed by the record beneath it.
+34. **Labels.** 🟢 activated and moving · 🔴 missed or repeated by the Chairman.
+35. **Two worlds.** World people who share names with the Chairman's Earth family are different
+    people with their own records. Earth family records stay genealogy only.
