@@ -2,8 +2,8 @@
 **Checked in:** 2026-12-07 15:11 UTC · **Supabase connector health:** NOT_CHECKED_BY_THIS_WORKFLOW — This GitHub report job does not measure the Supabase connector service health. · **GitHub Actions backend read:** READ_OK — 76 departments; aggregate count only, no department rows read
 
 ## Where we left off
-`ead4d20` on `main` · 2026-12-07T07:54:36+00:00  
-Spine Forward check-in 2026-12-07T07:54Z
+`8a6d28d` on `main` · 2026-12-07T15:11:03Z  
+Custody 983: laws L22-L35, lanes 65-67
 
 
 ## Data source boundary
@@ -47,7 +47,7 @@ Research worker last ran 2026-12-06T19:20:32.060Z · 0 leads · 0 provider error
 | revenue recorded | 0 |
 | payouts recorded | 0 |
 | images queued | 1 |
-| commits last 7 days | 36 |
+| commits last 7 days | 37 |
 | days since last commit | 0 |
 
 ## All lanes
