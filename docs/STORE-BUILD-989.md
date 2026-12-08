@@ -37,7 +37,7 @@ Code: dashboard repo `vyc2st-ctrl/thylora-executive-dashboard`, PR #44.
 2. **Two catalogs that never meet:** `products` (28) and Shopify readiness (19) share 0 titles. The migration adds `external_product_id`, `shopify_handle`, `online_store_url` and `cover_url` to `products`.
 3. **No user key** on `thylora_product_entitlements` or `thylora_product_checkout_events` (0 orphans today). The migration adds the foreign keys.
 4. **Orders can't say their source or delivery state.** The migration adds `provider`, `provider_order_reference` and `fulfillment_state`.
-5. **The website can't read what is for sale.** The migration adds `thylora_storefront_catalog_v1()`, which returns only cleared, blocker-free products, with links on `ersatzreality.com`.
+5. **The website catalog already exists:** the public function `public_get_thylora_wares_v1`. The store page uses it and confirms each title against the live store's `/products.json`. No new function is needed.
 6. **Lost carts.** The migration adds `thylora_cart_signals` (no personal data). The webhook change that writes to it is a held deploy.
 
 The migration was validated on a throwaway Postgres 16. Apply it in the Supabase SQL editor when the Chairman says go.
@@ -51,7 +51,7 @@ The migration was validated on a throwaway Postgres 16. Apply it in the Supabase
 | Open / re-open my titles | RPC `thylora_open_edf_v1` → `thylora_entitlement_access_log` | Refuses without an active entitlement |
 | Order history | `orders.order_reference, state, payment_state, total_amount` + `order_items` | Own rows only (RLS exists) |
 | Downloads | `thylora_product_download_audit` | Own rows only |
-| Store catalog | `thylora_storefront_catalog_v1()` (held), else `store/catalog.json` | Cleared products only |
+| Store catalog | `public_get_thylora_wares_v1()` (exists, public), and the title must also appear in the live store's `/products.json` | Cleared and live products only |
 | Chairman: carts → orders | `thylora_cart_signals` (held), `thylora_webhook_delivery_log` | Chairman only |
 
 The customer library at `thylora-library.vercel.app` already serves "what I own / open it". The store page links to it.
@@ -112,7 +112,7 @@ Price: $<USD>  ·  Serial: <SERIAL>
 
 | Day | Work | Test before moving on |
 |---|---|---|
-| 1 | Chairman applies migration 989 | The new signup trigger makes a profile; the catalog function returns 1 row |
+| 1 | Chairman applies migration 989 | The new signup trigger makes a profile; the profile backfill shows 2 of 2 accounts |
 | 2 | Merge PR #44; the store page shows Twelve Miles from the backend | Page loads on phone; Buy opens the product on ersatzreality.com |
 | 3 | Reconnect Shopify; route `carts/create` to `thylora_cart_signals` (held deploy) | A test cart appears as a signal |
 | 4 | Finish 2nd title through checklist §5 (closest: *My Medicine Questions*, checkout and delivery already true) | All 10 readiness flags true |
