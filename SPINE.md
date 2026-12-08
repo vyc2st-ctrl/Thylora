@@ -1,9 +1,9 @@
 # THYLORA HEAD - SPINE FORWARD
-**Checked in:** 2026-12-08 05:00 UTC · **Supabase connector health:** NOT_CHECKED_BY_THIS_WORKFLOW — This GitHub report job does not measure the Supabase connector service health. · **GitHub Actions backend read:** READ_OK — 76 departments; aggregate count only, no department rows read
+**Checked in:** 2026-12-08 05:03 UTC · **Supabase connector health:** NOT_CHECKED_BY_THIS_WORKFLOW — This GitHub report job does not measure the Supabase connector service health. · **GitHub Actions backend read:** READ_OK — 76 departments; aggregate count only, no department rows read
 
 ## Where we left off
-`6ef7a67` on `main` · 2026-12-08T05:00:14Z  
-Custody 989: store build doc, lanes 75-80
+`35eeea7` on `main` · 2026-12-08T05:03:21Z  
+Merge branch 'main' of https://github.com/vyc2st-ctrl/Thylora
 
 
 ## Data source boundary
@@ -47,7 +47,7 @@ Research worker last ran 2026-12-08T00:33:27.997Z · 0 leads · 0 provider error
 | revenue recorded | 0 |
 | payouts recorded | 0 |
 | images queued | 1 |
-| commits last 7 days | 41 |
+| commits last 7 days | 44 |
 | days since last commit | 0 |
 
 ## All lanes
