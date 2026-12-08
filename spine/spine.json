@@ -1,10 +1,10 @@
 {
   "header": "THYLORA HEAD - SPINE FORWARD",
-  "checked_in_at": "2026-12-07T17:29:30.088Z",
+  "checked_in_at": "2026-12-08T01:51:42.041Z",
   "left_off": {
-    "commit": "58eef52",
-    "message": "Custody 984: laws L36-L43, lanes 68-74",
-    "at": "2026-12-07T17:29:15Z",
+    "commit": "a9b14a3",
+    "message": "Root House worker: leads 2026-12-08",
+    "at": "2026-12-08T00:33:28Z",
     "branch": "main"
   },
   "data_source_boundary": {
@@ -115,7 +115,7 @@
     }
   ],
   "worker": {
-    "last_run": "2026-12-06T19:20:32.060Z",
+    "last_run": "2026-12-08T00:33:27.997Z",
     "leads": 0,
     "errors": 0
   },
