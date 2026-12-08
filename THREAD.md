@@ -92,3 +92,12 @@ lives in the repo, not in a conversation.
 - Lane 72 · PR #43 dashboard release control — 🟢 open, watched; held SQL waits on Chairman.
 - Lane 73 · Agents see the world clock — 🔴 3 read policies waiting for Chairman paste in SQL editor.
 - Lane 74 · Handoff bus — 3 new rows (ack 9 Claude rows, LAWS-984 to all agents, MUUSY dates); 118 PENDING total.
+
+## Session 989 (Dec 8 2026 · EA day 142)
+
+- Lane 75 · Schema gap report — 🟢 docs/STORE-BUILD-989.md (tables, sales truth, gaps, features→columns).
+- Lane 76 · Held migration 989 (profile trigger, catalog link, FKs, fulfillment, public catalog, cart signals) — 🟢 written + validated; 🔴 waits Chairman apply.
+- Lane 77 · Our own website sells — 🟢 PR #44: Available now + Buy → ersatzreality.com.
+- Lane 78 · Product checklist, formats, description template, day-by-day plan — 🟢 in the doc.
+- Lane 79 · 37 lost shopping carts — routed (ITEM-989-07), webhook deploy held.
+- Lane 80 · ITEM-989-01…16 — 🟢 16 items, doer + 2 checkers (10 ASSIGNED, 6 EVIDENCED); ideas 988-06…10 each have a doer.
