@@ -109,3 +109,13 @@ lives in the repo, not in a conversation.
 - Lane 83 · Apply-shaped SQL in the carry (all-sports build, warehouse step 4) — not applied; separate gated jobs. sports_team_registry already holds 121 teams.
 - Custody/ledger 991 (Chairman turn) and 992 (checkout); ten-part gate 0 errors; ITEM-991-01…11 with doer + 2 checkers.
 - Session 993: Chairman asked to redo the carry if needed. Read back: registry 109, exactly 1 ship row, repo carry folder unchanged → NOT redone (a rewrite would duplicate the proof row). Custody/ledger 993 + checkout 994, gate 0 errors.
+
+## Session 995 (Wed Dec 9 2026 · EA day 143)
+
+- Lane 81 · Ship — 🟢 second seat done: Muusy verified 109 rows, 1 ship row, 704,107,284.25 REE.
+- Lane 82 · Stage-2 — 🟢 LANDED: ten `thylora_*_registry` tables, 26 files, 26/26 sha256 match (docs/CARRY-AND-HELD-SQL-995.md).
+- Lane 84 · 983 activation guard — 🟢 applied; probe held.
+- Lane 85 · 983 invites + guardian approvals — 🟢 applied; purge not scheduled (retention DRAFT, ITEM-995-08).
+- Lane 76 · 989 migration — 🟢 GAP 1, 2, 6 applied (profiles 1 → 2); 🔴 GAP 3 + GAP 4 stopped, money path (ITEM-995-05, -06).
+- Lane 73 · World clock for agents — 🟢 3 policies applied; Chairman session reads 249 / 2,731 / 87.
+- Custody/ledger 995 (Chairman) and 996 (checkout); gate 0 errors.
