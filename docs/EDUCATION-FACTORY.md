@@ -147,6 +147,30 @@ Under the standing directive, this lane is treated as a primary subject, not a s
 
 ## 7. Findings to flag, not fix
 
-- **Name-lock drift in this repo.** The planet is spelled **EdereAriah** in `rae-link/lib/rights.js`, `rae-link/index.html`, `app/sports-betting.html` and `.github/workflows/patch-dashboard-r8.yml`. The backend canonical form is **EdereAirah** (lock at sequence 532, enforced by trigger `THY-NAMEGUARD-EDEREAIRAH-001`). I left it unchanged: QYRIS name_rule forbids a silent rewrite. It needs a Chairman ruling or an intentional correction commit.
+- **Name-lock drift in this repo: corrected (task EDU-997-05).** The planet's display name was misspelled (letters i and a swapped) in 10 files across `rae-link/`, `app/`, `public-site/`, `db/`, `docs/`, `tests/` and `.github/workflows/`. Display text now reads **EdereAirah**, the locked form (sequence 532, trigger `THY-NAMEGUARD-EDEREAIRAH-001`). This is an open, intentional correction commit, not a silent rewrite. The code key `EDEREARIAH_INHABITANT` is unchanged: it is also a database check-constraint value in `db/rae-link/0001_identity_channels.sql`, so renaming it is a schema change that needs its own migration.
 - **"Principal programme"** exists only as qq revenue line 6. If a standalone principal offer was intended, it has not been recorded.
-- **Nothing was written to thylora-dash in this pass.** All reads, no writes.
+- **First pass was read-only.** Section 8 lists the writes made in the second pass.
+
+---
+
+## 8. Backend record (custody 997)
+
+Written to thylora-dash on 2026-12-09 in one transaction and read back:
+
+| Record | Table | Row id |
+|---|---|---|
+| Chairman turn, verbatim, sequence 997 | `thylora_query_carryforward` | `61d1c65d-d314-4efa-8ae9-b6546aa7bba5` |
+| WR-EDU-FACTORY-001 (ACTIVE) | `thylora_workroom_registry` | `c227f775-2579-4494-8b5c-33e34975c1c1` |
+| WR-CONVERSION-STUDIO-001 (DESIGNED) | `thylora_workroom_registry` | `7bb722d4-cb68-4d01-a13c-7f2fa013872f` |
+| THY-IDEA-997-01 Conversion Studio (DESIGN_ACTIVE) | `idea_registry` | `13245303-77b4-472c-ae23-93a193488567` |
+| EDU-997-01..06, CONV-997-01..05 | `thylora_workroom_task_registry` | 11 rows |
+| THY-EDU-SEED-997-01..04, THY-CONV-SEED-997-05 | `thylora_story_seed_registry` | 5 rows, all PROPOSED_NOT_CANON |
+
+**Conversion Studio** reuses `THY-DIAG-PILOT-001` (Founding Pilot, $295, Shopify DRAFT gid 7956692598861) rather than creating a new product. Customers submit one asset (a page, store, app, channel or idea). They receive a diagnosis, a revised version, and three product ideas (a program, a book and a digital product), with the first one outlined.
+
+**Reserved for the Chairman** (per WR-NO-STALL-972), not done by an agent:
+- EDU-997-03: price and DRAFT→ACTIVE for Edition 1
+- CONV-997-03: activate the Founding Pilot at $295
+- CONV-997-04: first public post
+- image authorization for EDU-997-02 and CONV-997-02
+

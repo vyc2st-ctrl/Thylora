@@ -14,7 +14,7 @@ begin;
 
 create extension if not exists "pgcrypto";
 
--- Channel classes keep Earth people and EdereAriah world inhabitants separable
+-- Channel classes keep Earth people and EdereAirah world inhabitants separable
 -- at the data layer. A world channel can never be presented as an Earth person.
 do $$ begin
   create type rael_channel_class as enum (

@@ -47,7 +47,7 @@ test('a world channel must be simulated and must disclose it', () => {
 
   const mislabelled = validateChannelTruth({
     channel_class: 'EDEREARIAH_INHABITANT', world_status: 'EARTH_REAL',
-    simulated_disclosure: 'Simulated world media from EdereAriah.'
+    simulated_disclosure: 'Simulated world media from EdereAirah.'
   });
   assert.ok(mislabelled.problems.some(p => p.code === 'WORLD_STATUS_MISMATCH'));
 
