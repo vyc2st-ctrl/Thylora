@@ -101,3 +101,10 @@ lives in the repo, not in a conversation.
 - Lane 78 · Product checklist, formats, description template, day-by-day plan — 🟢 in the doc.
 - Lane 79 · 37 lost shopping carts — routed (ITEM-989-07), webhook deploy held.
 - Lane 80 · ITEM-989-01…16 — 🟢 16 items, doer + 2 checkers (10 ASSIGNED, 6 EVIDENCED); ideas 988-06…10 each have a doer.
+
+## Session 991 (Wed Dec 9 2026, 3:19 PM ET · EA day 143, Vell 22:19)
+
+- Lane 81 · The Carry, Stage-1 (The NiteStep) — 🟢 LANDED: `thylora_product_realization_registry` row a88b6277…, key THY-NITESTEP-NS500-A1; count 108 → 109; read back 1 row; running account 704,107,284.25 REE. Standing CARRIED-UNPROVEN until a second seat finds it unaided.
+- Lane 82 · The Carry, Stage-2 (P1-0, P1-2 … P1-10) — 🔴 STOPPED: the manifest names every destination UNKNOWN; none invented. ITEM-991-02…11 BLOCKED (MISSING_INPUT) until the Chairman names the tables.
+- Lane 83 · Apply-shaped SQL in the carry (all-sports build, warehouse step 4) — not applied; separate gated jobs. sports_team_registry already holds 121 teams.
+- Custody/ledger 991 (Chairman turn) and 992 (checkout); ten-part gate 0 errors; ITEM-991-01…11 with doer + 2 checkers.
