@@ -108,3 +108,4 @@ lives in the repo, not in a conversation.
 - Lane 82 · The Carry, Stage-2 (P1-0, P1-2 … P1-10) — 🔴 STOPPED: the manifest names every destination UNKNOWN; none invented. ITEM-991-02…11 BLOCKED (MISSING_INPUT) until the Chairman names the tables.
 - Lane 83 · Apply-shaped SQL in the carry (all-sports build, warehouse step 4) — not applied; separate gated jobs. sports_team_registry already holds 121 teams.
 - Custody/ledger 991 (Chairman turn) and 992 (checkout); ten-part gate 0 errors; ITEM-991-01…11 with doer + 2 checkers.
+- Session 993: Chairman asked to redo the carry if needed. Read back: registry 109, exactly 1 ship row, repo carry folder unchanged → NOT redone (a rewrite would duplicate the proof row). Custody/ledger 993 + checkout 994, gate 0 errors.
