@@ -1,10 +1,10 @@
 {
   "header": "THYLORA HEAD - SPINE FORWARD",
-  "checked_in_at": "2026-12-21T05:22:08.392Z",
+  "checked_in_at": "2026-12-21T14:57:38.218Z",
   "left_off": {
-    "commit": "7df85c3",
-    "message": "Spine Forward check-in 2026-12-20T21:29Z",
-    "at": "2026-12-20T21:29:03Z",
+    "commit": "2991ae7",
+    "message": "Spine Forward check-in 2026-12-21T05:22Z",
+    "at": "2026-12-21T05:22:09Z",
     "branch": "main"
   },
   "data_source_boundary": {
