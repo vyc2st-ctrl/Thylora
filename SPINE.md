@@ -1,9 +1,9 @@
 # THYLORA HEAD - SPINE FORWARD
-**Checked in:** 2026-12-26 12:51 UTC · **Supabase connector health:** NOT_CHECKED_BY_THIS_WORKFLOW — This GitHub report job does not measure the Supabase connector service health. · **GitHub Actions backend read:** READ_OK — 76 departments; aggregate count only, no department rows read
+**Checked in:** 2026-12-26 21:50 UTC · **Supabase connector health:** NOT_CHECKED_BY_THIS_WORKFLOW — This GitHub report job does not measure the Supabase connector service health. · **GitHub Actions backend read:** READ_OK — 76 departments; aggregate count only, no department rows read
 
 ## Where we left off
-`91744b7` on `main` · 2026-12-26T05:41:55Z  
-Spine Forward check-in 2026-12-26T05:41Z
+`8d44a0b` on `claude/jolly-carson-1j3iyk` · 2026-12-26T16:52:35+00:00  
+Root House worker: leads 2026-12-26
 
 
 ## Data source boundary
@@ -25,13 +25,13 @@ Spine Forward check-in 2026-12-26T05:41Z
 | Rosa Delgado-Pryor | enslavement era | STANDING BY | — |
 | Pip | runner | STANDING BY | — |
 
-Research worker last ran 2026-12-25T17:49:01.245Z · 0 leads · 0 provider errors.
+Research worker last ran 2026-12-26T16:52:35.318Z · 0 leads · 0 provider errors.
 
 ## Mathematics
 | Measure | Value |
 |---|---|
 | lanes total | 60 |
-| lanes waiting on chairman | 40 |
+| lanes waiting on chairman | 41 |
 | family seats named | 0 / 30 |
 | family percent named | 0 |
 | open research tasks | 30 |
@@ -47,7 +47,7 @@ Research worker last ran 2026-12-25T17:49:01.245Z · 0 leads · 0 provider error
 | revenue recorded | 0 |
 | payouts recorded | 0 |
 | images queued | 1 |
-| commits last 7 days | 28 |
+| commits last 7 days | 27 |
 | days since last commit | 0 |
 
 ## All lanes
@@ -76,7 +76,7 @@ Research worker last ran 2026-12-25T17:49:01.245Z · 0 leads · 0 provider error
 | 22 | REE value + Ma Sweet banknote | PROPOSED | Chairman confirms anchor + unit + that her note IS the REE note | Yes/no on all three |
 | 23 | Ma Sweet (great-grandmother, came out of Canada) | FAMILY_TOLD · photo received | Census + Tennessee death-certificate tests once side and name are known | Kid Wright's mother or Hester Harris's? Her given name? |
 | 24 | Thread sync | POSTED | Every thread reads the bus first | — |
-| 16 | Dashboard | Not this repo | — | — |
+| 16 | Dashboard | 🟢 BUILT, PREVIEW BUILD PASSED, NOT LIVE | Deploy 2 functions, merge to production, add 1 scheduler job, then live witness | Go-live word; pick THYLORA's voice after hearing it |
 | 25 | Opportunity & Collaboration Department (15 lanes L01–L15) | DESIGN_ACTIVE · 15 lane cards in backend | L01 internal dry-run packet; L03 packet templates; L10 hotel checklist | Which rail is canonical for off-storefront orders; release of one offer when ready |
 | 26 | Rail-independent orders + Cash App | DDL VALIDATED locally, HELD | Read the account's merchant category code (MCC); apply DDL only after Chairman approval | Approve DDL; choose the canonical rail |
 | 27 | Medical-practice systems (L11) | BLOCKED: MISSING_INPUT | Capture his words, then build the 10-stage map | The journey in his own words |

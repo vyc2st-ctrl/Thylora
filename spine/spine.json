@@ -1,11 +1,11 @@
 {
   "header": "THYLORA HEAD - SPINE FORWARD",
-  "checked_in_at": "2026-12-26T12:51:39.521Z",
+  "checked_in_at": "2026-12-26T21:50:40.216Z",
   "left_off": {
-    "commit": "91744b7",
-    "message": "Spine Forward check-in 2026-12-26T05:41Z",
-    "at": "2026-12-26T05:41:55Z",
-    "branch": "main"
+    "commit": "8d44a0b",
+    "message": "Root House worker: leads 2026-12-26",
+    "at": "2026-12-26T16:52:35+00:00",
+    "branch": "claude/jolly-carson-1j3iyk"
   },
   "data_source_boundary": {
     "spine_report": "Computed from checked-in repository files: THREAD.md, lineage/family.json, lineage/leads/latest.json, world/registry.json, and world/image-queue.json.",
@@ -23,7 +23,7 @@
   },
   "mathematics": {
     "lanes_total": 60,
-    "lanes_waiting_on_chairman": 40,
+    "lanes_waiting_on_chairman": 41,
     "family_seats_named": "0 / 30",
     "family_percent_named": 0,
     "open_research_tasks": 30,
@@ -39,7 +39,7 @@
     "revenue_recorded": 0,
     "payouts_recorded": 0,
     "images_queued": 1,
-    "commits_last_7_days": 28,
+    "commits_last_7_days": 27,
     "days_since_last_commit": 0
   },
   "working": [
@@ -115,7 +115,7 @@
     }
   ],
   "worker": {
-    "last_run": "2026-12-25T17:49:01.245Z",
+    "last_run": "2026-12-26T16:52:35.318Z",
     "leads": 0,
     "errors": 0
   },
@@ -330,11 +330,11 @@
     {
       "n": 16,
       "lane": "Dashboard",
-      "where": "`thylora-executive-dashboard` (other repo)",
-      "status": "Not this repo",
-      "moved": "—",
-      "next": "—",
-      "needs": "—"
+      "where": "`thylora-executive-dashboard` branch `claude/jolly-carson-1j3iyk` · commit 67936c3 · ITEM-1023-01..05",
+      "status": "🟢 BUILT, PREVIEW BUILD PASSED, NOT LIVE",
+      "moved": "THYLORA reads her real records; voice made for each answer; Muusy answers in the Room from her record; 9 room screens; voice box, header and labels repaired",
+      "next": "Deploy 2 functions, merge to production, add 1 scheduler job, then live witness",
+      "needs": "Go-live word; pick THYLORA's voice after hearing it"
     },
     {
       "n": 25,
