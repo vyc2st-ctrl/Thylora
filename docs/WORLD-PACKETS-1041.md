@@ -111,7 +111,7 @@ RECORDED: 2 birds are locked canon, the MUNZYMUUR SHUMLUPS and VLYSHGN'S Lorran 
 **C&W Auto & Customs**
 
 - RECORDED: 52 workers, 40-hour weeks, 19.40 (REE) an hour. 52 × 40 × 19.40 = 40,352 (REE) a week, or $80,704.
-- TESTED, NOT ON: an account that pays the 641 time sheets owed, 111,377.66 (REE), then holds 13 weeks of wages and a 4-week surplus. He approved the money. I chose the 13 and the 4.
+- ON since December 27, 2026: the 641 time sheets owed are paid, 111,377.66 (REE). The accounts also hold 13 weeks of wages and a 4-week surplus. He approved the money. I chose the 13 and the 4.
 - DRAFT branches: 1, home shop. 2, the custom side: paint, metal, engines, interiors. 3, the parts yard, where every part has a serial. 4, the St. Louis north side shop tied to the house show.
 - OPEN: names for all 52 workers.
 

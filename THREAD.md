@@ -1,7 +1,7 @@
 # THYLORA — the whole thread (Lanes Board)
 
 Updated every session, in the same commit as the work (see `CLAUDE.md` §1).
-Last update: 2026-12-27 ET · custody 1041 / ledger 1041 · Office designer, the glass, our money first, exchange sheet, Animal School and C&W wages built and tested on the branch; not live yet
+Last update: 2026-12-27 ET · custody 1041 / ledger 1041 · Office designer, the glass, our money first, exchange sheet, Animal School and C&W wages live
 
 | # | Lane | Where it lives | Status | Moved this session | Next action | Needs from Chairman |
 |---|---|---|---|---|---|---|
@@ -28,7 +28,7 @@ Last update: 2026-12-27 ET · custody 1041 / ledger 1041 · Office designer, the
 | 22 | **REE value + Ma Sweet banknote** | backend `currency_visual_registry` REE-VALUE-ANCHOR-PROPOSAL-654 | **PROPOSED** | 1 REE ≈ 1 EUR buying power; 100 minor units; name idea "sweet"; blue note, her portrait and clothes, her people on the back | Chairman confirms anchor + unit + that her note IS the REE note | Yes/no on all three |
 | 23 | **Ma Sweet (great-grandmother, came out of Canada)** | backend `genealogy_research_intake` GEN-MAT-MASWEET-001 (FAMILY_RESTRICTED) | **FAMILY_TOLD · photo received** | Recorded; nation UNVERIFIED | Census + Tennessee death-certificate tests once side and name are known | Kid Wright's mother or Hester Harris's? Her given name? |
 | 24 | **Thread sync** | backend `thylora_thread_handoff_bus` THY-HANDOFF-654-MASWEET-REE-SYNC | **POSTED** | Rule: read both heads before writes · obey ledger guard · claim lanes on the bus · proposals stay PROPOSED | Every thread reads the bus first | — |
-| 16 | **Dashboard** | `thylora-executive-dashboard` master `8893bcc` live, branch equal · records 828–850 · gate runs 721136af, 0f3e9aba, 7f1e8d9e, c9ee2bb6, d6242ff4, e9f90e50, ab7b1470 | 🟢 **LIVE · witnessed on the Chairman's iPad, Dec 27, 9:22 AM ET** | Custody 1037 and 1039: old-copy notice, build check once a minute, iPad edges ready on the branch, tests 301 of 301; QYRISV and reference-read repair written and tested, not applied; THYLORA reviews 13 and 14 leave the pass to the Chairman | Gate run, apply, push, read back once he says yes; office picture first, on his word | Yes to the update |
+| 16 | **Dashboard** | `thylora-executive-dashboard` master `312debc` live, branch equal · records 828–850 · gate runs 721136af, 0f3e9aba, 7f1e8d9e, c9ee2bb6, d6242ff4, e9f90e50, ab7b1470 | 🟢 **LIVE · witnessed on the Chairman's iPad, Dec 27, 9:22 AM ET** | Custody 1037 and 1039: old-copy notice, build check once a minute, iPad edges ready on the branch, tests 301 of 301; QYRISV and reference-read repair written and tested, not applied; THYLORA reviews 13 and 14 leave the pass to the Chairman | Gate run, apply, push, read back once he says yes; office picture first, on his word | Yes to the update |
 | 25 | **Opportunity & Collaboration Department** (15 lanes L01–L15) | `workrooms/WR-OPP-COLLAB-675.md` · backend `WR-OPP-COLLAB-675` | **DESIGN_ACTIVE · 15 lane cards in backend** | Custody 675 captured verbatim; 15 cards with 18 fields each; 15 custody movements; 4 gap rows; ChatGPT review (provisional) | L01 internal dry-run packet; L03 packet templates; L10 hotel checklist | Which rail is canonical for off-storefront orders; release of one offer when ready |
 | 26 | **Rail-independent orders + Cash App** | `db/opp-collab-675/` · MATH-ORDER-CUSTODY-675 (PROPOSED) | **DDL VALIDATED locally, HELD** | Live read: Stripe live account has 0 charges; Cash App Pay is turned on in Stripe but has never been used (B2C/US/USD only); Shopify has 1 witnessed sale (the Chairman's own) | Read the account's merchant category code (MCC); apply DDL only after Chairman approval | Approve DDL; choose the canonical rail |
 | 27 | **Medical-practice systems (L11)** | backend L11 · GAP-675-04 | **BLOCKED: MISSING_INPUT** | Searched custody: the Chairman's pain-practice journey is not recorded anywhere | Capture his words, then build the 10-stage map | The journey in his own words |
@@ -134,7 +134,7 @@ lives in the repo, not in a conversation.
 - ITEM-1040-03 · Our world right now — 🟢 live on the front page and Our World; reads the life engine every minute.
 - ITEM-1040-04 · Finance shows the real books — 🟢 live for the Chairman; every company value is open.
 - ITEM-1040-05 · Studio screen — 🟢 live; 26 crew in 8 departments, every idea with who holds it.
-- ITEM-1040-06 · Workers get paid — waits for opening money; 624 time sheets, none paid.
+- ITEM-1040-06 · Workers get paid — 🟢 done in custody 1041, ITEM-1041-04.
 - ITEM-1040-07 · THYLORA leads — moving; repair authority recorded (record 852).
 - ITEM-1040-08 · Warehouse — 🔴 empty: 0 zones, 0 stock, 0 orders in the record. Next to build.
 - ITEM-1037-02 · Ygodo (Benin City) — 🟢 ruled; WORD-YGODO-001, MIRROR-PLACE-YGODO-001 (record 853).
@@ -142,15 +142,15 @@ lives in the repo, not in a conversation.
 
 ## Custody 1041 (Sun Dec 27 2026)
 
-Built and tested on the dashboard branch at `c8e9215`. Not live and not applied. Packets: `docs/WORLD-PACKETS-1041.md`.
+🟢 Live: dashboard master `312debc`; gates 06ded694, 714e4973, 45b01060; checkout record 859. Packets: `docs/WORLD-PACKETS-1041.md`.
 
-- ITEM-1041-01 · Office designer, Level 21 — ready; sign-in opens the office only after the Chairman approves it.
-- ITEM-1041-02 · The glass between us and our world — ready; numbers from continuity record 339.
-- ITEM-1041-03 · Our money first, dollars, euros, exchange sheet — ready; the drawn sign waits for his eye.
-- ITEM-1041-04 · C&W accounts and wages — tested, waits to be turned on; 641 time sheets, 111,377.66 (REE).
+- ITEM-1041-01 · Office designer, Level 21 — 🟢 live; sign-in opens the office only after the Chairman approves it.
+- ITEM-1041-02 · The glass between us and our world — 🟢 live; numbers from continuity record 339.
+- ITEM-1041-03 · Our money first, dollars, euros, exchange sheet — 🟢 live; the drawn sign waits for his eye.
+- ITEM-1041-04 · C&W accounts and wages — 🟢 on; 641 time sheets paid, 111,377.66 (REE); pay run every hour.
 - ITEM-1041-05 · Picture rules and the castle yard planned again — written; names, date and position open.
 - ITEM-1041-06 · Waiting Area and prisons — written.
-- ITEM-1041-07 · Animal School lesson one — ready; 12 proposed species wait for his word.
+- ITEM-1041-07 · Animal School lesson one — 🟢 live; 12 proposed species wait for his word.
 - ITEM-1041-08 · C&W branches, our quick-service chain — written; five names to search.
 - ITEM-1041-09 · Trust mark — written; nothing sent.
 - ITEM-1041-10 · Serial shape and batches — written.
