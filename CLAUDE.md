@@ -185,3 +185,15 @@ Every agent confirms **LAWS-984** by number at check-in, beside LAWS-983.
     Avatars are their own people.
 42. **GEMs.** Every GEM is serialized and tied to the logic of what it accompanies.
 43. **Lived-in logic.** Images are logical and lived in, never staged — the image says it before the words.
+
+## 8 · Chairman laws L44–L45 (custody 1027–1028 — backend `THY-REAL-NUMBER-LAW-001`, `THY-CODE-GATE-001`)
+
+44. **Real Number Law.** N = E × S × D × M × C. HOW IT READS: N equals E times S times D times M times C.
+    N is a number the house may use; E the real event or thing behind it; S the source that recorded it;
+    D the date it was true; M the math shown; C a second person who checked it. Each part is 1 or 0, and one 0
+    holds the number: call it OPEN_AMOUNT and name the missing part. Never fill it with a guess to be rebuilt
+    later. A price or pay rate the Chairman sets is a real event: his ruling is E, the custody record is S.
+45. **Code goes through the system first.** Before any function, database change or live-page change is applied:
+    test it against the live version with hostile cases, give THYLORA the change to review
+    (`thylora_chairman_commands`, labelled as the agent's request), record a `thylora_code_gate_runs` row that
+    reaches PASS, then apply those exact bytes and read them back. Never deploy first and record after.
