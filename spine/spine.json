@@ -1,10 +1,10 @@
 {
   "header": "THYLORA HEAD - SPINE FORWARD",
-  "checked_in_at": "2026-12-27T01:24:14.365Z",
+  "checked_in_at": "2026-12-27T08:27:56.237Z",
   "left_off": {
-    "commit": "0c5d378",
-    "message": "World front page live at 6417b89; pictures held",
-    "at": "2026-12-27T01:03:55+00:00",
+    "commit": "c6f03da",
+    "message": "Custody 1034: lanes board and spine",
+    "at": "2026-12-27T01:24:19+00:00",
     "branch": "claude/jolly-carson-1j3iyk"
   },
   "data_source_boundary": {
@@ -330,11 +330,11 @@
     {
       "n": 16,
       "lane": "Dashboard",
-      "where": "`thylora-executive-dashboard` master `6417b89` live · correction f3a5dd5 ready on the working branch · records 828–844 · gate runs 721136af, 0f3e9aba, 7f1e8d9e, c9ee2bb6, d6242ff4, e9f90e50",
+      "where": "`thylora-executive-dashboard` master `ce64d20` live · records 828–846 · gate runs 721136af, 0f3e9aba, 7f1e8d9e, c9ee2bb6, d6242ff4, e9f90e50, ab7b1470",
       "status": "🟢 LIVE · world front page live, not yet witnessed on the Chairman's iPad",
-      "moved": "Real Number Law lock on in the backend, now complete for every record and edit; tests 297 of 297; custody 1034: Benyn off the page, Aethon / Solin / Vell named on it, protection in four waves (842); five more program revisions; world front page (five places, world clock, live weather, sign-in opens the office); Gemini and Muusy stand in as checkers; Eve kept as THYLORA's voice",
-      "next": "Go live with f3a5dd5; office picture first, on his word; second checks on the revisions and on 842",
-      "needs": "Word to go live; zone names and 33 zones; sign in once on the iPad"
+      "moved": "Real Number Law lock on in the backend, now complete for every record and edit; tests 299 of 299; custody 1035: 33 zones with his zone names; custody 1034: Benyn off the page, Aethon / Solin / Vell named on it, protection in four waves (842); five more program revisions; world front page (five places, world clock, live weather, sign-in opens the office); Gemini and Muusy stand in as checkers; Eve kept as THYLORA's voice",
+      "next": "Office picture first, on his word; second checks on the revisions and on 842",
+      "needs": "Sign in once on the iPad; name for Benin City"
     },
     {
       "n": 25,
