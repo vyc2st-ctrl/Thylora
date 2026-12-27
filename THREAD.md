@@ -1,7 +1,7 @@
 # THYLORA — the whole thread (Lanes Board)
 
 Updated every session, in the same commit as the work (see `CLAUDE.md` §1).
-Last update: 2026-12-27 ET · custody 1035 / ledger 1035 · Corrected front page live; world clock on 33 zones; MuusyMuur Time, Lorran Time and Nuwy Time ruled; protection in waves written; office picture first, on his word
+Last update: 2026-12-27 ET · custody 1041 / ledger 1041 · Office designer, the glass, our money first, exchange sheet, Animal School and C&W wages built and tested on the branch; not live yet
 
 | # | Lane | Where it lives | Status | Moved this session | Next action | Needs from Chairman |
 |---|---|---|---|---|---|---|
@@ -139,3 +139,21 @@ lives in the repo, not in a conversation.
 - ITEM-1040-08 · Warehouse — 🔴 empty: 0 zones, 0 stock, 0 orders in the record. Next to build.
 - ITEM-1037-02 · Ygodo (Benin City) — 🟢 ruled; WORD-YGODO-001, MIRROR-PLACE-YGODO-001 (record 853).
 - SHOW-1040-01, LESSON-1040-01 to 03 — draft 1 in `docs/YGODO-SHOW-AND-LESSONS-1040.md`; second checks open; not posted, not sent.
+
+## Custody 1041 (Sun Dec 27 2026)
+
+Built and tested on the dashboard branch at `c8e9215`. Not live and not applied. Packets: `docs/WORLD-PACKETS-1041.md`.
+
+- ITEM-1041-01 · Office designer, Level 21 — ready; sign-in opens the office only after the Chairman approves it.
+- ITEM-1041-02 · The glass between us and our world — ready; numbers from continuity record 339.
+- ITEM-1041-03 · Our money first, dollars, euros, exchange sheet — ready; the drawn sign waits for his eye.
+- ITEM-1041-04 · C&W accounts and wages — tested, waits to be turned on; 641 time sheets, 111,377.66 (REE).
+- ITEM-1041-05 · Picture rules and the castle yard planned again — written; names, date and position open.
+- ITEM-1041-06 · Waiting Area and prisons — written.
+- ITEM-1041-07 · Animal School lesson one — ready; 12 proposed species wait for his word.
+- ITEM-1041-08 · C&W branches, our quick-service chain — written; five names to search.
+- ITEM-1041-09 · Trust mark — written; nothing sent.
+- ITEM-1041-10 · Serial shape and batches — written.
+- ITEM-1041-11 · The Bringback House paperwork — written; no contact made.
+- ITEM-1041-12 · Green Milk — 🔴 the version he loved, from before custody 562, is to be found first.
+- ITEM-1041-13 · Learning to run a business — outline written.
