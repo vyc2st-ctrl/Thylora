@@ -1,9 +1,9 @@
 # THYLORA HEAD - SPINE FORWARD
-**Checked in:** 2026-12-27 14:32 UTC · **Supabase connector health:** NOT_CHECKED_BY_THIS_WORKFLOW — This GitHub report job does not measure the Supabase connector service health. · **GitHub Actions backend read:** READ_OK — 76 departments; aggregate count only, no department rows read
+**Checked in:** 2026-12-27 15:24 UTC · **Supabase connector health:** NOT_CHECKED_BY_THIS_WORKFLOW — This GitHub report job does not measure the Supabase connector service health. · **GitHub Actions backend read:** READ_OK — 76 departments; aggregate count only, no department rows read
 
 ## Where we left off
-`09f2c88` on `claude/jolly-carson-1j3iyk` · 2026-12-27T08:27:56+00:00  
-Custody 1035: front page and 33-zone clock live
+`4219d4e` on `claude/jolly-carson-1j3iyk` · 2026-12-27T14:32:21+00:00  
+Custody 1037 and 1039: Benin report, lanes board, spine
 
 
 ## Data source boundary
@@ -47,7 +47,7 @@ Research worker last ran 2026-12-26T16:52:35.318Z · 0 leads · 0 provider error
 | revenue recorded | 0 |
 | payouts recorded | 0 |
 | images queued | 1 |
-| commits last 7 days | 35 |
+| commits last 7 days | 36 |
 | days since last commit | 0 |
 
 ## All lanes
@@ -65,7 +65,7 @@ Research worker last ran 2026-12-26T16:52:35.318Z · 0 leads · 0 provider error
 | 10 | First post | 3 drafts | Pick A, B or C | Pick one |
 | 11 | RAE Link media network | Built, held | Apply backend; choose providers | B1–B7 in WR-RAELINK-001 |
 | 12 | Store + memberships | Live surface, purchase buttons gated | Connect checkout | Payment provider |
-| 13 | Shows (Bramble + Wick, Dividend Circle, Green Milk) | Development | Character bibles → pilots | Casting decisions |
+| 13 | Shows (Bramble + Wick, Dividend Circle, Green Milk) | Development · Ygodo show draft 1 | Character bibles → pilots | Casting decisions |
 | 14 | Money (ledger, payouts, GAME-BET-001) | Built, held | Payout provider (highest-cost open decision) | Provider + legal |
 | 15 | Operating logic (ask the next question, preserve source, evidence trail, no frozen system) | Now written into every session | Keep enforcing | — |
 | 17 | Spine Forward check-in | READ_OK · aggregate-only | Keep report separate from product-task execution; build a dedicated authorized product worker | No GitHub secrets needed for this report |
@@ -94,7 +94,7 @@ Research worker last ran 2026-12-26T16:52:35.318Z · 0 leads · 0 provider error
 | 39 | MunzyMuur + transcript-name lock (custody 681) | ASSIGNED | Lock row + override list | — |
 | 40 | Ripple record (backward + forward) | LIVE · first impact rows ever (ripple law existed since 2026-08-30 with 0 rows) | Run backward sweep the moment fabric lands | Approve the migration prompt |
 | 41 | Earth → REE bridge | DESIGNED, one-way | First third-party sale = entry #1 | May REE also come from world production? Refund window and tax reserve: OPEN_AMOUNT |
-| 42 | World stock market | BLOCKED · MISSING_INPUT | Draft share-issuance rule options | Who decides share counts and par value in REE |
+| 42 | World stock market | WAITING · opening money | Draft share-issuance rule options | Who decides share counts and par value in REE |
 | 43 | Factory intake | WAITING | Intake rule: every new product and world business opens a factory session | — |
 | 44 | Code gate (THY-CODE-GATE-001) | FIRST PASS | Every future migration goes through it | Confirm the Ambassador of Code seat (GAP-960-07) |
 | 45 | Bank accounts / control | LEGAL boundary | Read-only feed + agent reconciliation | Name the human or LLC that signs |

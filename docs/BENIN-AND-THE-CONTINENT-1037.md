@@ -65,13 +65,13 @@ The pattern in the names already standing: go back to the older name, then give 
 
 | # | Name | Say it | Comes from |
 |---|---|---|---|
-| 1 | **Ygodo** (TENTATIVE) | ee-GO-doe | Igodo, the first king, whose name the first town carried |
+| 1 | **Ygodo** (RULED, custody 1040) | ee-GO-doe | Igodo, the first king, whose name the first town carried |
 | 2 | Ygodomygodo | ee-go-doe-mee-GO-doe | Igodomigodo, whole |
 | 3 | Ubynu | oo-BEE-noo | Ubinu |
 | 4 | Yldybynu | eel-dee-BEE-noo | Ile-Ibinu, coined in our sound |
 | 5 | Edyo | ED-yo | Edo, the people's own name |
 
-Ygodo is marked first because it is the oldest name and it follows Manahata and Kemyt. It stays off every screen until the Chairman rules. The Edo people are the source of names 1, 2, 3 and 5; a check with an Edo speaker is open.
+Ygodo is marked first because it is the oldest name and it follows Manahata and Kemyt. The Chairman ruled it on December 27, 2026 (custody 1040). The Edo people are the source of names 1, 2, 3 and 5; a check with an Edo speaker is open.
 
 ## 6. Still open
 
