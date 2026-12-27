@@ -1,9 +1,9 @@
 # THYLORA HEAD - SPINE FORWARD
-**Checked in:** 2026-12-27 17:21 UTC · **Supabase connector health:** NOT_CHECKED_BY_THIS_WORKFLOW — This GitHub report job does not measure the Supabase connector service health. · **GitHub Actions backend read:** READ_OK — 76 departments; aggregate count only, no department rows read
+**Checked in:** 2026-12-27 18:30 UTC · **Supabase connector health:** NOT_CHECKED_BY_THIS_WORKFLOW — This GitHub report job does not measure the Supabase connector service health. · **GitHub Actions backend read:** READ_OK — 76 departments; aggregate count only, no department rows read
 
 ## Where we left off
-`06cec3c` on `claude/jolly-carson-1j3iyk` · 2026-12-27T16:13:37+00:00  
-Custody 1041: live state recorded
+`f4464ae` on `claude/jolly-carson-1j3iyk` · 2026-12-27T17:21:34+00:00  
+World packets for custody 1042: chain and parts house, shop service, older technology, juke joint, relaunch, picture laws; lanes board and spine
 
 
 ## Data source boundary
@@ -30,8 +30,8 @@ Research worker last ran 2026-12-26T16:52:35.318Z · 0 leads · 0 provider error
 ## Mathematics
 | Measure | Value |
 |---|---|
-| lanes total | 66 |
-| lanes waiting on chairman | 46 |
+| lanes total | 69 |
+| lanes waiting on chairman | 49 |
 | family seats named | 0 / 30 |
 | family percent named | 0 |
 | open research tasks | 30 |
@@ -47,7 +47,7 @@ Research worker last ran 2026-12-26T16:52:35.318Z · 0 leads · 0 provider error
 | revenue recorded | 0 |
 | payouts recorded | 0 |
 | images queued | 1 |
-| commits last 7 days | 37 |
+| commits last 7 days | 38 |
 | days since last commit | 0 |
 
 ## All lanes
@@ -115,10 +115,13 @@ Research worker last ran 2026-12-26T16:52:35.318Z · 0 leads · 0 provider error
 | 60 | Idea ledger | CAPTURED | Departments pick them up one at a time | 974 |
 | 61 | Our companies | 🟢 LIVE | First payday check; supplier prices | — |
 | 62 | C&W shop floor + help package | 🟢 LIVE, practice cars | Customer screen; labour price | Walk one car through |
-| 63 | Maksylyn + Torvelle | WORKING NAMES | Trademark office search | Keep or change the names |
+| 63 | Prekalu's + Torvelle | 🟢 PREKALU'S LIVE | Trademark office search | Keep or change Torvelle |
 | 64 | Ask Ersatz case 1, treaties, heritage | READY, NOT SENT | Receipt and repair papers; tree file | His word before anything goes out |
 | 65 | Green Milk | DRAFT 1 | Family answers four questions | His lines |
 | 66 | Juke joint · seed relaunch · picture laws | DRAFTED | Sources for road and prices; seed clip | Re-attach the seed video |
+| 67 | Social media desk | 🟢 LIVE, nothing posted | Connect Metricool; remake the news video with the right date | His yes on each post |
+| 68 | Guest cookbook, show, comic | DRAFT 1, NOT SENT | Send the letter | His word to send |
+| 69 | His voice, full size | 🟢 IN USE | Use it in every caption | Tell us which lines sound like him |
 
 ## The world
 **Companies**

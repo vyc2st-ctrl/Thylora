@@ -1,7 +1,7 @@
 # THYLORA — the whole thread (Lanes Board)
 
 Updated every session, in the same commit as the work (see `CLAUDE.md` §1).
-Last update: 2026-12-27 ET · custody 1042 / ledger 1042 · 181 named workers in seven companies, C&W shop floor, Store Hall zones, the R sign and the animals live
+Last update: 2026-12-27 ET · custody 1043 / ledger 1043 · Prekalu's open beside C&W, social media desk live with 9 people, 210 named workers
 
 | # | Lane | Where it lives | Status | Moved this session | Next action | Needs from Chairman |
 |---|---|---|---|---|---|---|
@@ -65,12 +65,15 @@ Last update: 2026-12-27 ET · custody 1042 / ledger 1042 · 181 named workers in
 | 58 | **No stall on the Chairman / ACTIVE means proven** | WR-NO-STALL-972 · scheduled worker | **READY, PAUSED** | 22 internal items assigned to the scheduled worker; worker created but paused because it has no backend connector | Chairman adds the Supabase connector to the scheduled task, then turns it on | 974 |
 | 59 | **Chairman hard gates** | WR-CHAIRMAN-GATES-974 · CLAUDE.md §4 | **LOCKED** | 13 gates every agent loads at check-in | — | 974 |
 | 60 | **Idea ledger** | `IDEA-974-01..50` | **CAPTURED** | 50 ideas from 974 routed to departments | Departments pick them up one at a time | 974 |
-| 61 | **Our companies** | dashboard `/company.html` · backend employment and accounts | 🟢 **LIVE** | 181 named workers, seven companies funded, 8 supplier links | First payday check; supplier prices | — |
+| 61 | **Our companies** | dashboard `/company.html` · backend employment and accounts | 🟢 **LIVE** | 210 named workers, eight companies funded, 8 supplier links | First payday check; supplier prices | — |
 | 62 | **C&W shop floor + help package** | `/company.html` · `docs/WORLD-PACKETS-1042.md` 3 | 🟢 **LIVE, practice cars** | Head here now, two people a car, only worked time counts | Customer screen; labour price | Walk one car through |
-| 63 | **Maksylyn + Torvelle** | `docs/WORLD-PACKETS-1042.md` 1, 2 | **WORKING NAMES** | Names, meanings, first part to redesign | Trademark office search | Keep or change the names |
+| 63 | **Prekalu's + Torvelle** | `/company.html` · `docs/WORLD-PACKETS-1043.md` 1 | 🟢 **PREKALU'S LIVE** | His name for the chain; 20 people, its own shop floor, separate from C&W | Trademark office search | Keep or change Torvelle |
 | 64 | **Ask Ersatz case 1, treaties, heritage** | backend continuity 860 · private file | **READY, NOT SENT** | 9 questions, 7-step road, 3 scripts, treaty memo, record plan | Receipt and repair papers; tree file | His word before anything goes out |
 | 65 | **Green Milk** | private file | **DRAFT 1** | Reopened by custody 1042; set about 1949 | Family answers four questions | His lines |
 | 66 | **Juke joint · seed relaunch · picture laws** | `docs/WORLD-PACKETS-1042.md` 5, 6, 7 | **DRAFTED** | 1939 room, nine-shot relaunch, five additions | Sources for road and prices; seed clip | Re-attach the seed video |
+| 67 | **Social media desk** | `/social-desk.html` · `docs/WORLD-PACKETS-1043.md` 2 | 🟢 **LIVE, nothing posted** | 9 people, 12 posts: 5 ready, 7 still being worked on | Connect Metricool; remake the news video with the right date | His yes on each post |
+| 68 | **Guest cookbook, show, comic** | private file | **DRAFT 1, NOT SENT** | Offer letter, companion idea, terms, sample scene | Send the letter | His word to send |
+| 69 | **His voice, full size** | private file · `docs/WORLD-PACKETS-1043.md` 3 | 🟢 **IN USE** | Guide with his own lines, 12 words | Use it in every caption | Tell us which lines sound like him |
 
 ## Why the "one topic" problem kept coming back — and the fix
 Chat memory resets between sessions, so a promise made in chat dies with the chat.

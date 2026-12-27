@@ -1,10 +1,10 @@
 {
   "header": "THYLORA HEAD - SPINE FORWARD",
-  "checked_in_at": "2026-12-27T17:21:17.632Z",
+  "checked_in_at": "2026-12-27T18:30:36.610Z",
   "left_off": {
-    "commit": "06cec3c",
-    "message": "Custody 1041: live state recorded",
-    "at": "2026-12-27T16:13:37+00:00",
+    "commit": "f4464ae",
+    "message": "World packets for custody 1042: chain and parts house, shop service, older technology, juke joint, relaunch, picture laws; lanes board and spine",
+    "at": "2026-12-27T17:21:34+00:00",
     "branch": "claude/jolly-carson-1j3iyk"
   },
   "data_source_boundary": {
@@ -22,8 +22,8 @@
     "detail": "76 departments; aggregate count only, no department rows read"
   },
   "mathematics": {
-    "lanes_total": 66,
-    "lanes_waiting_on_chairman": 46,
+    "lanes_total": 69,
+    "lanes_waiting_on_chairman": 49,
     "family_seats_named": "0 / 30",
     "family_percent_named": 0,
     "open_research_tasks": 30,
@@ -39,7 +39,7 @@
     "revenue_recorded": 0,
     "payouts_recorded": 0,
     "images_queued": 1,
-    "commits_last_7_days": 37,
+    "commits_last_7_days": 38,
     "days_since_last_commit": 0
   },
   "working": [
@@ -665,7 +665,7 @@
       "lane": "Our companies",
       "where": "dashboard `/company.html` · backend employment and accounts",
       "status": "🟢 LIVE",
-      "moved": "181 named workers, seven companies funded, 8 supplier links",
+      "moved": "210 named workers, eight companies funded, 8 supplier links",
       "next": "First payday check; supplier prices",
       "needs": "—"
     },
@@ -680,12 +680,12 @@
     },
     {
       "n": 63,
-      "lane": "Maksylyn + Torvelle",
-      "where": "`docs/WORLD-PACKETS-1042.md` 1, 2",
-      "status": "WORKING NAMES",
-      "moved": "Names, meanings, first part to redesign",
+      "lane": "Prekalu's + Torvelle",
+      "where": "`/company.html` · `docs/WORLD-PACKETS-1043.md` 1",
+      "status": "🟢 PREKALU'S LIVE",
+      "moved": "His name for the chain; 20 people, its own shop floor, separate from C&W",
       "next": "Trademark office search",
-      "needs": "Keep or change the names"
+      "needs": "Keep or change Torvelle"
     },
     {
       "n": 64,
@@ -713,6 +713,33 @@
       "moved": "1939 room, nine-shot relaunch, five additions",
       "next": "Sources for road and prices; seed clip",
       "needs": "Re-attach the seed video"
+    },
+    {
+      "n": 67,
+      "lane": "Social media desk",
+      "where": "`/social-desk.html` · `docs/WORLD-PACKETS-1043.md` 2",
+      "status": "🟢 LIVE, nothing posted",
+      "moved": "9 people, 12 posts: 5 ready, 7 still being worked on",
+      "next": "Connect Metricool; remake the news video with the right date",
+      "needs": "His yes on each post"
+    },
+    {
+      "n": 68,
+      "lane": "Guest cookbook, show, comic",
+      "where": "private file",
+      "status": "DRAFT 1, NOT SENT",
+      "moved": "Offer letter, companion idea, terms, sample scene",
+      "next": "Send the letter",
+      "needs": "His word to send"
+    },
+    {
+      "n": 69,
+      "lane": "His voice, full size",
+      "where": "private file · `docs/WORLD-PACKETS-1043.md` 3",
+      "status": "🟢 IN USE",
+      "moved": "Guide with his own lines, 12 words",
+      "next": "Use it in every caption",
+      "needs": "Tell us which lines sound like him"
     }
   ],
   "world": {

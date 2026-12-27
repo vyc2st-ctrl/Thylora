@@ -3,7 +3,11 @@
 December 27, 2026. Working drafts. Anything sent outward, and every picture, waits for the Chairman's word.
 Worker names, family names and the first Ask Ersatz case stay in the backend and in private files, never here.
 
-## 1. The chain: MAKSYLYN (MAX-uh-lin)
+## 1. The chain: PREKALU'S
+
+- **The name is the Chairman's** (custody 1043). It replaces the working name Maksylyn. Prekalu's and C&W are separate companies. The place name Prekalu stays as it is.
+
+### Earlier working name, kept for the record: MAKSYLYN (MAX-uh-lin)
 
 - **Sounds like** an axle turning. Starts with M. Is not spelled like anything on Earth's car.
 - **Means more than an axle:** *the still part that lets everything else turn.* People use it off the shop floor too: "She's the maksylyn of that family."
