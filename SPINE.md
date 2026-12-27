@@ -1,9 +1,9 @@
 # THYLORA HEAD - SPINE FORWARD
-**Checked in:** 2026-12-27 20:09 UTC · **Supabase connector health:** NOT_CHECKED_BY_THIS_WORKFLOW — This GitHub report job does not measure the Supabase connector service health. · **GitHub Actions backend read:** READ_OK — 78 departments; aggregate count only, no department rows read
+**Checked in:** 2026-12-27 20:22 UTC · **Supabase connector health:** NOT_CHECKED_BY_THIS_WORKFLOW — This GitHub report job does not measure the Supabase connector service health. · **GitHub Actions backend read:** READ_OK — 78 departments; aggregate count only, no department rows read
 
 ## Where we left off
-`5fe6639` on `claude/jolly-carson-1j3iyk` · 2026-12-27T18:30:56+00:00  
-Record custody 1043: Prekalu's, social media desk, picture rules, voice
+`7756fac` on `claude/jolly-carson-1j3iyk` · 2026-12-27T20:11:54+00:00  
+Custody 1044: world packets, lanes to 74, spine
 
 
 ## Data source boundary
@@ -30,8 +30,8 @@ Research worker last ran 2026-12-26T16:52:35.318Z · 0 leads · 0 provider error
 ## Mathematics
 | Measure | Value |
 |---|---|
-| lanes total | 74 |
-| lanes waiting on chairman | 50 |
+| lanes total | 75 |
+| lanes waiting on chairman | 51 |
 | family seats named | 0 / 30 |
 | family percent named | 0 |
 | open research tasks | 30 |
@@ -47,7 +47,7 @@ Research worker last ran 2026-12-26T16:52:35.318Z · 0 leads · 0 provider error
 | revenue recorded | 0 |
 | payouts recorded | 0 |
 | images queued | 1 |
-| commits last 7 days | 39 |
+| commits last 7 days | 40 |
 | days since last commit | 0 |
 
 ## All lanes
@@ -127,6 +127,7 @@ Research worker last ran 2026-12-26T16:52:35.318Z · 0 leads · 0 provider error
 | 72 | Start with your names · family stories | 🟢 LIVE | First outside family walks through it | — |
 | 73 | Picture questions + newsroom makeover | 24 QUESTIONS LOCKED | Newsroom answers, then his word to make pictures | — |
 | 74 | The starters: after the Super Bowl | PLANNED TO FEB 15, 2027 | Rosters and four commissioners | — |
+| 75 | Our money sign | 🟢 LIVE | Match it to his original picture | Send the original picture again |
 
 ## The world
 **Companies**

@@ -1,10 +1,10 @@
 {
   "header": "THYLORA HEAD - SPINE FORWARD",
-  "checked_in_at": "2026-12-27T20:09:33.245Z",
+  "checked_in_at": "2026-12-27T20:22:25.972Z",
   "left_off": {
-    "commit": "5fe6639",
-    "message": "Record custody 1043: Prekalu's, social media desk, picture rules, voice",
-    "at": "2026-12-27T18:30:56+00:00",
+    "commit": "7756fac",
+    "message": "Custody 1044: world packets, lanes to 74, spine",
+    "at": "2026-12-27T20:11:54+00:00",
     "branch": "claude/jolly-carson-1j3iyk"
   },
   "data_source_boundary": {
@@ -22,8 +22,8 @@
     "detail": "78 departments; aggregate count only, no department rows read"
   },
   "mathematics": {
-    "lanes_total": 74,
-    "lanes_waiting_on_chairman": 50,
+    "lanes_total": 75,
+    "lanes_waiting_on_chairman": 51,
     "family_seats_named": "0 / 30",
     "family_percent_named": 0,
     "open_research_tasks": 30,
@@ -39,7 +39,7 @@
     "revenue_recorded": 0,
     "payouts_recorded": 0,
     "images_queued": 1,
-    "commits_last_7_days": 39,
+    "commits_last_7_days": 40,
     "days_since_last_commit": 0
   },
   "working": [
@@ -785,6 +785,15 @@
       "moved": "Dates and what must be true at each one",
       "next": "Rosters and four commissioners",
       "needs": "—"
+    },
+    {
+      "n": 75,
+      "lane": "Our money sign",
+      "where": "dashboard `js/ree.js` · backend REE-VISUAL-001",
+      "status": "🟢 LIVE",
+      "moved": "Smaller than the number 1, line from the top point to the bottom point, one size on every screen",
+      "next": "Match it to his original picture",
+      "needs": "Send the original picture again"
     }
   ],
   "world": {
