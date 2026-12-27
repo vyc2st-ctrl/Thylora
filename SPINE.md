@@ -1,9 +1,9 @@
 # THYLORA HEAD - SPINE FORWARD
-**Checked in:** 2026-12-27 01:03 UTC · **Supabase connector health:** NOT_CHECKED_BY_THIS_WORKFLOW — This GitHub report job does not measure the Supabase connector service health. · **GitHub Actions backend read:** READ_OK — 76 departments; aggregate count only, no department rows read
+**Checked in:** 2026-12-27 01:24 UTC · **Supabase connector health:** NOT_CHECKED_BY_THIS_WORKFLOW — This GitHub report job does not measure the Supabase connector service health. · **GitHub Actions backend read:** READ_OK — 76 departments; aggregate count only, no department rows read
 
 ## Where we left off
-`c327a93` on `claude/jolly-carson-1j3iyk` · 2026-12-27T01:02:32+00:00  
-Custody 1033: lock complete, five more revisions, L46 finish connected work
+`0c5d378` on `claude/jolly-carson-1j3iyk` · 2026-12-27T01:03:55+00:00  
+World front page live at 6417b89; pictures held
 
 
 ## Data source boundary
@@ -47,7 +47,7 @@ Research worker last ran 2026-12-26T16:52:35.318Z · 0 leads · 0 provider error
 | revenue recorded | 0 |
 | payouts recorded | 0 |
 | images queued | 1 |
-| commits last 7 days | 34 |
+| commits last 7 days | 35 |
 | days since last commit | 0 |
 
 ## All lanes
@@ -76,7 +76,7 @@ Research worker last ran 2026-12-26T16:52:35.318Z · 0 leads · 0 provider error
 | 22 | REE value + Ma Sweet banknote | PROPOSED | Chairman confirms anchor + unit + that her note IS the REE note | Yes/no on all three |
 | 23 | Ma Sweet (great-grandmother, came out of Canada) | FAMILY_TOLD · photo received | Census + Tennessee death-certificate tests once side and name are known | Kid Wright's mother or Hester Harris's? Her given name? |
 | 24 | Thread sync | POSTED | Every thread reads the bus first | — |
-| 16 | Dashboard | 🟢 LIVE · world front page live, not yet witnessed on the Chairman's iPad | Hang the pictures on his word; second checks on the ten revisions | Sign in once on the iPad; which picture first |
+| 16 | Dashboard | 🟢 LIVE · world front page live, not yet witnessed on the Chairman's iPad | Go live with f3a5dd5; office picture first, on his word; second checks on the revisions and on 842 | Word to go live; zone names and 33 zones; sign in once on the iPad |
 | 25 | Opportunity & Collaboration Department (15 lanes L01–L15) | DESIGN_ACTIVE · 15 lane cards in backend | L01 internal dry-run packet; L03 packet templates; L10 hotel checklist | Which rail is canonical for off-storefront orders; release of one offer when ready |
 | 26 | Rail-independent orders + Cash App | DDL VALIDATED locally, HELD | Read the account's merchant category code (MCC); apply DDL only after Chairman approval | Approve DDL; choose the canonical rail |
 | 27 | Medical-practice systems (L11) | BLOCKED: MISSING_INPUT | Capture his words, then build the 10-stage map | The journey in his own words |
