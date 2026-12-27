@@ -1,10 +1,10 @@
 {
   "header": "THYLORA HEAD - SPINE FORWARD",
-  "checked_in_at": "2026-12-27T16:13:36.854Z",
+  "checked_in_at": "2026-12-27T17:21:17.632Z",
   "left_off": {
-    "commit": "3e9a202",
-    "message": "Custody 1041: world packets draft 1, lanes updated",
-    "at": "2026-12-27T16:08:27+00:00",
+    "commit": "06cec3c",
+    "message": "Custody 1041: live state recorded",
+    "at": "2026-12-27T16:13:37+00:00",
     "branch": "claude/jolly-carson-1j3iyk"
   },
   "data_source_boundary": {
@@ -22,8 +22,8 @@
     "detail": "76 departments; aggregate count only, no department rows read"
   },
   "mathematics": {
-    "lanes_total": 60,
-    "lanes_waiting_on_chairman": 41,
+    "lanes_total": 66,
+    "lanes_waiting_on_chairman": 46,
     "family_seats_named": "0 / 30",
     "family_percent_named": 0,
     "open_research_tasks": 30,
@@ -330,7 +330,7 @@
     {
       "n": 16,
       "lane": "Dashboard",
-      "where": "`thylora-executive-dashboard` master `312debc` live, branch equal · records 828–850 · gate runs 721136af, 0f3e9aba, 7f1e8d9e, c9ee2bb6, d6242ff4, e9f90e50, ab7b1470",
+      "where": "`thylora-executive-dashboard` master `7165b23` live, branch equal · records 828–850 · gate runs 721136af, 0f3e9aba, 7f1e8d9e, c9ee2bb6, d6242ff4, e9f90e50, ab7b1470",
       "status": "🟢 LIVE · witnessed on the Chairman's iPad, Dec 27, 9:22 AM ET",
       "moved": "Custody 1037 and 1039: old-copy notice, build check once a minute, iPad edges ready on the branch, tests 301 of 301; QYRISV and reference-read repair written and tested, not applied; THYLORA reviews 13 and 14 leave the pass to the Chairman",
       "next": "Gate run, apply, push, read back once he says yes; office picture first, on his word",
@@ -659,6 +659,60 @@
       "moved": "50 ideas from 974 routed to departments",
       "next": "Departments pick them up one at a time",
       "needs": "974"
+    },
+    {
+      "n": 61,
+      "lane": "Our companies",
+      "where": "dashboard `/company.html` · backend employment and accounts",
+      "status": "🟢 LIVE",
+      "moved": "181 named workers, seven companies funded, 8 supplier links",
+      "next": "First payday check; supplier prices",
+      "needs": "—"
+    },
+    {
+      "n": 62,
+      "lane": "C&W shop floor + help package",
+      "where": "`/company.html` · `docs/WORLD-PACKETS-1042.md` 3",
+      "status": "🟢 LIVE, practice cars",
+      "moved": "Head here now, two people a car, only worked time counts",
+      "next": "Customer screen; labour price",
+      "needs": "Walk one car through"
+    },
+    {
+      "n": 63,
+      "lane": "Maksylyn + Torvelle",
+      "where": "`docs/WORLD-PACKETS-1042.md` 1, 2",
+      "status": "WORKING NAMES",
+      "moved": "Names, meanings, first part to redesign",
+      "next": "Trademark office search",
+      "needs": "Keep or change the names"
+    },
+    {
+      "n": 64,
+      "lane": "Ask Ersatz case 1, treaties, heritage",
+      "where": "backend continuity 860 · private file",
+      "status": "READY, NOT SENT",
+      "moved": "9 questions, 7-step road, 3 scripts, treaty memo, record plan",
+      "next": "Receipt and repair papers; tree file",
+      "needs": "His word before anything goes out"
+    },
+    {
+      "n": 65,
+      "lane": "Green Milk",
+      "where": "private file",
+      "status": "DRAFT 1",
+      "moved": "Reopened by custody 1042; set about 1949",
+      "next": "Family answers four questions",
+      "needs": "His lines"
+    },
+    {
+      "n": 66,
+      "lane": "Juke joint · seed relaunch · picture laws",
+      "where": "`docs/WORLD-PACKETS-1042.md` 5, 6, 7",
+      "status": "DRAFTED",
+      "moved": "1939 room, nine-shot relaunch, five additions",
+      "next": "Sources for road and prices; seed clip",
+      "needs": "Re-attach the seed video"
     }
   ],
   "world": {

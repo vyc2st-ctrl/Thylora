@@ -1,9 +1,9 @@
 # THYLORA HEAD - SPINE FORWARD
-**Checked in:** 2026-12-27 16:13 UTC · **Supabase connector health:** NOT_CHECKED_BY_THIS_WORKFLOW — This GitHub report job does not measure the Supabase connector service health. · **GitHub Actions backend read:** READ_OK — 76 departments; aggregate count only, no department rows read
+**Checked in:** 2026-12-27 17:21 UTC · **Supabase connector health:** NOT_CHECKED_BY_THIS_WORKFLOW — This GitHub report job does not measure the Supabase connector service health. · **GitHub Actions backend read:** READ_OK — 76 departments; aggregate count only, no department rows read
 
 ## Where we left off
-`3e9a202` on `claude/jolly-carson-1j3iyk` · 2026-12-27T16:08:27+00:00  
-Custody 1041: world packets draft 1, lanes updated
+`06cec3c` on `claude/jolly-carson-1j3iyk` · 2026-12-27T16:13:37+00:00  
+Custody 1041: live state recorded
 
 
 ## Data source boundary
@@ -30,8 +30,8 @@ Research worker last ran 2026-12-26T16:52:35.318Z · 0 leads · 0 provider error
 ## Mathematics
 | Measure | Value |
 |---|---|
-| lanes total | 60 |
-| lanes waiting on chairman | 41 |
+| lanes total | 66 |
+| lanes waiting on chairman | 46 |
 | family seats named | 0 / 30 |
 | family percent named | 0 |
 | open research tasks | 30 |
@@ -113,6 +113,12 @@ Research worker last ran 2026-12-26T16:52:35.318Z · 0 leads · 0 provider error
 | 58 | No stall on the Chairman / ACTIVE means proven | READY, PAUSED | Chairman adds the Supabase connector to the scheduled task, then turns it on | 974 |
 | 59 | Chairman hard gates | LOCKED | — | 974 |
 | 60 | Idea ledger | CAPTURED | Departments pick them up one at a time | 974 |
+| 61 | Our companies | 🟢 LIVE | First payday check; supplier prices | — |
+| 62 | C&W shop floor + help package | 🟢 LIVE, practice cars | Customer screen; labour price | Walk one car through |
+| 63 | Maksylyn + Torvelle | WORKING NAMES | Trademark office search | Keep or change the names |
+| 64 | Ask Ersatz case 1, treaties, heritage | READY, NOT SENT | Receipt and repair papers; tree file | His word before anything goes out |
+| 65 | Green Milk | DRAFT 1 | Family answers four questions | His lines |
+| 66 | Juke joint · seed relaunch · picture laws | DRAFTED | Sources for road and prices; seed clip | Re-attach the seed video |
 
 ## The world
 **Companies**

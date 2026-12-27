@@ -1,7 +1,7 @@
 # THYLORA — the whole thread (Lanes Board)
 
 Updated every session, in the same commit as the work (see `CLAUDE.md` §1).
-Last update: 2026-12-27 ET · custody 1041 / ledger 1041 · Office designer, the glass, our money first, exchange sheet, Animal School and C&W wages live
+Last update: 2026-12-27 ET · custody 1042 / ledger 1042 · 181 named workers in seven companies, C&W shop floor, Store Hall zones, the R sign and the animals live
 
 | # | Lane | Where it lives | Status | Moved this session | Next action | Needs from Chairman |
 |---|---|---|---|---|---|---|
@@ -28,7 +28,7 @@ Last update: 2026-12-27 ET · custody 1041 / ledger 1041 · Office designer, the
 | 22 | **REE value + Ma Sweet banknote** | backend `currency_visual_registry` REE-VALUE-ANCHOR-PROPOSAL-654 | **PROPOSED** | 1 REE ≈ 1 EUR buying power; 100 minor units; name idea "sweet"; blue note, her portrait and clothes, her people on the back | Chairman confirms anchor + unit + that her note IS the REE note | Yes/no on all three |
 | 23 | **Ma Sweet (great-grandmother, came out of Canada)** | backend `genealogy_research_intake` GEN-MAT-MASWEET-001 (FAMILY_RESTRICTED) | **FAMILY_TOLD · photo received** | Recorded; nation UNVERIFIED | Census + Tennessee death-certificate tests once side and name are known | Kid Wright's mother or Hester Harris's? Her given name? |
 | 24 | **Thread sync** | backend `thylora_thread_handoff_bus` THY-HANDOFF-654-MASWEET-REE-SYNC | **POSTED** | Rule: read both heads before writes · obey ledger guard · claim lanes on the bus · proposals stay PROPOSED | Every thread reads the bus first | — |
-| 16 | **Dashboard** | `thylora-executive-dashboard` master `312debc` live, branch equal · records 828–850 · gate runs 721136af, 0f3e9aba, 7f1e8d9e, c9ee2bb6, d6242ff4, e9f90e50, ab7b1470 | 🟢 **LIVE · witnessed on the Chairman's iPad, Dec 27, 9:22 AM ET** | Custody 1037 and 1039: old-copy notice, build check once a minute, iPad edges ready on the branch, tests 301 of 301; QYRISV and reference-read repair written and tested, not applied; THYLORA reviews 13 and 14 leave the pass to the Chairman | Gate run, apply, push, read back once he says yes; office picture first, on his word | Yes to the update |
+| 16 | **Dashboard** | `thylora-executive-dashboard` master `7165b23` live, branch equal · records 828–850 · gate runs 721136af, 0f3e9aba, 7f1e8d9e, c9ee2bb6, d6242ff4, e9f90e50, ab7b1470 | 🟢 **LIVE · witnessed on the Chairman's iPad, Dec 27, 9:22 AM ET** | Custody 1037 and 1039: old-copy notice, build check once a minute, iPad edges ready on the branch, tests 301 of 301; QYRISV and reference-read repair written and tested, not applied; THYLORA reviews 13 and 14 leave the pass to the Chairman | Gate run, apply, push, read back once he says yes; office picture first, on his word | Yes to the update |
 | 25 | **Opportunity & Collaboration Department** (15 lanes L01–L15) | `workrooms/WR-OPP-COLLAB-675.md` · backend `WR-OPP-COLLAB-675` | **DESIGN_ACTIVE · 15 lane cards in backend** | Custody 675 captured verbatim; 15 cards with 18 fields each; 15 custody movements; 4 gap rows; ChatGPT review (provisional) | L01 internal dry-run packet; L03 packet templates; L10 hotel checklist | Which rail is canonical for off-storefront orders; release of one offer when ready |
 | 26 | **Rail-independent orders + Cash App** | `db/opp-collab-675/` · MATH-ORDER-CUSTODY-675 (PROPOSED) | **DDL VALIDATED locally, HELD** | Live read: Stripe live account has 0 charges; Cash App Pay is turned on in Stripe but has never been used (B2C/US/USD only); Shopify has 1 witnessed sale (the Chairman's own) | Read the account's merchant category code (MCC); apply DDL only after Chairman approval | Approve DDL; choose the canonical rail |
 | 27 | **Medical-practice systems (L11)** | backend L11 · GAP-675-04 | **BLOCKED: MISSING_INPUT** | Searched custody: the Chairman's pain-practice journey is not recorded anywhere | Capture his words, then build the 10-stage map | The journey in his own words |
@@ -65,6 +65,12 @@ Last update: 2026-12-27 ET · custody 1041 / ledger 1041 · Office designer, the
 | 58 | **No stall on the Chairman / ACTIVE means proven** | WR-NO-STALL-972 · scheduled worker | **READY, PAUSED** | 22 internal items assigned to the scheduled worker; worker created but paused because it has no backend connector | Chairman adds the Supabase connector to the scheduled task, then turns it on | 974 |
 | 59 | **Chairman hard gates** | WR-CHAIRMAN-GATES-974 · CLAUDE.md §4 | **LOCKED** | 13 gates every agent loads at check-in | — | 974 |
 | 60 | **Idea ledger** | `IDEA-974-01..50` | **CAPTURED** | 50 ideas from 974 routed to departments | Departments pick them up one at a time | 974 |
+| 61 | **Our companies** | dashboard `/company.html` · backend employment and accounts | 🟢 **LIVE** | 181 named workers, seven companies funded, 8 supplier links | First payday check; supplier prices | — |
+| 62 | **C&W shop floor + help package** | `/company.html` · `docs/WORLD-PACKETS-1042.md` 3 | 🟢 **LIVE, practice cars** | Head here now, two people a car, only worked time counts | Customer screen; labour price | Walk one car through |
+| 63 | **Maksylyn + Torvelle** | `docs/WORLD-PACKETS-1042.md` 1, 2 | **WORKING NAMES** | Names, meanings, first part to redesign | Trademark office search | Keep or change the names |
+| 64 | **Ask Ersatz case 1, treaties, heritage** | backend continuity 860 · private file | **READY, NOT SENT** | 9 questions, 7-step road, 3 scripts, treaty memo, record plan | Receipt and repair papers; tree file | His word before anything goes out |
+| 65 | **Green Milk** | private file | **DRAFT 1** | Reopened by custody 1042; set about 1949 | Family answers four questions | His lines |
+| 66 | **Juke joint · seed relaunch · picture laws** | `docs/WORLD-PACKETS-1042.md` 5, 6, 7 | **DRAFTED** | 1939 room, nine-shot relaunch, five additions | Sources for road and prices; seed clip | Re-attach the seed video |
 
 ## Why the "one topic" problem kept coming back — and the fix
 Chat memory resets between sessions, so a promise made in chat dies with the chat.
