@@ -1,9 +1,9 @@
 # THYLORA HEAD - SPINE FORWARD
-**Checked in:** 2026-12-27 00:48 UTC · **Supabase connector health:** NOT_CHECKED_BY_THIS_WORKFLOW — This GitHub report job does not measure the Supabase connector service health. · **GitHub Actions backend read:** READ_OK — 76 departments; aggregate count only, no department rows read
+**Checked in:** 2026-12-27 00:52 UTC · **Supabase connector health:** NOT_CHECKED_BY_THIS_WORKFLOW — This GitHub report job does not measure the Supabase connector service health. · **GitHub Actions backend read:** READ_OK — 76 departments; aggregate count only, no department rows read
 
 ## Where we left off
-`9410d22` on `claude/jolly-carson-1j3iyk` · 2026-12-27T00:45:41+00:00  
-Custody 1029-1030: lock on, world front page prepared, stand-in checkers
+`eb5b25b` on `claude/jolly-carson-1j3iyk` · 2026-12-27T00:49:02+00:00  
+Custody 1031: lock widened to build and amendment records
 
 
 ## Data source boundary
@@ -47,7 +47,7 @@ Research worker last ran 2026-12-26T16:52:35.318Z · 0 leads · 0 provider error
 | revenue recorded | 0 |
 | payouts recorded | 0 |
 | images queued | 1 |
-| commits last 7 days | 31 |
+| commits last 7 days | 32 |
 | days since last commit | 0 |
 
 ## All lanes
