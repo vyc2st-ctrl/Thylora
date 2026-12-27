@@ -1,10 +1,10 @@
 {
   "header": "THYLORA HEAD - SPINE FORWARD",
-  "checked_in_at": "2026-12-27T20:22:25.972Z",
+  "checked_in_at": "2026-12-27T21:06:10.591Z",
   "left_off": {
-    "commit": "7756fac",
-    "message": "Custody 1044: world packets, lanes to 74, spine",
-    "at": "2026-12-27T20:11:54+00:00",
+    "commit": "23fea06",
+    "message": "Custody 1045: money sign lane, spine",
+    "at": "2026-12-27T20:22:26+00:00",
     "branch": "claude/jolly-carson-1j3iyk"
   },
   "data_source_boundary": {
@@ -22,8 +22,8 @@
     "detail": "78 departments; aggregate count only, no department rows read"
   },
   "mathematics": {
-    "lanes_total": 75,
-    "lanes_waiting_on_chairman": 51,
+    "lanes_total": 77,
+    "lanes_waiting_on_chairman": 53,
     "family_seats_named": "0 / 30",
     "family_percent_named": 0,
     "open_research_tasks": 30,
@@ -39,7 +39,7 @@
     "revenue_recorded": 0,
     "payouts_recorded": 0,
     "images_queued": 1,
-    "commits_last_7_days": 40,
+    "commits_last_7_days": 41,
     "days_since_last_commit": 0
   },
   "working": [
@@ -790,10 +790,28 @@
       "n": 75,
       "lane": "Our money sign",
       "where": "dashboard `js/ree.js` · backend REE-VISUAL-001",
-      "status": "🟢 LIVE",
+      "status": "🟢 LIVE, smaller one on the branch",
       "moved": "Smaller than the number 1, line from the top point to the bottom point, one size on every screen",
       "next": "Match it to his original picture",
       "needs": "Send the original picture again"
+    },
+    {
+      "n": 76,
+      "lane": "Full staff, 25-hour week, bonus",
+      "where": "`docs/WORLD-PACKETS-1046.md` 1 to 3",
+      "status": "WRITTEN, NOT ON",
+      "moved": "1,364 people planned, same weekly wage, two weeks' bonus",
+      "next": "Database save needs his yes",
+      "needs": "Say go"
+    },
+    {
+      "n": 77,
+      "lane": "Names, songs, council, Post Watch, buying stories",
+      "where": "`docs/WORLD-PACKETS-1046.md` 5 to 12",
+      "status": "DRAFT 1",
+      "moved": "Six songs, seven names, four council seats",
+      "next": "Move into the backend",
+      "needs": "Pick names"
     }
   ],
   "world": {

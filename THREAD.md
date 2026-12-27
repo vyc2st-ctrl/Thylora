@@ -79,7 +79,9 @@ Last update: 2026-12-27 ET · custody 1045 / ledger 1045 · our money sign redra
 | 72 | **Start with your names · family stories** | `/roots.html` · `/family-stories.html` | 🟢 **LIVE** | Free record steps by birth year; each person's own words saved as told | First outside family walks through it | — |
 | 73 | **Picture questions + newsroom makeover** | backend `thylora_picture_questions` | **24 QUESTIONS LOCKED** | No picture without sourced, second-checked answers | Newsroom answers, then his word to make pictures | — |
 | 74 | **The starters: after the Super Bowl** | `docs/WORLD-PACKETS-1044.md` 8 | **PLANNED TO FEB 15, 2027** | Dates and what must be true at each one | Rosters and four commissioners | — |
-| 75 | **Our money sign** | dashboard `js/ree.js` · backend REE-VISUAL-001 | 🟢 **LIVE** | Smaller than the number 1, line from the top point to the bottom point, one size on every screen | Match it to his original picture | Send the original picture again |
+| 75 | **Our money sign** | dashboard `js/ree.js` · backend REE-VISUAL-001 | 🟢 **LIVE**, smaller one on the branch | Smaller than the number 1, line from the top point to the bottom point, one size on every screen | Match it to his original picture | Send the original picture again |
+| 76 | **Full staff, 25-hour week, bonus** | `docs/WORLD-PACKETS-1046.md` 1 to 3 | **WRITTEN, NOT ON** | 1,364 people planned, same weekly wage, two weeks' bonus | Database save needs his yes | Say go |
+| 77 | **Names, songs, council, Post Watch, buying stories** | `docs/WORLD-PACKETS-1046.md` 5 to 12 | **DRAFT 1** | Six songs, seven names, four council seats | Move into the backend | Pick names |
 
 ## Why the "one topic" problem kept coming back — and the fix
 Chat memory resets between sessions, so a promise made in chat dies with the chat.

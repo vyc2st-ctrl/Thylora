@@ -1,9 +1,9 @@
 # THYLORA HEAD - SPINE FORWARD
-**Checked in:** 2026-12-27 20:22 UTC · **Supabase connector health:** NOT_CHECKED_BY_THIS_WORKFLOW — This GitHub report job does not measure the Supabase connector service health. · **GitHub Actions backend read:** READ_OK — 78 departments; aggregate count only, no department rows read
+**Checked in:** 2026-12-27 21:06 UTC · **Supabase connector health:** NOT_CHECKED_BY_THIS_WORKFLOW — This GitHub report job does not measure the Supabase connector service health. · **GitHub Actions backend read:** READ_OK — 78 departments; aggregate count only, no department rows read
 
 ## Where we left off
-`7756fac` on `claude/jolly-carson-1j3iyk` · 2026-12-27T20:11:54+00:00  
-Custody 1044: world packets, lanes to 74, spine
+`23fea06` on `claude/jolly-carson-1j3iyk` · 2026-12-27T20:22:26+00:00  
+Custody 1045: money sign lane, spine
 
 
 ## Data source boundary
@@ -30,8 +30,8 @@ Research worker last ran 2026-12-26T16:52:35.318Z · 0 leads · 0 provider error
 ## Mathematics
 | Measure | Value |
 |---|---|
-| lanes total | 75 |
-| lanes waiting on chairman | 51 |
+| lanes total | 77 |
+| lanes waiting on chairman | 53 |
 | family seats named | 0 / 30 |
 | family percent named | 0 |
 | open research tasks | 30 |
@@ -47,7 +47,7 @@ Research worker last ran 2026-12-26T16:52:35.318Z · 0 leads · 0 provider error
 | revenue recorded | 0 |
 | payouts recorded | 0 |
 | images queued | 1 |
-| commits last 7 days | 40 |
+| commits last 7 days | 41 |
 | days since last commit | 0 |
 
 ## All lanes
@@ -127,7 +127,9 @@ Research worker last ran 2026-12-26T16:52:35.318Z · 0 leads · 0 provider error
 | 72 | Start with your names · family stories | 🟢 LIVE | First outside family walks through it | — |
 | 73 | Picture questions + newsroom makeover | 24 QUESTIONS LOCKED | Newsroom answers, then his word to make pictures | — |
 | 74 | The starters: after the Super Bowl | PLANNED TO FEB 15, 2027 | Rosters and four commissioners | — |
-| 75 | Our money sign | 🟢 LIVE | Match it to his original picture | Send the original picture again |
+| 75 | Our money sign | 🟢 LIVE, smaller one on the branch | Match it to his original picture | Send the original picture again |
+| 76 | Full staff, 25-hour week, bonus | WRITTEN, NOT ON | Database save needs his yes | Say go |
+| 77 | Names, songs, council, Post Watch, buying stories | DRAFT 1 | Move into the backend | Pick names |
 
 ## The world
 **Companies**
