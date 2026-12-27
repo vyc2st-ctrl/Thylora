@@ -1,10 +1,10 @@
 {
   "header": "THYLORA HEAD - SPINE FORWARD",
-  "checked_in_at": "2026-12-27T18:30:36.610Z",
+  "checked_in_at": "2026-12-27T20:09:33.245Z",
   "left_off": {
-    "commit": "f4464ae",
-    "message": "World packets for custody 1042: chain and parts house, shop service, older technology, juke joint, relaunch, picture laws; lanes board and spine",
-    "at": "2026-12-27T17:21:34+00:00",
+    "commit": "5fe6639",
+    "message": "Record custody 1043: Prekalu's, social media desk, picture rules, voice",
+    "at": "2026-12-27T18:30:56+00:00",
     "branch": "claude/jolly-carson-1j3iyk"
   },
   "data_source_boundary": {
@@ -19,11 +19,11 @@
   },
   "github_actions_backend_read": {
     "state": "READ_OK",
-    "detail": "76 departments; aggregate count only, no department rows read"
+    "detail": "78 departments; aggregate count only, no department rows read"
   },
   "mathematics": {
-    "lanes_total": 69,
-    "lanes_waiting_on_chairman": 49,
+    "lanes_total": 74,
+    "lanes_waiting_on_chairman": 50,
     "family_seats_named": "0 / 30",
     "family_percent_named": 0,
     "open_research_tasks": 30,
@@ -39,7 +39,7 @@
     "revenue_recorded": 0,
     "payouts_recorded": 0,
     "images_queued": 1,
-    "commits_last_7_days": 38,
+    "commits_last_7_days": 39,
     "days_since_last_commit": 0
   },
   "working": [
@@ -719,18 +719,18 @@
       "lane": "Social media desk",
       "where": "`/social-desk.html` · `docs/WORLD-PACKETS-1043.md` 2",
       "status": "🟢 LIVE, nothing posted",
-      "moved": "9 people, 12 posts: 5 ready, 7 still being worked on",
+      "moved": "Three team checks replace his yes on ordinary posts",
       "next": "Connect Metricool; remake the news video with the right date",
-      "needs": "His yes on each post"
+      "needs": "Sign in to Metricool; open the doors"
     },
     {
       "n": 68,
       "lane": "Guest cookbook, show, comic",
       "where": "private file",
-      "status": "DRAFT 1, NOT SENT",
-      "moved": "Offer letter, companion idea, terms, sample scene",
-      "next": "Send the letter",
-      "needs": "His word to send"
+      "status": "HELD by the Chairman",
+      "moved": "Show set out start to finish, scene, pay path, letter",
+      "next": "Money terms, short agreement",
+      "needs": "Say when we are ready"
     },
     {
       "n": 69,
@@ -740,6 +740,51 @@
       "moved": "Guide with his own lines, 12 words",
       "next": "Use it in every caption",
       "needs": "Tell us which lines sound like him"
+    },
+    {
+      "n": 70,
+      "lane": "The house runs itself",
+      "where": "`/house.html` · `docs/WORLD-PACKETS-1044.md` 1, 2",
+      "status": "🟢 LIVE",
+      "moved": "Hourly pay office, 12 self-checks, 17 daily rounds counted twice, department people put on payroll",
+      "next": "Give the batch-named department rows their own names, then hire them",
+      "needs": "—"
+    },
+    {
+      "n": 71,
+      "lane": "Two calendars",
+      "where": "`/calendar.html` · Day House",
+      "status": "🟢 LIVE",
+      "moved": "Earth holidays and our days on one page; wrong weekdays refused",
+      "next": "Names for months and weekdays",
+      "needs": "Keep RaeLynk Day on June 5?"
+    },
+    {
+      "n": 72,
+      "lane": "Start with your names · family stories",
+      "where": "`/roots.html` · `/family-stories.html`",
+      "status": "🟢 LIVE",
+      "moved": "Free record steps by birth year; each person's own words saved as told",
+      "next": "First outside family walks through it",
+      "needs": "—"
+    },
+    {
+      "n": 73,
+      "lane": "Picture questions + newsroom makeover",
+      "where": "backend `thylora_picture_questions`",
+      "status": "24 QUESTIONS LOCKED",
+      "moved": "No picture without sourced, second-checked answers",
+      "next": "Newsroom answers, then his word to make pictures",
+      "needs": "—"
+    },
+    {
+      "n": 74,
+      "lane": "The starters: after the Super Bowl",
+      "where": "`docs/WORLD-PACKETS-1044.md` 8",
+      "status": "PLANNED TO FEB 15, 2027",
+      "moved": "Dates and what must be true at each one",
+      "next": "Rosters and four commissioners",
+      "needs": "—"
     }
   ],
   "world": {

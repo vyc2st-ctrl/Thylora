@@ -1,7 +1,7 @@
 # THYLORA — the whole thread (Lanes Board)
 
 Updated every session, in the same commit as the work (see `CLAUDE.md` §1).
-Last update: 2026-12-27 ET · custody 1043 / ledger 1043 · Prekalu's open beside C&W, social media desk live with 9 people, 210 named workers
+Last update: 2026-12-27 ET · custody 1044 / ledger 1044 · pay office, two calendars, picture questions, team-cleared posts, daily rounds and self-checks live
 
 | # | Lane | Where it lives | Status | Moved this session | Next action | Needs from Chairman |
 |---|---|---|---|---|---|---|
@@ -71,9 +71,14 @@ Last update: 2026-12-27 ET · custody 1043 / ledger 1043 · Prekalu's open besid
 | 64 | **Ask Ersatz case 1, treaties, heritage** | backend continuity 860 · private file | **READY, NOT SENT** | 9 questions, 7-step road, 3 scripts, treaty memo, record plan | Receipt and repair papers; tree file | His word before anything goes out |
 | 65 | **Green Milk** | private file | **DRAFT 1** | Reopened by custody 1042; set about 1949 | Family answers four questions | His lines |
 | 66 | **Juke joint · seed relaunch · picture laws** | `docs/WORLD-PACKETS-1042.md` 5, 6, 7 | **DRAFTED** | 1939 room, nine-shot relaunch, five additions | Sources for road and prices; seed clip | Re-attach the seed video |
-| 67 | **Social media desk** | `/social-desk.html` · `docs/WORLD-PACKETS-1043.md` 2 | 🟢 **LIVE, nothing posted** | 9 people, 12 posts: 5 ready, 7 still being worked on | Connect Metricool; remake the news video with the right date | His yes on each post |
-| 68 | **Guest cookbook, show, comic** | private file | **DRAFT 1, NOT SENT** | Offer letter, companion idea, terms, sample scene | Send the letter | His word to send |
+| 67 | **Social media desk** | `/social-desk.html` · `docs/WORLD-PACKETS-1043.md` 2 | 🟢 **LIVE, nothing posted** | Three team checks replace his yes on ordinary posts | Connect Metricool; remake the news video with the right date | Sign in to Metricool; open the doors |
+| 68 | **Guest cookbook, show, comic** | private file | **HELD by the Chairman** | Show set out start to finish, scene, pay path, letter | Money terms, short agreement | Say when we are ready |
 | 69 | **His voice, full size** | private file · `docs/WORLD-PACKETS-1043.md` 3 | 🟢 **IN USE** | Guide with his own lines, 12 words | Use it in every caption | Tell us which lines sound like him |
+| 70 | **The house runs itself** | `/house.html` · `docs/WORLD-PACKETS-1044.md` 1, 2 | 🟢 **LIVE** | Hourly pay office, 12 self-checks, 17 daily rounds counted twice, department people put on payroll | Give the batch-named department rows their own names, then hire them | — |
+| 71 | **Two calendars** | `/calendar.html` · Day House | 🟢 **LIVE** | Earth holidays and our days on one page; wrong weekdays refused | Names for months and weekdays | Keep RaeLynk Day on June 5? |
+| 72 | **Start with your names · family stories** | `/roots.html` · `/family-stories.html` | 🟢 **LIVE** | Free record steps by birth year; each person's own words saved as told | First outside family walks through it | — |
+| 73 | **Picture questions + newsroom makeover** | backend `thylora_picture_questions` | **24 QUESTIONS LOCKED** | No picture without sourced, second-checked answers | Newsroom answers, then his word to make pictures | — |
+| 74 | **The starters: after the Super Bowl** | `docs/WORLD-PACKETS-1044.md` 8 | **PLANNED TO FEB 15, 2027** | Dates and what must be true at each one | Rosters and four commissioners | — |
 
 ## Why the "one topic" problem kept coming back — and the fix
 Chat memory resets between sessions, so a promise made in chat dies with the chat.

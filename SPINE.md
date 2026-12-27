@@ -1,9 +1,9 @@
 # THYLORA HEAD - SPINE FORWARD
-**Checked in:** 2026-12-27 18:30 UTC · **Supabase connector health:** NOT_CHECKED_BY_THIS_WORKFLOW — This GitHub report job does not measure the Supabase connector service health. · **GitHub Actions backend read:** READ_OK — 76 departments; aggregate count only, no department rows read
+**Checked in:** 2026-12-27 20:09 UTC · **Supabase connector health:** NOT_CHECKED_BY_THIS_WORKFLOW — This GitHub report job does not measure the Supabase connector service health. · **GitHub Actions backend read:** READ_OK — 78 departments; aggregate count only, no department rows read
 
 ## Where we left off
-`f4464ae` on `claude/jolly-carson-1j3iyk` · 2026-12-27T17:21:34+00:00  
-World packets for custody 1042: chain and parts house, shop service, older technology, juke joint, relaunch, picture laws; lanes board and spine
+`5fe6639` on `claude/jolly-carson-1j3iyk` · 2026-12-27T18:30:56+00:00  
+Record custody 1043: Prekalu's, social media desk, picture rules, voice
 
 
 ## Data source boundary
@@ -30,8 +30,8 @@ Research worker last ran 2026-12-26T16:52:35.318Z · 0 leads · 0 provider error
 ## Mathematics
 | Measure | Value |
 |---|---|
-| lanes total | 69 |
-| lanes waiting on chairman | 49 |
+| lanes total | 74 |
+| lanes waiting on chairman | 50 |
 | family seats named | 0 / 30 |
 | family percent named | 0 |
 | open research tasks | 30 |
@@ -47,7 +47,7 @@ Research worker last ran 2026-12-26T16:52:35.318Z · 0 leads · 0 provider error
 | revenue recorded | 0 |
 | payouts recorded | 0 |
 | images queued | 1 |
-| commits last 7 days | 38 |
+| commits last 7 days | 39 |
 | days since last commit | 0 |
 
 ## All lanes
@@ -119,9 +119,14 @@ Research worker last ran 2026-12-26T16:52:35.318Z · 0 leads · 0 provider error
 | 64 | Ask Ersatz case 1, treaties, heritage | READY, NOT SENT | Receipt and repair papers; tree file | His word before anything goes out |
 | 65 | Green Milk | DRAFT 1 | Family answers four questions | His lines |
 | 66 | Juke joint · seed relaunch · picture laws | DRAFTED | Sources for road and prices; seed clip | Re-attach the seed video |
-| 67 | Social media desk | 🟢 LIVE, nothing posted | Connect Metricool; remake the news video with the right date | His yes on each post |
-| 68 | Guest cookbook, show, comic | DRAFT 1, NOT SENT | Send the letter | His word to send |
+| 67 | Social media desk | 🟢 LIVE, nothing posted | Connect Metricool; remake the news video with the right date | Sign in to Metricool; open the doors |
+| 68 | Guest cookbook, show, comic | HELD by the Chairman | Money terms, short agreement | Say when we are ready |
 | 69 | His voice, full size | 🟢 IN USE | Use it in every caption | Tell us which lines sound like him |
+| 70 | The house runs itself | 🟢 LIVE | Give the batch-named department rows their own names, then hire them | — |
+| 71 | Two calendars | 🟢 LIVE | Names for months and weekdays | Keep RaeLynk Day on June 5? |
+| 72 | Start with your names · family stories | 🟢 LIVE | First outside family walks through it | — |
+| 73 | Picture questions + newsroom makeover | 24 QUESTIONS LOCKED | Newsroom answers, then his word to make pictures | — |
+| 74 | The starters: after the Super Bowl | PLANNED TO FEB 15, 2027 | Rosters and four commissioners | — |
 
 ## The world
 **Companies**
