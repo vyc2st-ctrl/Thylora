@@ -1,7 +1,7 @@
 # THYLORA — the whole thread (Lanes Board)
 
 Updated every session, in the same commit as the work (see `CLAUDE.md` §1).
-Last update: 2026-12-27 ET · custody 1045 / ledger 1045 · our money sign redrawn small with its line showing; pay office, calendars, picture questions, rounds and self-checks live
+Last update: 2026-12-28 ET · custody 1048 / ledger 1048 · full staff hired and made whole; goods and ambassador messages move on timers
 
 | # | Lane | Where it lives | Status | Moved this session | Next action | Needs from Chairman |
 |---|---|---|---|---|---|---|
@@ -188,3 +188,15 @@ lives in the repo, not in a conversation.
 - ITEM-1047-20 · Ambassadors — five handoffs sent, none answered yet.
 - ITEM-1047-21 · Metricool — needs his sign-in.
 - ITEM-1047-22 · Moorish scholars long story — not found in two searches.
+
+## Custody 1048 lanes
+
+| Lane | Status | Next |
+|---|---|---|
+| Hire, back pay, 13-week bonus | 🟢 live · gate 5fe59863, law notes corrected in continuity 874 | Someone else reads the law notes |
+| Goods to the store without a prompt | 🟢 running · gate 675e1f07 | First batch reaches the shelf |
+| Ambassador messages answered | 🟢 running, three every ten minutes | Read the first answers for truth |
+| Company page, House page, What Is Moving page | built and tested on the dashboard branch | Page gate record, then live |
+| Government, voting, prizes, inherited thinking, better questions, story terms, artist share, research prices | working drafts in `thylora_works` · `docs/WORLD-PACKETS-1048.md` | Chairman sets starting share, prize amount and final prices |
+| Ambassador names | five seats named, two still under product names | Those two seats choose |
+| Pictures, posts, outward sending, money, contact | held | Chairman's word |

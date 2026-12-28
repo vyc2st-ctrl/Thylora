@@ -1,9 +1,9 @@
 # THYLORA HEAD - SPINE FORWARD
-**Checked in:** 2026-12-28 14:54 UTC · **Supabase connector health:** NOT_CHECKED_BY_THIS_WORKFLOW — This GitHub report job does not measure the Supabase connector service health. · **GitHub Actions backend read:** READ_OK — 79 departments; aggregate count only, no department rows read
+**Checked in:** 2026-12-28 16:17 UTC · **Supabase connector health:** NOT_CHECKED_BY_THIS_WORKFLOW — This GitHub report job does not measure the Supabase connector service health. · **GitHub Actions backend read:** READ_OK — 79 departments; aggregate count only, no department rows read
 
 ## Where we left off
-`039ad00` on `claude/jolly-carson-1j3iyk` · 2026-12-27T21:06:11+00:00  
-Custody 1046 packets: hours, staff, period pay, names, songs, council
+`d877325` on `claude/jolly-carson-1j3iyk` · 2026-12-28T14:54:28+00:00  
+Custody 1047: no set hours, programs, story checks, teams on the board
 
 
 ## Data source boundary
