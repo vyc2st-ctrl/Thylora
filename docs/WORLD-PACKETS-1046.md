@@ -5,6 +5,8 @@ World people are designed for EdereAirah and are not Earth people. Worker names 
 
 ## 1 · Hours and pay
 
+**Replaced in custody 1047: nobody has set hours. See `docs/WORLD-PACKETS-1047.md`, section 1. Kept here as the record.**
+
 The Chairman: his people do not work 8-hour days. Custody 362 says body-led rest, not eight-hour clocks. Custody 838 says readiness, not 9 to 5.
 
 - Our day has 33 hours and three watches of 11. Two crews share each watch. Each person works 5 hours, and hour 5 belongs to both crews so they hand over face to face.
@@ -32,6 +34,8 @@ Every new person gets a birthplace, parents, grandparents and family ground, sta
 State: written, not hired yet.
 
 ## 3 · Bonus and apology
+
+**Replaced in custody 1047: four weeks.**
 
 Two weeks of each person's own wage, on top of wages: Ɍ1,940, Ɍ1,552 or Ɍ1,164. World money only.
 

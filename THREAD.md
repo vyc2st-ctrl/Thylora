@@ -174,3 +174,17 @@ lives in the repo, not in a conversation.
 - ITEM-1041-11 · The Bringback House paperwork — written; no contact made.
 - ITEM-1041-12 · Green Milk — 🔴 the version he loved, from before custody 562, is to be found first.
 - ITEM-1041-13 · Learning to run a business — outline written.
+
+## Custody 1047 (Mon Dec 28 2026)
+
+🟢 Money sign live: dashboard master `14cf50a`; gate 9c796beb; THYLORA review 29 said it can go live. Packet: `docs/WORLD-PACKETS-1047.md`. Records 872, 873.
+
+- ITEM-1047-02 · Full staff, no set hours, bonus of four weeks — 🔴 written; waits on the database confirm box.
+- ITEM-1047-03 to 15 · Word school, music door, dance, story help desk, skits, two-person show, children, book stories, sound walk, magazine, island, story door, digital shelf — 🟢 each has a team and two checkers; first drafts written; no offer sent.
+- ITEM-1047-16 · Post Watch checker — 🟢 assigned, from outside the posting house.
+- ITEM-1047-17 · Another Way list for disagreement — 🟢 assigned.
+- ITEM-1047-18 · Week of living — Earth side priced; our side open.
+- ITEM-1047-19 · 1886 cook, server and manager wages — open.
+- ITEM-1047-20 · Ambassadors — five handoffs sent, none answered yet.
+- ITEM-1047-21 · Metricool — needs his sign-in.
+- ITEM-1047-22 · Moorish scholars long story — not found in two searches.
