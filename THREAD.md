@@ -1,7 +1,7 @@
 # THYLORA — the whole thread (Lanes Board)
 
 Updated every session, in the same commit as the work (see `CLAUDE.md` §1).
-Last update: 2026-12-28 ET · custody 1048 / ledger 1048 · full staff hired and made whole; goods and ambassador messages move on timers
+Last update: 2026-12-28 ET · custody 1049 / ledger 1049 · VYC written as calculus; artist share, prizes and research fees set; research department on payroll
 
 | # | Lane | Where it lives | Status | Moved this session | Next action | Needs from Chairman |
 |---|---|---|---|---|---|---|
@@ -200,3 +200,13 @@ lives in the repo, not in a conversation.
 | Government, voting, prizes, inherited thinking, better questions, story terms, artist share, research prices | working drafts in `thylora_works` · `docs/WORLD-PACKETS-1048.md` | Chairman sets starting share, prize amount and final prices |
 | Ambassador names | five seats named, two still under product names | Those two seats choose |
 | Pictures, posts, outward sending, money, contact | held | Chairman's word |
+
+## Custody 1049 lanes
+
+| Lane | Where it lives | Status | Next action |
+|---|---|---|---|
+| VYC equation | `MATH-VYC-INHERITED-1049` · `VYC-01` | PROPOSED | the Chairman's meaning of Yield |
+| Artist share, prizes, research fee | `SHARE-01`, `PRIZE-AMT`, `PRICE-00` to `PRICE-04` | 🟢 baselines set | tool cost is OPEN_AMOUNT |
+| Story trust rule | `STORY-01` to `STORY-03` | WORKING | lawyer reads it before an Earth person signs |
+| The vote stands; city hall | `GOV-00`, `GOV-13` | 🟢 on record | build the residents' vote count |
+| Universal Research Department | backend `UNIVERSAL_RESEARCH` | 🟢 on payroll | first questions through intake |
