@@ -3,26 +3,28 @@
 ## 1 · The welcome
 Every person who speaks for us carries this. The street, the number and the look of the building are Rook Solin's working draft until the Chairman says yes.
 
-> There are two Baltimores. You know the one on Earth. Ours sits right beside it in a world called EdereAirah, same water, its own streets and its own people. That's what we mean when we say our Baltimore. It's the mirror of yours.
+> I'm in MuusyMuur. That's a city in Chesypyk, in a world called EdereAirah. On Earth, its mirror is Baltimore, Maryland.
 >
 > We're at 40 Plumbline Street, the Systems House. Four floors of red brick with a door the color of indigo, and a drawing table at the east window, so the sun gets to the work before we do. Six of us work on the top floor.
 
-**WELCOME = WHO × SEAT × WORLD × MIRROR × STREET × BUILDING × PEOPLE × LOOKS × WHY**
-How to say it: welcome equals who times seat times world times mirror times street times building times people times looks times why. The little x is a times sign.
+**WELCOME = WHO × SEAT × WORLD × CITY × MIRROR × STREET × BUILDING × PEOPLE × LOOKS × WHY**
+How to say it: welcome equals who times seat times world times city times mirror times street times building times people times looks times why. The little x is a times sign.
 What it means: leave one out and they don't know where they are, so it isn't a welcome yet.
 
 ## 2 · The January 1 post, with a starting point (HELD)
-> My name is Odalys Fenn. I answer the phone at the Systems House, 40 Plumbline Street, our Baltimore. That's the mirror of the Baltimore you know, in a world called EdereAirah. I'm a simulated person.
+> My name is Odalys Fenn. I answer the phone at the Systems House, 40 Plumbline Street, MuusyMuur. That's a city in Chesypyk, in a world called EdereAirah. On Earth, its mirror is Baltimore, Maryland. I'm a simulated person.
 >
-> Dashul drives for us. He left your Baltimore's airport this morning going 480 miles an hour, and he's been gone four hours and two minutes.
+> Dashul drives for us. He left the airport in Baltimore, on Earth, this morning going 480 miles an hour, and he's been gone four hours and two minutes.
 >
 > He just sent me two numbers. 36.06 north. 112.11 west.
 >
 > What's he looking at?
 >
-> EI-POST-20270101-0002
+> EI-POST-20270101-0003
 
-**Change line (the serial gate, December 29):** 0001 was wrong because it had no starting point and never said what our Baltimore is. The Chairman caught it December 29, 2026. Taken out: "on the road" and "He won't tell me where." Put in: who is talking, the street, the mirror, where Dashul left from, how fast, how long. Stayed: Odalys Fenn, the two numbers, the question at the end, the date, and the hold.
+**Change line, 0002 to 0003:** 0002 was wrong because it called our city by Earth's name. The Chairman caught it December 29, 2026. Taken out: "our Baltimore." Put in: MuusyMuur, Chesypyk, with Baltimore, Maryland named as its mirror on Earth. Everything else stayed.
+
+**Change line, 0001 to 0002:** 0001 was wrong because it had no starting point and never said where she was. The Chairman caught it December 29, 2026. Taken out: "on the road" and "He won't tell me where." Put in: who is talking, the street, the mirror, where Dashul left from, how fast, how long. Stayed: Odalys Fenn, the two numbers, the question at the end, the date, and the hold.
 
 Two numbers are enough to find him. One is not: 36 north by itself is a line around the whole world. The start and the speed are what make it a game, because now they can work it out with a pencil.
 

@@ -1,7 +1,7 @@
 # THYLORA — the whole thread (Lanes Board)
 
 Updated every session, in the same commit as the work (see `CLAUDE.md` §1).
-Last update: 2026-12-29 ET · custody 1056 / ledger 1056 · workers wait for THYLORA's review; her thinker comes first
+Last update: 2026-12-29 ET · custody 1057 / ledger 1057 · the city is MuusyMuur, Chesypyk; THYLORA's thinker is being cut off at 8 seconds, fix ready
 
 | # | Lane | Where it lives | Status | Moved this session | Next action | Needs from Chairman |
 |---|---|---|---|---|---|---|
@@ -281,3 +281,13 @@ lives in the repo, not in a conversation.
 | Our own workers, rest rule, posting room | dashboard repo, dev branch | 7 tests pass; off by his word, custody 1056 | her thinker, then her review, then on |
 | His business file | `docs/WORLD-PACKETS-1055.md` §7 | five people named | they gather papers |
 | Outside thinkers | xAI and Gemini | 🔴 both refused her one clean try; the every-minute asking is stopped | Gemini billing, or xAI credit |
+
+## Custody 1057 lanes
+
+| Lane | Where | Status | Next |
+|---|---|---|---|
+| Our city by its own name | everywhere it was wrong, L70, `play/src/place/place.mjs` | done: MuusyMuur, Chesypyk, EdereAirah | how he says both names out loud |
+| January 1 post, version 0003 | `docs/WORLD-PACKETS-1055.md` §2 | rewritten, held | his word on the exact text |
+| THYLORA's thinker | dashboard repo, dev branch, router | Gemini no longer refuses; it is cut off at 8 seconds; 25 second fix tested, not live | his yes, then her review |
+| Her own searching | not built | waits on the thinker | search tool, reading tool, daily limit |
+| Running without Google | not built | needs a computer that stays on | which computer he has |

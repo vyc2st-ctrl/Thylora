@@ -1,7 +1,7 @@
 # World packets, custody 1054 (December 29, 2026)
 
 ## 1 · The office of the Ambassador of Code
-Systems House, our Baltimore, top floor, east window. These are people of our world. None of them is an Earth employee.
+Systems House, MuusyMuur, Chesypyk (Baltimore, Maryland), top floor, east window. These are people of our world. None of them is an Earth employee.
 
 | Who | Seat | What they do |
 |---|---|---|

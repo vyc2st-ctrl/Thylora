@@ -135,7 +135,7 @@ PROBABLE / PROVEN / CONTESTED, same scale as the Root House).
 
 Identity: the Chairman is native and aboriginal to this land. In-world identity VYC2ST;
 avatar word VySunsymRae (custody 898). Places: world name first, Earth mirror in parentheses;
-no approved name yet → "NAME OPEN (Baltimore)".
+our city is MuusyMuur (Baltimore), our state is Chesypyk (Maryland).
 
 ## 6 · Chairman laws L22–L35 (custody 983 — `LAWS-983`, backend `WR-CHAIRMAN-LAWS-983` pending approval)
 
@@ -264,9 +264,9 @@ Every agent confirms **LAWS-984** by number at check-in, beside LAWS-983.
 
 ## 14 · Chairman laws L65–L69 (custody 1055)
 
-65. **Tell them where you are.** Whoever talks says who they are, what they do, what part of our world, what our Baltimore is (the mirror),
+65. **Tell them where you are.** Whoever talks says who they are, what they do, what part of our world, the city and state by OUR names, the Earth mirror,
     the street, the building, how many people work there, what it looks like, and why they are the one talking. The card and the check are in
-    `play/src/place/place.mjs`. Never say "our Baltimore" without saying what it is.
+    `play/src/place/place.mjs`. Never say "our Baltimore." The city is **MuusyMuur**, the state is **Chesypyk**, the world is **EdereAirah**.
 66. **Give them a starting point.** A trip, a riddle or a question to him comes with where it starts and what it is about. Never bring him a
     question that needs something he has not seen. Both numbers, never one.
 67. **We ask once.** Somebody who does not pay is asked one time. After that we do not chase them and we do not do business with them again.
@@ -274,3 +274,10 @@ Every agent confirms **LAWS-984** by number at check-in, beside LAWS-983.
     what a thing is made of is never bought from again.
 69. **Our own workers first.** Work = Job × Thinker × Rest × Door × Record. Build it in our own system before spending his Claude plan. A worker
     that is meant to post has to be able to post, once he has said yes to the exact words. A refused question rests; it is never asked every minute.
+
+## 15 · Chairman law L70 (custody 1057)
+
+70. **Our names, already locked.** MuusyMuur (Baltimore) · Chesypyk (Maryland) · Syskewahanah (Perryville) · Manahata (New York) · Lorran (Paris) ·
+    Rae (France) · Nuwy (Las Vegas) · Kemyt (Africa) · Ygodo (Benin City). Ours is said first and it is the name. Earth's name is only the mirror.
+    Source: backend `continuity_log` 571 and 661, `thylora_world_word_registry`. Before saying a place has no name, search `continuity_log`, not only
+    the word registry. That miss is how Rook Solin called this city by Earth's name for two days.

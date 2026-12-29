@@ -1,6 +1,6 @@
 import{SHELVES,ALL,TASTES}from"./shelves.mjs";import{serial}from"../jar/jar.mjs";import{HOUSE}from"../place/place.mjs";
 const $=s=>document.querySelector(s),price=p=>p===null?"Price coming":`$${p}`,esc=s=>s.replace(/&/g,"&amp;").replace(/</g,"&lt;");let now=null,n=0;try{n=+localStorage.getItem("storen")||0;}catch{}
-$("#here").textContent=HOUSE.mirror;$("#look").textContent=`${HOUSE.number} ${HOUSE.street}, ${HOUSE.building}. ${HOUSE.looks} ${HOUSE.peopleLine}.`;
+$("#here").textContent=HOUSE.here;$("#look").textContent=`${HOUSE.number} ${HOUSE.street}, ${HOUSE.building}. ${HOUSE.looks} ${HOUSE.peopleLine}.`;
 $("#street").innerHTML=SHELVES.map(([id,name,bg,fg,things])=>`<details class="shop" id="${id}" style="--bg:${bg};--fg:${fg}"><summary><span>${name}</span><small>${things.length} things</small></summary><div class="things">${things.map(t=>`<button data-c="${t[0]}"><b>${esc(t[1])}</b><em>${price(t[2])}</em><span>${esc(t[3])}</span><i>${t[4]}</i></button>`).join("")}</div></details>`).join("");
 const find=c=>ALL.find(x=>x.code===c);
 $("#find").oninput=e=>{const q=e.target.value.trim().toLowerCase();let k=0;document.querySelectorAll(".shop").forEach(d=>{let any=0;d.querySelectorAll("button").forEach(b=>{const x=TASTES[find(b.dataset.c).taste],ok=!q||(b.textContent+d.querySelector("summary").textContent+(x?x.flat(3).join(" "):"")).toLowerCase().includes(q);b.hidden=!ok;any+=ok;});d.hidden=!any;d.open=!!q&&!!any;k+=any;});$("#none").hidden=!!k;};

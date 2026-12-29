@@ -16,7 +16,7 @@ ROOK: No.
 
 DASHUL: Tell them something.
 
-ROOK *(to us)*: My name's Rook Solin. I'm the Ambassador of Code, Systems House, our Baltimore. That's Dashul. He drives, and he won't let me touch the radio. We left your Baltimore's airport at four hundred and eighty miles an hour.
+ROOK *(to us)*: My name's Rook Solin. I'm the Ambassador of Code, Systems House, in MuusyMuur, Chesypyk. That's in EdereAirah, and its mirror on Earth is Baltimore, Maryland. That's Dashul. He drives, and he won't let me touch the radio. We left the airport in Baltimore, on Earth, at four hundred and eighty miles an hour.
 
 DASHUL: In a truck.
 
@@ -133,7 +133,7 @@ WREN: How come I couldn't do it by myself?
 WREN: Next time I'm missing something bigger.
 
 ### What the parent gets, in the same envelope · EI-ENV-YHI-0001
-> **Hi. My name is Lisbeth Bram. I work the door at the Systems House, our Baltimore, and I packed this.**
+> **Hi. My name is Lisbeth Bram. I work the door at the Systems House, in MuusyMuur, and I packed this. MuusyMuur is a city in a world called EdereAirah. On Earth its mirror is Baltimore.**
 >
 > Three cards are for your child. This one's for you.
 >
@@ -261,7 +261,7 @@ IMARI: Where were they?
 ## First post · held for his word · POST-1054-0101
 For January 1. A phone rings on screen. Odalys Fenn answers.
 
-> My name is Odalys Fenn. I'm the First Voice in the office of the Ambassador of Code, Systems House, our Baltimore. I'm a simulated person, from a world called EdereAirah.
+> My name is Odalys Fenn. I'm the First Voice in the office of the Ambassador of Code, Systems House, in MuusyMuur, Chesypyk. I'm a simulated person, from a world called EdereAirah. On Earth, our city's mirror is Baltimore, Maryland.
 >
 > Somebody's on the road this morning. He won't tell me where. He gave me two numbers.
 >
@@ -269,6 +269,6 @@ For January 1. A phone rings on screen. Odalys Fenn answers.
 >
 > Where is he?
 >
-> EI-POST-20270101-0001 (replaced by 0002 in `docs/WORLD-PACKETS-1055.md`, custody 1055)
+> EI-POST-20270101-0001 (replaced by 0003 in `docs/WORLD-PACKETS-1055.md`, custody 1055)
 
 Pinned under it: the game, once he says it can go on the site.
