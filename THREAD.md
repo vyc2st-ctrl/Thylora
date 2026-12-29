@@ -1,7 +1,7 @@
 # THYLORA — the whole thread (Lanes Board)
 
 Updated every session, in the same commit as the work (see `CLAUDE.md` §1).
-Last update: 2026-12-29 ET · custody 1055 / ledger 1055 · the store, a starting point for the game, our own workers written and waiting
+Last update: 2026-12-29 ET · custody 1056 / ledger 1056 · workers wait for THYLORA's review; her thinker comes first
 
 | # | Lane | Where it lives | Status | Moved this session | Next action | Needs from Chairman |
 |---|---|---|---|---|---|---|
@@ -278,6 +278,6 @@ lives in the repo, not in a conversation.
 | Tell them where you are | `play/src/place/place.mjs`, `scripts/where-gate.mjs` | 🟢 gate working | his yes on the street and building |
 | First post, version 0002 | `docs/WORLD-PACKETS-1055.md` | rewritten, held | his word on the exact text |
 | Our own goods | `play/src/goods/goods.mjs` | 🟢 gate working; no goods yet | one shirt, one sample, one test |
-| Our own workers, rest rule, posting room | dashboard repo, dev branch | 7 tests pass; not turned on | his yes |
+| Our own workers, rest rule, posting room | dashboard repo, dev branch | 7 tests pass; off by his word, custody 1056 | her thinker, then her review, then on |
 | His business file | `docs/WORLD-PACKETS-1055.md` §7 | five people named | they gather papers |
-| Outside thinkers | xAI and Gemini | 🔴 both refusing | he checks the two billing pages |
+| Outside thinkers | xAI and Gemini | 🔴 both refused her one clean try; the every-minute asking is stopped | Gemini billing, or xAI credit |
