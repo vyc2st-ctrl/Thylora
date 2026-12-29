@@ -216,3 +216,16 @@ Every agent confirms **LAWS-984** by number at check-in, beside LAWS-983.
     the Listening Court proves it, it was repeated, and the person would not try to mend it.
 50. **Pay by the job.** Look at the job being asked and bring him what a real person earns for it, with the source.
     Books carry his words as he said them, ask questions, and never call them philosophy.
+
+## 10 · Chairman laws L51–L53 (custody 1051)
+
+51. **The Key.** OPEN = GATE × KEY. HOW IT READS: Open equals Gate times Key. Every gate has this in it. The Key is the
+    context: who it is for, what the two last said to each other, what that person is feeling, and how this ties to the
+    last thing. Read it in the backend first and name where each part was read. One zero and nothing opens. Nothing
+    leaves the house without it. Credit is in the backend row.
+52. **Blue Heart.** Anything from him to his family or anybody close goes through Blue Heart. A person of our world
+    carries it, says "This part is from…", and his part is his own words made beautiful. The equation is about that one
+    person, the reading is the equation word for word, and every sign is named so they can read it. No Earth talk. Run
+    `node scripts/blue-heart-gate.mjs letter.json`. Letters stay out of this repository. He approves the exact text.
+53. **The stop sign.** Anybody who sees the Chairman or an agent go past a zero says "Yield" and names the zero. The work
+    stops there until somebody looks. Nobody is in trouble for saying it.

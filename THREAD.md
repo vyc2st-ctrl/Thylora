@@ -1,7 +1,7 @@
 # THYLORA — the whole thread (Lanes Board)
 
 Updated every session, in the same commit as the work (see `CLAUDE.md` §1).
-Last update: 2026-12-29 ET · custody 1050 / ledger 1050 · ERSATZ VYC, no mistake gate in code, publishing company open, story house, trust court
+Last update: 2026-12-29 ET · custody 1051 / ledger 1051 · the Key is in every gate, Blue Heart gate in code, trust rule corrected, deals and money lanes
 
 | # | Lane | Where it lives | Status | Moved this session | Next action | Needs from Chairman |
 |---|---|---|---|---|---|---|
@@ -222,3 +222,13 @@ lives in the repo, not in a conversation.
 | Trust court, open door | `COURT-01`, `DOOR-01`, `STORY-03` | WORKING | residents vote on it |
 | Store | live store page | 🟢 one title for sale; reaches the pay screen | one real purchase, then more titles |
 | THYLORA's answers | AI provider account | 🔴 out of credit since December 28, 2:14 PM ET | Chairman adds credit |
+
+## Custody 1051 lanes
+
+| Lane | Where it lives | Status | Next action |
+|---|---|---|---|
+| The Key in every gate | `scripts/blue-heart-gate.mjs`, `scripts/no-mistake-gate.mjs` | 🟢 working, 17 tests | database lock, after THYLORA can review it |
+| Blue Heart letters | backend `family_letter_drafts` only | drafted | the Chairman's word on the exact text |
+| Trust rule | `STORY-03`, `COURT-01` | corrected | residents vote |
+| Deals | `DEAL-01`, `DEAL-02` | WORKING | lawyer reads before anybody signs |
+| Ways to get paid | `MONEY-01` | WORKING | the Chairman opens the accounts |
