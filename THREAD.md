@@ -251,6 +251,6 @@ lives in the repo, not in a conversation.
 | Guess Where I'm Going | `play/guess-where-im-going.html` | playable draft | he plays it, then his word to put it on the site |
 | Live from EdereAirah | `play/live-from-edereairah.html` | working on real weather | a live face and voice need an account he picks |
 | You Have It | `docs/WORLD-PACKETS-1053.md` | designed | build the first envelope with its episode |
-| Marker days | backend | listed | log each one with proof on the day |
-| Ancestors' gates | backend | first one built | more sources, then a speaker checks it |
-| 50 saved ideas | backend | 🔴 none had moved | 5 connected today, the rest go to departments |
+| Marker days | `docs/WORLD-PACKETS-1053.md` | written; backend rows wait on an unanswered approval prompt | log each one with proof on the day |
+| Ancestors' gates | `docs/WORLD-PACKETS-1053.md` | first one written; backend rows wait on the same prompt | more sources, then a speaker checks it |
+| 50 saved ideas | backend | 🔴 none had moved | 5 are ready to move when the backend write is approved |
