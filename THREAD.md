@@ -259,7 +259,7 @@ lives in the repo, not in a conversation.
 
 | Lane | Where it lives | Status | Next action |
 |---|---|---|---|
-| Up to the floor | backend `idea_registry`, L61 | every open idea has a person; 3 moved to scripts | owners take the next ideas |
+| Up to the floor | backend `idea_registry`, L61 | 446 ideas got a person; 9 are held by the name guard over an old spelling; 2 idea rows moved to scripts | owners take the next ideas |
 | Four scripts | `docs/SCRIPTS-1054.md` | first drafts done | his read, then second readers |
 | The office | `docs/WORLD-PACKETS-1054.md` | 🟢 five people seated | faces wait for his word on pictures |
 | How We Say It | `play/how-we-say-it.html` | 50 marks, copy and save work | he keeps, changes or throws out |
