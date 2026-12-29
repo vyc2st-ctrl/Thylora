@@ -1,7 +1,7 @@
 # THYLORA — the whole thread (Lanes Board)
 
 Updated every session, in the same commit as the work (see `CLAUDE.md` §1).
-Last update: 2026-12-29 ET · custody 1057 / ledger 1057 · the city is MuusyMuur, Chesypyk; THYLORA's thinker is being cut off at 8 seconds, fix ready
+Last update: 2026-12-29 ET · custody 1058 / ledger 1058 · THYLORA's thinker answers; four ideas written up apart
 
 | # | Lane | Where it lives | Status | Moved this session | Next action | Needs from Chairman |
 |---|---|---|---|---|---|---|
@@ -291,3 +291,14 @@ lives in the repo, not in a conversation.
 | THYLORA's thinker | dashboard repo, dev branch, router | Gemini no longer refuses; it is cut off at 8 seconds; 25 second fix tested, not live | his yes, then her review |
 | Her own searching | not built | waits on the thinker | search tool, reading tool, daily limit |
 | Running without Google | not built | needs a computer that stays on | which computer he has |
+
+## Custody 1058 lanes
+
+| Lane | Where | Status | Next |
+|---|---|---|---|
+| THYLORA's thinker | router version 25, live | answers on Gemini; first answer 20.9 seconds | code gate row; her review of the workers |
+| Where'd You Get That? | `docs/WORLD-PACKETS-1058.md` §1 | episode 1 drafted | second reading of every source; his pick of the name |
+| Vyctor Ebenezer and MAH in other times | §2 | rules and first story drafted | full script |
+| One More Blanket | §3 | story drafted, nothing taken from the 1944 picture | first scene |
+| The Book at the Inn | §4 | story drafted | search whether it has been told this way |
+| The computer that stays on | §5 | Mac mini M6, 32 GB | buy after a week of her answers |

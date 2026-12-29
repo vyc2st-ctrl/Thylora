@@ -281,3 +281,15 @@ Every agent confirms **LAWS-984** by number at check-in, beside LAWS-983.
     Rae (France) · Nuwy (Las Vegas) · Kemyt (Africa) · Ygodo (Benin City). Ours is said first and it is the name. Earth's name is only the mirror.
     Source: backend `continuity_log` 571 and 661, `thylora_world_word_registry`. Before saying a place has no name, search `continuity_log`, not only
     the word registry. That miss is how Rook Solin called this city by Earth's name for two days.
+
+## 16 · Chairman laws L71–L73 (custody 1058)
+
+71. **One idea is more than a company.** Never fold two ideas into one. Each idea gets its own name, its own page and its own branches, and each branch can be
+    its own business. When a message holds four ideas, four come back.
+72. **His cadence.** He talks to his system with a picture or a song playing. How to follow him: (a) when he corrects himself, the last way he says it is the one
+    ("It can't be similar. It's like Earth's."); (b) "or rather" and "anyway" mean he is back on the last idea; (c) a sentence that stops short is picked
+    up later in the same message, so look ahead before calling it unfinished; (d) lines with somebody else's names, scenes or answers are the picture playing,
+    unless he then talks about the picture; (e) "come on, take that idea" means build it, find what's missing, and add to it; (f) a yes in the middle of
+    other talk is a real yes to the thing he names.
+73. **How our names sound.** MuusyMuur sounds like Baltimore does at the end: Muusy, then "more." Chesypyk sounds just like Chesapeake. Same sound, our own spelling.
+    We are a mirror of Earth. Say it straight out. We do some things differently.
