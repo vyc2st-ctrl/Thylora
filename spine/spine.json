@@ -1,10 +1,10 @@
 {
   "header": "THYLORA HEAD - SPINE FORWARD",
-  "checked_in_at": "2026-12-29T14:39:25.380Z",
+  "checked_in_at": "2026-12-29T15:30:23.173Z",
   "left_off": {
-    "commit": "ca79285",
-    "message": "Custody 1050: no mistake gate, ERSATZ VYC, laws L47-L50, world packets",
-    "at": "2026-12-29T13:52:32+00:00",
+    "commit": "511238c",
+    "message": "Custody 1051: the Key in every gate, Blue Heart gate, laws L51-L53",
+    "at": "2026-12-29T14:39:26+00:00",
     "branch": "claude/jolly-carson-1j3iyk"
   },
   "data_source_boundary": {
@@ -31,7 +31,7 @@
     "researchers_total": 10,
     "worker_leads_waiting_review": 0,
     "record_collections": 127,
-    "tests_defined": 94,
+    "tests_defined": 101,
     "migrations_written": 13,
     "migrations_applied_live": "≥1 verified; full repo inventory not audited",
     "world_people": 14,
@@ -39,7 +39,7 @@
     "revenue_recorded": 0,
     "payouts_recorded": 0,
     "images_queued": 1,
-    "commits_last_7_days": 40,
+    "commits_last_7_days": 41,
     "days_since_last_commit": 0
   },
   "working": [

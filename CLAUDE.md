@@ -220,8 +220,8 @@ Every agent confirms **LAWS-984** by number at check-in, beside LAWS-983.
 ## 10 · Chairman laws L51–L53 (custody 1051)
 
 51. **The Key.** OPEN = GATE × KEY. HOW IT READS: Open equals Gate times Key. Every gate has this in it. The Key is the
-    context: who it is for, what the two last said to each other, what that person is feeling, and how this ties to the
-    last thing. Read it in the backend first and name where each part was read. One zero and nothing opens. Nothing
+    context: who it is for, what the two last said to each other, what that person is feeling, how this ties to the last
+    thing, and ALL: every place that names them, found with `scripts/context-sweep.sql` and read (custody 1052). Read it in the backend first and name where each part was read. One zero and nothing opens. Nothing
     leaves the house without it. Credit is in the backend row.
 52. **Blue Heart.** Anything from him to his family or anybody close goes through Blue Heart. A person of our world
     carries it, says "This part is from…", and his part is his own words made beautiful. The equation is about that one
@@ -229,3 +229,14 @@ Every agent confirms **LAWS-984** by number at check-in, beside LAWS-983.
     `node scripts/blue-heart-gate.mjs letter.json`. Letters stay out of this repository. He approves the exact text.
 53. **The stop sign.** Anybody who sees the Chairman or an agent go past a zero says "Yield" and names the zero. The work
     stops there until somebody looks. Nobody is in trouble for saying it.
+
+## 11 · Chairman laws L54–L57 (custody 1052)
+
+54. **All the context, every time.** A = Q × ∫₀ⁿᵒʷ C dt. HOW IT READS: The answer equals the question times all of the
+    context from the first day to now, moment by moment. Reading some of it is not reading it. Before writing to, for or
+    about a person, sweep the record, count the places, read them. He should never have to say "look at my back end."
+55. **Story first.** Blue Heart starts with a real story he told about the two of them. The equation is that story. The
+    meaning of the Blue Heart of his words equals the meaning of his words. It is one person's and is not reused.
+56. **Fast first.** Show the fastest true way first, in three steps or fewer. The full working comes after, for whoever
+    wants it. When an equation is on a screen, the moving equation has the screen and nothing covers it.
+57. **Help, not orders.** Ask, or tell how you did it. Do not tell people how to do it. An opinion is given when asked for.

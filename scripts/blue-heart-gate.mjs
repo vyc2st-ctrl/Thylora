@@ -3,12 +3,13 @@
  * THE KEY and BLUE HEART gate (custody 1051). Nothing leaves the house without the context of who it is going to.
  *
  *   OPEN = GATE x KEY           HOW IT READS: Open equals Gate times Key.
- *   KEY  = WHO x BETWEEN x FEEL x TIE
+ *   KEY  = WHO x BETWEEN x FEEL x TIE x ALL
  * WHO it is for. BETWEEN: what the two last said to each other. FEEL: what that person is feeling, from their own words
- * or his. TIE: how this message connects to the last one. Each one names where it was read. One zero and nothing opens.
+ * or his. TIE: how this message connects to the last one. ALL (custody 1052): every place the record names them was
+ * found with scripts/context-sweep.sql and read. Found 41 and read 40 is a zero. Each one names where it was read. One zero and nothing opens.
  *
  * Blue Heart letters also need: a world person carrying it, the equation, a reading that is the equation word for word,
- * and every sign named. A letter is SENDABLE only when the Chairman approved this exact text.
+ * a real story he told about the two of them, and every sign named. A letter is SENDABLE only when the Chairman approved this exact text.
  *
  * Use: node scripts/blue-heart-gate.mjs letter.json   (keep family letters out of this repository)
  */
@@ -21,10 +22,18 @@ const flat = (s) => String(s).toLowerCase().replace(/[.,]/g, "").replace(/\s+/g,
 export const PARTS = { who: "WHO", between: "BETWEEN", feel: "FEEL", tie: "TIE" };
 export const fingerprint = (text) => createHash("sha256").update(String(text)).digest("hex");
 
+/** Everything the record holds about them: places found must equal places read. */
+function allZero(all) {
+  const { found, read, source } = all ?? {};
+  if (!Number.isInteger(found) || found < 1 || !said(source)) return [{ part: "ALL", why: "nobody counted how many places name them" }];
+  return read === found ? [] : [{ part: "ALL", why: `${found} places name them and ${Number.isInteger(read) ? read : 0} were read` }];
+}
+
 /** The Key: who, between, feel, tie. Each needs what was found and where it was read. */
 export function keyZeros(key) {
   return Object.entries(PARTS).filter(([k]) => !(said(key?.[k]?.found) && said(key?.[k]?.source)))
-    .map(([k, part]) => ({ part, why: said(key?.[k]?.found) ? "no record of where this was read" : "not read yet" }));
+    .map(([k, part]) => ({ part, why: said(key?.[k]?.found) ? "no record of where this was read" : "not read yet" }))
+    .concat(allZero(key?.all));
 }
 
 /** Read an equation sign by sign. A sign with no word is a sign the reader cannot read. */
@@ -41,6 +50,7 @@ export function gate(letter) {
   if (!said(text)) z("LETTER", "there is no letter");
   if (!said(letter?.carrier) || !text.includes(letter.carrier)) z("CARRIER", "nobody from our world is carrying it");
   if (!/this part is from/i.test(text)) z("CARRIER", "it does not say which part is from him");
+  if (!(said(letter?.story?.found) && said(letter?.story?.source))) z("STORY", "no real story from him is under the equation");
   if (!said(letter?.equation) || !text.includes(letter.equation)) z("EQUATION", "the equation is not in the letter");
   else {
     const { missing, reading } = readEquation(letter.equation, letter.words);

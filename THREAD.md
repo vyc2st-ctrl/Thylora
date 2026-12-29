@@ -1,7 +1,7 @@
 # THYLORA — the whole thread (Lanes Board)
 
 Updated every session, in the same commit as the work (see `CLAUDE.md` §1).
-Last update: 2026-12-29 ET · custody 1051 / ledger 1051 · the Key is in every gate, Blue Heart gate in code, trust rule corrected, deals and money lanes
+Last update: 2026-12-29 ET · custody 1052 / ledger 1052 · read-all gate, story-first Blue Heart, Did You Get Yours game
 
 | # | Lane | Where it lives | Status | Moved this session | Next action | Needs from Chairman |
 |---|---|---|---|---|---|---|
@@ -232,3 +232,13 @@ lives in the repo, not in a conversation.
 | Trust rule | `STORY-03`, `COURT-01` | corrected | residents vote |
 | Deals | `DEAL-01`, `DEAL-02` | WORKING | lawyer reads before anybody signs |
 | Ways to get paid | `MONEY-01` | WORKING | the Chairman opens the accounts |
+
+## Custody 1052 lanes
+
+| Lane | Where it lives | Status | Next action |
+|---|---|---|---|
+| All the context, every time | `scripts/context-sweep.sql`, `scripts/blue-heart-gate.mjs` | 🟢 working | database lock, after THYLORA can review it |
+| Did You Get Yours? | `play/did-you-get-yours.html` | playable draft | the Chairman plays it, then the first show gets its wheel |
+| Blue Heart letters, second draft | backend `family_letter_drafts` only | drafted | his word on the exact text |
+| Dashboard | live site | up; voice out | he signs in; xAI credit |
+| The grandparents' questions | backend | waiting on his memory | one thing they used to say |

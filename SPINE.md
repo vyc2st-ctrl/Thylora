@@ -1,9 +1,9 @@
 # THYLORA HEAD - SPINE FORWARD
-**Checked in:** 2026-12-29 14:39 UTC · **Supabase connector health:** NOT_CHECKED_BY_THIS_WORKFLOW — This GitHub report job does not measure the Supabase connector service health. · **GitHub Actions backend read:** READ_OK — 79 departments; aggregate count only, no department rows read
+**Checked in:** 2026-12-29 15:30 UTC · **Supabase connector health:** NOT_CHECKED_BY_THIS_WORKFLOW — This GitHub report job does not measure the Supabase connector service health. · **GitHub Actions backend read:** READ_OK — 79 departments; aggregate count only, no department rows read
 
 ## Where we left off
-`ca79285` on `claude/jolly-carson-1j3iyk` · 2026-12-29T13:52:32+00:00  
-Custody 1050: no mistake gate, ERSATZ VYC, laws L47-L50, world packets
+`511238c` on `claude/jolly-carson-1j3iyk` · 2026-12-29T14:39:26+00:00  
+Custody 1051: the Key in every gate, Blue Heart gate, laws L51-L53
 
 
 ## Data source boundary
@@ -39,7 +39,7 @@ Research worker last ran 2026-12-26T16:52:35.318Z · 0 leads · 0 provider error
 | researchers total | 10 |
 | worker leads waiting review | 0 |
 | record collections | 127 |
-| tests defined | 94 |
+| tests defined | 101 |
 | migrations written | 13 |
 | migrations applied live | ≥1 verified; full repo inventory not audited |
 | world people | 14 |
@@ -47,7 +47,7 @@ Research worker last ran 2026-12-26T16:52:35.318Z · 0 leads · 0 provider error
 | revenue recorded | 0 |
 | payouts recorded | 0 |
 | images queued | 1 |
-| commits last 7 days | 40 |
+| commits last 7 days | 41 |
 | days since last commit | 0 |
 
 ## All lanes

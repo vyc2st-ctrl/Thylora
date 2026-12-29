@@ -1,7 +1,7 @@
 import test from "node:test";
 import assert from "node:assert/strict";
 import { gate } from "../scripts/no-mistake-gate.mjs";
-const f = { found: "read it", source: "record 1" }, key = { who: f, between: f, feel: f, tie: f };
+const f = { found: "read it", source: "record 1" }, key = { who: f, between: f, feel: f, tie: f, all: { found: 2, read: 2, source: "sweep" } };
 const now = "2026-12-29T15:00:00Z";
 const item = (o = {}) => ({ name: "Game 1", value: 10, event: "played", source: "box score", date: "2026-12-29T12:00:00Z", math: { op: "sum", parts: [4, 6] }, checkedBy: ["Priya"], ...o });
 const run = (items, o = {}) => gate({ key, doer: "Rook", asked: ["Game 1"], now, items, ...o });
