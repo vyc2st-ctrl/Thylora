@@ -269,6 +269,6 @@ For January 1. A phone rings on screen. Odalys Fenn answers.
 >
 > Where is he?
 >
-> EI-POST-20270101-0001
+> EI-POST-20270101-0001 (replaced by 0002 in `docs/WORLD-PACKETS-1055.md`, custody 1055)
 
 Pinned under it: the game, once he says it can go on the site.

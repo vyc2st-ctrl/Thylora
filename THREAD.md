@@ -1,7 +1,7 @@
 # THYLORA — the whole thread (Lanes Board)
 
 Updated every session, in the same commit as the work (see `CLAUDE.md` §1).
-Last update: 2026-12-29 ET · custody 1054 / ledger 1054 · office staffed, our marks, the Jar, four scripts, ideas up to the floor
+Last update: 2026-12-29 ET · custody 1055 / ledger 1055 · the store, a starting point for the game, our own workers written and waiting
 
 | # | Lane | Where it lives | Status | Moved this session | Next action | Needs from Chairman |
 |---|---|---|---|---|---|---|
@@ -267,3 +267,17 @@ lives in the repo, not in a conversation.
 | The Jar | `play/the-jar.html` | makes the message, splits the money | his $Cashtag; a tax person on the income tax part |
 | Dashul | backend handoff, `docs/SCRIPTS-1054.md` | has work; nothing runs him between sessions | his yes on a scheduled worker, or model credit |
 | First post, January 1 | `docs/SCRIPTS-1054.md` | written, held | his word on the exact text |
+
+## Custody 1055 lanes
+
+| Lane | Where it lives | Status | Next action |
+|---|---|---|---|
+| The store | `play/the-store.html`, `play/src/store/` | 9 shelves, 10 tastes, search and order card work; every price is a draft | his yes on prices, then it goes on the site |
+| The Jar | `play/the-jar.html` | Cash App, Venmo and any other link | his link on his phone |
+| Guess Where I'm Going | `play/guess-where-im-going.html` | tells the start, speed, both numbers, miles gone | he plays it |
+| Tell them where you are | `play/src/place/place.mjs`, `scripts/where-gate.mjs` | 🟢 gate working | his yes on the street and building |
+| First post, version 0002 | `docs/WORLD-PACKETS-1055.md` | rewritten, held | his word on the exact text |
+| Our own goods | `play/src/goods/goods.mjs` | 🟢 gate working; no goods yet | one shirt, one sample, one test |
+| Our own workers, rest rule, posting room | dashboard repo, dev branch | 7 tests pass; not turned on | his yes |
+| His business file | `docs/WORLD-PACKETS-1055.md` §7 | five people named | they gather papers |
+| Outside thinkers | xAI and Gemini | 🔴 both refusing | he checks the two billing pages |

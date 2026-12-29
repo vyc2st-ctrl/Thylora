@@ -261,3 +261,16 @@ Every agent confirms **LAWS-984** by number at check-in, beside LAWS-983.
     `docs/WORLD-PACKETS-1054.md`. Use them. Start from how Earth does it, find what it leaves out, then make it ours.
 64. **Every sale is written down when it lands.** Serial, what came in, the fee, what is held for tax, what is left, before anybody
     touches it. A price that loses money after the fee does not go out alone.
+
+## 14 · Chairman laws L65–L69 (custody 1055)
+
+65. **Tell them where you are.** Whoever talks says who they are, what they do, what part of our world, what our Baltimore is (the mirror),
+    the street, the building, how many people work there, what it looks like, and why they are the one talking. The card and the check are in
+    `play/src/place/place.mjs`. Never say "our Baltimore" without saying what it is.
+66. **Give them a starting point.** A trip, a riddle or a question to him comes with where it starts and what it is about. Never bring him a
+    question that needs something he has not seen. Both numbers, never one.
+67. **We ask once.** Somebody who does not pay is asked one time. After that we do not chase them and we do not do business with them again.
+68. **Say what it's made of.** Nothing goes on the goods shelf until `play/src/goods/goods.mjs` finds no zero. A supplier who lies about
+    what a thing is made of is never bought from again.
+69. **Our own workers first.** Work = Job × Thinker × Rest × Door × Record. Build it in our own system before spending his Claude plan. A worker
+    that is meant to post has to be able to post, once he has said yes to the exact words. A refused question rests; it is never asked every minute.
