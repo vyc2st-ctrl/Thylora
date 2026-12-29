@@ -1,7 +1,7 @@
 # THYLORA — the whole thread (Lanes Board)
 
 Updated every session, in the same commit as the work (see `CLAUDE.md` §1).
-Last update: 2026-12-29 ET · custody 1053 / ledger 1053 · how to say the expression, travel game, live report
+Last update: 2026-12-29 ET · custody 1054 / ledger 1054 · office staffed, our marks, the Jar, four scripts, ideas up to the floor
 
 | # | Lane | Where it lives | Status | Moved this session | Next action | Needs from Chairman |
 |---|---|---|---|---|---|---|
@@ -250,7 +250,20 @@ lives in the repo, not in a conversation.
 | How to say the expression | `scripts/blue-heart-gate.mjs`, `play/did-you-get-yours.html` | 🟢 working | older equations get the new form as they are used |
 | Guess Where I'm Going | `play/guess-where-im-going.html` | playable draft | he plays it, then his word to put it on the site |
 | Live from EdereAirah | `play/live-from-edereairah.html` | working on real weather | a live face and voice need an account he picks |
-| You Have It | `docs/WORLD-PACKETS-1053.md` | designed | build the first envelope with its episode |
-| Marker days | `docs/WORLD-PACKETS-1053.md` | written; backend rows wait on an unanswered approval prompt | log each one with proof on the day |
-| Ancestors' gates | `docs/WORLD-PACKETS-1053.md` | first one written; backend rows wait on the same prompt | more sources, then a speaker checks it |
-| 50 saved ideas | backend | 🔴 none had moved | 5 are ready to move when the backend write is approved |
+| You Have It | `docs/SCRIPTS-1054.md` | first script and envelope written | print one and try it on one child |
+| Marker days | `docs/WORLD-PACKETS-1053.md` | saved, `thylora_works` MARK-01 to MARK-05 | log each one with proof on the day |
+| Ancestors' gates | `docs/WORLD-PACKETS-1053.md` | saved, ASK-08 to ASK-10 | more sources, then a speaker checks it |
+| 50 saved ideas | backend | 5 moved | the rest get worked by their owners |
+
+## Custody 1054 lanes
+
+| Lane | Where it lives | Status | Next action |
+|---|---|---|---|
+| Up to the floor | backend `idea_registry`, L61 | every open idea has a person; 3 moved to scripts | owners take the next ideas |
+| Four scripts | `docs/SCRIPTS-1054.md` | first drafts done | his read, then second readers |
+| The office | `docs/WORLD-PACKETS-1054.md` | 🟢 five people seated | faces wait for his word on pictures |
+| How We Say It | `play/how-we-say-it.html` | 50 marks, copy and save work | he keeps, changes or throws out |
+| A call from our world | `play/a-call-from-our-world.html` | playable draft, phone voice | a real face and voice need an account he picks |
+| The Jar | `play/the-jar.html` | makes the message, splits the money | his $Cashtag; a tax person on the income tax part |
+| Dashul | backend handoff, `docs/SCRIPTS-1054.md` | has work; nothing runs him between sessions | his yes on a scheduled worker, or model credit |
+| First post, January 1 | `docs/SCRIPTS-1054.md` | written, held | his word on the exact text |

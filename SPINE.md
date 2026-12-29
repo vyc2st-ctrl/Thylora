@@ -1,9 +1,9 @@
 # THYLORA HEAD - SPINE FORWARD
-**Checked in:** 2026-12-29 18:51 UTC · **Supabase connector health:** NOT_CHECKED_BY_THIS_WORKFLOW — This GitHub report job does not measure the Supabase connector service health. · **GitHub Actions backend read:** READ_OK — 79 departments; aggregate count only, no department rows read
+**Checked in:** 2026-12-29 19:26 UTC · **Supabase connector health:** NOT_CHECKED_BY_THIS_WORKFLOW — This GitHub report job does not measure the Supabase connector service health. · **GitHub Actions backend read:** READ_OK — 79 departments; aggregate count only, no department rows read
 
 ## Where we left off
-`e8a40f5` on `claude/jolly-carson-1j3iyk` · 2026-12-29T18:43:40+00:00  
-Custody 1053: how to say the expression, Guess Where I'm Going, Live from EdereAirah, laws L58-L60
+`fc8d5e6` on `claude/jolly-carson-1j3iyk` · 2026-12-29T18:51:45+00:00  
+THREAD: custody 1053 backend rows are waiting, not written
 
 
 ## Data source boundary
@@ -39,7 +39,7 @@ Research worker last ran 2026-12-26T16:52:35.318Z · 0 leads · 0 provider error
 | researchers total | 10 |
 | worker leads waiting review | 0 |
 | record collections | 127 |
-| tests defined | 110 |
+| tests defined | 116 |
 | migrations written | 13 |
 | migrations applied live | ≥1 verified; full repo inventory not audited |
 | world people | 14 |
@@ -47,7 +47,7 @@ Research worker last ran 2026-12-26T16:52:35.318Z · 0 leads · 0 provider error
 | revenue recorded | 0 |
 | payouts recorded | 0 |
 | images queued | 1 |
-| commits last 7 days | 42 |
+| commits last 7 days | 43 |
 | days since last commit | 0 |
 
 ## All lanes

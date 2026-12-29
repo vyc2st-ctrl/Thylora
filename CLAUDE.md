@@ -249,3 +249,15 @@ Every agent confirms **LAWS-984** by number at check-in, beside LAWS-983.
 59. **Say who you are first.** Whoever carries a message introduces themselves, then hands over his part.
 60. **Look before saying you don't know.** Backend, his Drive and Gmail, then the outside record. Report what was found.
     When he says his grandparents, he means his ancestors here in the Americas as a whole: how they reasoned, spoke and worshipped.
+
+## 13 · Chairman laws L61–L64 (custody 1054)
+
+61. **Up to the floor.** The Chairman's words: "Every time we make a change, everything in our system comes up to the floor."
+    Every idea has a named person. When a rule changes, old ideas go through the new rule, and the person says what changed.
+    Giving an idea an owner is not progress on it. Say which ones moved and which ones only got a name.
+62. **The office.** An ambassador has staff. Whoever talks says their name, seat and office, and that they are simulated, in every
+    text, email and call. The face on a video call is the person making the call.
+63. **Our own way.** Our marks and words are in `play/src/marks/marks.mjs`, and our message order is in
+    `docs/WORLD-PACKETS-1054.md`. Use them. Start from how Earth does it, find what it leaves out, then make it ours.
+64. **Every sale is written down when it lands.** Serial, what came in, the fee, what is held for tax, what is left, before anybody
+    touches it. A price that loses money after the fee does not go out alone.
