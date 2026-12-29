@@ -8,8 +8,9 @@
  * or his. TIE: how this message connects to the last one. ALL (custody 1052): every place the record names them was
  * found with scripts/context-sweep.sql and read. Found 41 and read 40 is a zero. Each one names where it was read. One zero and nothing opens.
  *
- * Blue Heart letters also need: a world person carrying it, the equation, a reading that is the equation word for word,
- * a real story he told about the two of them, and every sign named. A letter is SENDABLE only when the Chairman approved this exact text.
+ * Blue Heart letters also need: a world person who says who they are and hands over his part, a real story he told about
+ * the two of them, and the equation in this order (custody 1053). HOW TO SAY IT: the symbols out loud, as you see them.
+ * Then every sign by its real name. Then WHAT IT MEANS: the whole thing in plain words, sign for sign. A letter is SENDABLE only when the Chairman approved this exact text.
  *
  * Use: node scripts/blue-heart-gate.mjs letter.json   (keep family letters out of this repository)
  */
@@ -42,6 +43,23 @@ export function readEquation(equation, words) {
   return { missing: signs.filter((s) => !Object.hasOwn(words ?? {}, s) || !said(words[s])), reading: signs.map((s) => words?.[s] ?? "").join(" ") };
 }
 
+/** How a person says each sign out loud. A sign that is not here has to be given its sound before it can be used. */
+const LOUD = { "=": "equals", "+": "plus", "−": "minus", "-": "minus", "×": "times", "÷": "divided by", ">": "is greater than", "<": "is less than", "≥": "is greater than or equal to", "≤": "is less than or equal to", "π": "pi", "∞": "infinity" };
+const DIGIT = ["zero", "one", "two", "three", "four", "five", "six", "seven", "eight", "nine"], SUB = "₀₁₂₃₄₅₆₇₈₉", SUP = "⁰¹²³⁴⁵⁶⁷⁸⁹";
+export function sayAloud(equation, sounds = {}) {
+  const missing = [], out = String(equation ?? "").trim().split(/\s+/).filter(Boolean).map((s) => {
+    if (said(sounds[s])) return sounds[s];
+    if (Object.hasOwn(LOUD, s)) return LOUD[s];
+    const i = s.match(/^∫([₀-₉])([⁰¹²³⁴-⁹])$/u); if (i) return `the integral from ${DIGIT[SUB.indexOf(i[1])]} to ${DIGIT[SUP.indexOf(i[2])]} of`;
+    const r = s.match(/^d([A-Za-z])\/d([A-Za-z])$/); if (r) return `d ${r[1]} over d ${r[2]}`;
+    if (/^d[A-Za-z]$/.test(s)) return `d ${s[1]}`;
+    if (/^[A-Za-z]$/.test(s)) return s;
+    if (/^\d$/.test(s)) return DIGIT[+s];
+    missing.push(s); return "";
+  });
+  return { missing, aloud: out.join(" ") };
+}
+
 const EARTH_TALK = [/this is how i love you/i, /(^|[.!?\n]\s*)love you\b/i, /words can.?t (express|describe)/i];
 
 export function gate(letter) {
@@ -49,14 +67,23 @@ export function gate(letter) {
   const text = String(letter?.text ?? "");
   if (!said(text)) z("LETTER", "there is no letter");
   if (!said(letter?.carrier) || !text.includes(letter.carrier)) z("CARRIER", "nobody from our world is carrying it");
-  if (!/this part is from/i.test(text)) z("CARRIER", "it does not say which part is from him");
+  const his = text.search(/this part is from/i);
+  if (his < 0) z("CARRIER", "it does not say which part is from him");
+  else if (said(letter?.carrier) && text.includes(letter.carrier) && !text.slice(0, his).includes(letter.carrier)) z("CARRIER", "the carrier hands it over before saying who they are");
   if (!(said(letter?.story?.found) && said(letter?.story?.source))) z("STORY", "no real story from him is under the equation");
   if (!said(letter?.equation) || !text.includes(letter.equation)) z("EQUATION", "the equation is not in the letter");
   else {
     const { missing, reading } = readEquation(letter.equation, letter.words);
     if (missing.length) z("READING", `no word for: ${missing.join(" ")}`);
-    const line = text.match(/HOW IT READS:\s*([^\n]+)/)?.[1];
-    if (!line) z("READING", "HOW IT READS is missing");
+    const sayAt = text.indexOf("HOW TO SAY IT:"), meanAt = text.indexOf("WHAT IT MEANS:"), aloud = sayAloud(letter.equation, letter.sounds);
+    const spoken = text.match(/HOW TO SAY IT:\s*([^\n]+)/)?.[1];
+    if (aloud.missing.length) z("SAY", `nobody can say: ${aloud.missing.join(" ")}`);
+    else if (!spoken) z("SAY", "HOW TO SAY IT is missing");
+    else if (flat(spoken) !== flat(aloud.aloud)) z("SAY", `out loud it is: ${aloud.aloud}`);
+    if (sayAt >= 0 && meanAt >= 0 && meanAt < sayAt) z("SAY", "say it first, then what it means");
+    if (/∫/.test(letter.equation) && !/integral sign/i.test(text)) z("SIGNS", "∫ is called the integral sign, and the letter never says so");
+    const line = text.match(/WHAT IT MEANS:\s*([^\n]+)/)?.[1];
+    if (!line) z("READING", "WHAT IT MEANS is missing");
     else if (flat(line) !== flat(reading)) z("READING", `it must read exactly: ${reading}`);
     for (const s of new Set(letter.equation.trim().split(/\s+/))) if (!said(letter.named?.[s]) || !text.includes(letter.named[s])) z("SIGNS", `the letter never says what ${s} is`);
   }

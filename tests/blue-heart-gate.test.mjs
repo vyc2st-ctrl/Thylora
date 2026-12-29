@@ -1,8 +1,8 @@
 import test from "node:test";
 import assert from "node:assert/strict";
-import { gate, fingerprint, keyZeros, readEquation } from "../scripts/blue-heart-gate.mjs";
+import { gate, fingerprint, keyZeros, readEquation, sayAloud } from "../scripts/blue-heart-gate.mjs";
 const f = { found: "read it", source: "record 1" }, all = { found: 3, read: 3, source: "sweep" };
-const text = "My name is Ada.\nThis part is from your uncle.\n\nY = U + 5\nHOW IT READS: You equals Uncle plus five years.\n\nY is you. The two lines mean the same as. U is me. The cross means and more. The 5 is the years.\nI love you.";
+const text = "My name is Ada.\nThis part is from your uncle.\n\nY = U + 5\nHOW TO SAY IT: Y equals U plus five.\n\nY is you. The two lines mean the same as. U is me. The cross means and more. The 5 is the years.\n\nWHAT IT MEANS: You equals Uncle plus five years.\nI love you.";
 const base = (o = {}) => ({ text, carrier: "Ada", equation: "Y = U + 5", words: { Y: "You", "=": "equals", U: "Uncle", "+": "plus", 5: "five years" },
   named: { Y: "Y is you", "=": "The two lines", U: "U is me", "+": "The cross", 5: "The 5 is" }, story: f, key: { who: f, between: f, feel: f, tie: f, all }, ...o });
 const parts = (o) => gate(base(o)).zeros.map((z) => z.part);
@@ -30,3 +30,16 @@ test("reading some of it is not reading it", () => {
 });
 test("an equation with no story under it is held", () => assert.deepEqual(parts({ story: undefined }), ["STORY"]));
 test("calculus reads sign by sign", () => assert.deepEqual(readEquation("R = ∫₀⁶ L dt", { R: "The ride", "=": "equals", "∫₀⁶": "all six hours of", L: "love", dt: "moment by moment" }), { missing: [], reading: "The ride equals all six hours of love moment by moment" }));
+
+test("said out loud the way you see it", () => {
+  assert.equal(sayAloud("R = ∫₀⁶ L dt + ∫₀⁶ T dt").aloud, "R equals the integral from zero to six of L d t plus the integral from zero to six of T d t");
+  assert.equal(sayAloud("dU/dt = K × U").aloud, "d U over d t equals K times U");
+  assert.deepEqual(sayAloud("Q ⊕ R").missing, ["⊕"]);
+});
+test("no way to say it, the wrong way, or meaning first: held", () => {
+  assert.deepEqual(parts({ text: text.replace(/HOW TO SAY IT.*\n/, "") }), ["SAY"]);
+  assert.deepEqual(parts({ text: text.replace("Y equals U plus five.", "You and your uncle.") }), ["SAY"]);
+  const [say, mean] = [text.match(/HOW TO SAY IT.*/)[0], text.match(/WHAT IT MEANS.*/)[0]];
+  assert.deepEqual(parts({ text: text.replace(mean, "@").replace(say, mean).replace("@", say) }), ["SAY"]);
+});
+test("the carrier says who they are before handing it over", () => assert.deepEqual(parts({ text: text.replace("My name is Ada.\n", "") + "\nCarried by Ada." }), ["CARRIER"]));

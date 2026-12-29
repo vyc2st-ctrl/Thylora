@@ -1,7 +1,7 @@
 # THYLORA — the whole thread (Lanes Board)
 
 Updated every session, in the same commit as the work (see `CLAUDE.md` §1).
-Last update: 2026-12-29 ET · custody 1052 / ledger 1052 · read-all gate, story-first Blue Heart, Did You Get Yours game
+Last update: 2026-12-29 ET · custody 1053 / ledger 1053 · how to say the expression, travel game, live report
 
 | # | Lane | Where it lives | Status | Moved this session | Next action | Needs from Chairman |
 |---|---|---|---|---|---|---|
@@ -242,3 +242,15 @@ lives in the repo, not in a conversation.
 | Blue Heart letters, second draft | backend `family_letter_drafts` only | drafted | his word on the exact text |
 | Dashboard | live site | up; voice out | he signs in; xAI credit |
 | The grandparents' questions | backend | waiting on his memory | one thing they used to say |
+
+## Custody 1053 lanes
+
+| Lane | Where it lives | Status | Next action |
+|---|---|---|---|
+| How to say the expression | `scripts/blue-heart-gate.mjs`, `play/did-you-get-yours.html` | 🟢 working | older equations get the new form as they are used |
+| Guess Where I'm Going | `play/guess-where-im-going.html` | playable draft | he plays it, then his word to put it on the site |
+| Live from EdereAirah | `play/live-from-edereairah.html` | working on real weather | a live face and voice need an account he picks |
+| You Have It | `docs/WORLD-PACKETS-1053.md` | designed | build the first envelope with its episode |
+| Marker days | backend | listed | log each one with proof on the day |
+| Ancestors' gates | backend | first one built | more sources, then a speaker checks it |
+| 50 saved ideas | backend | 🔴 none had moved | 5 connected today, the rest go to departments |
