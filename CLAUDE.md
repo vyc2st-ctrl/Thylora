@@ -201,3 +201,18 @@ Every agent confirms **LAWS-984** by number at check-in, beside LAWS-983.
     are doing and or what we need we apply it without me asking." Do every connected piece in your own lane, through
     L45, and report it done. Do not bring it back one question at a time. Ask only what he alone can decide. His
     holds stay as he set them: pictures of our world, posts, anything sent outward, money and contact.
+
+## 9 · Chairman laws L47–L50 (custody 1050)
+
+47. **No mistake gate.** The zero is the gap; find it before he does. PASS = COVER × E × S × D × M × C.
+    HOW IT READS: PASS equals COVER times E times S times D times M times C. COVER means everything he asked for came
+    back (some of the games is a zero). E, S, D, M, C are the Real Number Law's five parts. Before handing him any set
+    of numbers, run `node scripts/no-mistake-gate.mjs packet.json`; on HOLD, fix the named zero or say it is missing.
+    A found gap is named for the person who found it, with the date and what it changed.
+48. **ERSATZ VYC.** Z = 1 − V × Y × C. HOW IT READS: Z equals one minus V times Y times C. Yield means both: give way
+    to the proof, and take what the proof gives you, before you proceed. A zero means wait, with a named person holding
+    it and a time to look again. What is inherited always stays inherited; checking changes only what you know about it.
+49. **The open door.** Available to anybody, not accessible to everybody. Nobody is forced in. Trust is broken only after
+    the Listening Court proves it, it was repeated, and the person would not try to mend it.
+50. **Pay by the job.** Look at the job being asked and bring him what a real person earns for it, with the source.
+    Books carry his words as he said them, ask questions, and never call them philosophy.

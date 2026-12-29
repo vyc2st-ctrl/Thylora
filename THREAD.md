@@ -1,7 +1,7 @@
 # THYLORA — the whole thread (Lanes Board)
 
 Updated every session, in the same commit as the work (see `CLAUDE.md` §1).
-Last update: 2026-12-28 ET · custody 1049 / ledger 1049 · VYC written as calculus; artist share, prizes and research fees set; research department on payroll
+Last update: 2026-12-29 ET · custody 1050 / ledger 1050 · ERSATZ VYC, no mistake gate in code, publishing company open, story house, trust court
 
 | # | Lane | Where it lives | Status | Moved this session | Next action | Needs from Chairman |
 |---|---|---|---|---|---|---|
@@ -210,3 +210,15 @@ lives in the repo, not in a conversation.
 | Story trust rule | `STORY-01` to `STORY-03` | WORKING | lawyer reads it before an Earth person signs |
 | The vote stands; city hall | `GOV-00`, `GOV-13` | 🟢 on record | build the residents' vote count |
 | Universal Research Department | backend `UNIVERSAL_RESEARCH` | 🟢 on payroll | first questions through intake |
+
+## Custody 1050 lanes
+
+| Lane | Where it lives | Status | Next action |
+|---|---|---|---|
+| ERSATZ VYC and seven more equations | `thylora_math_equation_registry`, source `custody:1050` | PROPOSED | THYLORA's review once her provider account has credit |
+| No mistake gate | `scripts/no-mistake-gate.mjs` | 🟢 working, 8 tests | other seats run it before handing over numbers |
+| Books | `BOOK-00` to `BOOK-07` | 🟢 first draft done | the Chairman reads it; printer account |
+| Story house | `HOUSE-01` to `HOUSE-04` | WORKING | first story's details from the Chairman |
+| Trust court, open door | `COURT-01`, `DOOR-01`, `STORY-03` | WORKING | residents vote on it |
+| Store | live store page | 🟢 one title for sale; reaches the pay screen | one real purchase, then more titles |
+| THYLORA's answers | AI provider account | 🔴 out of credit since December 28, 2:14 PM ET | Chairman adds credit |
