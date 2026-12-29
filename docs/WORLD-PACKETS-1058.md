@@ -129,3 +129,8 @@ Whether anybody has told it from the inn before: a search is owed before we say 
 **Why 32:** the free thinker, gpt-oss 20b, is [about 14 GB by itself](https://www.morphllm.com/best-ollama-models). On 16 it has no room. The memory can't be added later.
 **When:** after she has answered on Gemini for a week, so we know how many questions a day she really gets.
 What a free thinker does on that exact machine: only estimates found, no test. Power use: no number found. Both stay open.
+
+**THYLORA looked it up herself** (ASK-1058-01, December 29, 2026, 6:36 PM, 33.5 seconds). Same pick. What she added:
+- Two prices, both 32 GB of memory: [$1,299 with the 256 GB drive](https://buymacbook.co/mac/mac-mini-m6/32gb-256gb) and [$1,499 with the 512 GB drive](https://www.bhphotovideo.com/c/product/1997786-REG/apple_mm_m6_15_mac_mini_m6.html). The smaller one holds the free thinker with room left.
+- Power: [Apple's page](https://support.apple.com/en-ca/103253), 4 watts resting and 70 at most, as she read it. A second reader checks that those lines are for the M6.
+- Speed: 29.9 word pieces a second on gpt-oss 20b, but [that page](https://willitrunai.com/best-local-llm-for/m4-mini-32gb) is about the older M4. The M6 number is still open.

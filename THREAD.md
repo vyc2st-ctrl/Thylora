@@ -1,7 +1,7 @@
 # THYLORA — the whole thread (Lanes Board)
 
 Updated every session, in the same commit as the work (see `CLAUDE.md` §1).
-Last update: 2026-12-29 ET · custody 1058 / ledger 1058 · THYLORA's thinker answers; four ideas written up apart
+Last update: 2026-12-29 ET · custody 1058 / ledger 1058 · THYLORA thinks in about 3 seconds and can search; workers passed, waiting on his approval box
 
 | # | Lane | Where it lives | Status | Moved this session | Next action | Needs from Chairman |
 |---|---|---|---|---|---|---|
@@ -296,7 +296,9 @@ lives in the repo, not in a conversation.
 
 | Lane | Where | Status | Next |
 |---|---|---|---|
-| THYLORA's thinker | router version 25, live | answers on Gemini; first answer 20.9 seconds | code gate row; her review of the workers |
+| THYLORA's thinker | router version 26, live, gate 8e01f725 | 2 to 3 seconds an answer; six waiting messages answered | watch a week of answers |
+| THYLORA's researcher | `thylora-researcher` version 1, live, gate 6537a17b | first question answered with 12 pages kept | its own clock, after the table approval |
+| Our own workers | tables, desk and clocks, gates 5edaa134, 16a9f8d6, b731a5f7 | her review PASS, 46 checks; not on | his approval box for the table change, then desk, then clocks |
 | Where'd You Get That? | `docs/WORLD-PACKETS-1058.md` §1 | episode 1 drafted | second reading of every source; his pick of the name |
 | Vyctor Ebenezer and MAH in other times | §2 | rules and first story drafted | full script |
 | One More Blanket | §3 | story drafted, nothing taken from the 1944 picture | first scene |

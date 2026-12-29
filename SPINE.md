@@ -1,9 +1,9 @@
 # THYLORA HEAD - SPINE FORWARD
-**Checked in:** 2026-12-29 21:52 UTC · **Supabase connector health:** NOT_CHECKED_BY_THIS_WORKFLOW — This GitHub report job does not measure the Supabase connector service health. · **GitHub Actions backend read:** READ_OK — 79 departments; aggregate count only, no department rows read
+**Checked in:** 2026-12-29 23:36 UTC · **Supabase connector health:** NOT_CHECKED_BY_THIS_WORKFLOW — This GitHub report job does not measure the Supabase connector service health. · **GitHub Actions backend read:** READ_OK — 79 departments; aggregate count only, no department rows read
 
 ## Where we left off
-`46ac4fc` on `claude/jolly-carson-1j3iyk` · 2026-12-29T21:08:22+00:00  
-Call the city by its own name: MuusyMuur, Chesypyk (custody 1057)
+`d00f14d` on `claude/jolly-carson-1j3iyk` · 2026-12-29T21:52:26+00:00  
+Four ideas kept apart, his cadence, and how our names sound (custody 1058)
 
 
 ## Data source boundary
