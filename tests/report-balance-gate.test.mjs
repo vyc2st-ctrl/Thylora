@@ -1,0 +1,13 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import { reportGate } from '../scripts/report-balance-gate.mjs';
+const part = (k, t = 'words here to read about the subject') => `<div data-part="${k}">${k === 'read' ? '<a href="https://example.org">there</a>' : t}</div>`;
+const good = ['ours', 'taught', 'shown', 'read'].map((k) => part(k, 'word '.repeat(60))).join('');
+const page = (s, who = '<div data-who="doctor">Hello, I am the doctor.</div>') => `<style>b{}</style>${who}<section>${s}</section><section><h2>Questions</h2></section>`;
+const zeros = (h) => reportGate(h).zeros.join(' ');
+test('our world first, then what is taught, then the evidence with a link', () => assert.equal(reportGate(page(good)).result, 'PASS'));
+test('a report with nothing from our world is held', () => assert.match(zeros('<p>Edition 05</p>'), /OURS/));
+for (const k of ['ours', 'taught', 'shown', 'read']) test(`${k} missing in one subject holds the whole report`, () => assert.match(zeros(page(good) + `<section>${['ours', 'taught', 'shown', 'read'].filter((x) => x !== k).map((x) => part(x)).join('')}</section>`), new RegExp(`${k.toUpperCase()}: missing in subject 2`)));
+test('Earth first is held', () => assert.match(zeros(page(['taught', 'ours', 'shown', 'read'].map((k) => part(k)).join(''))), /ORDER/));
+test('a source nobody can open is held', () => assert.match(zeros(page(good.replace('https://example.org', '#'))), /READ/));
+test('too much about the doctor is held', () => assert.match(zeros(page(good, `<div data-who="doctor">${'me '.repeat(80)}</div>`)), /BALANCE: \d+%/));

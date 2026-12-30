@@ -300,3 +300,11 @@ Every agent confirms **LAWS-984** by number at check-in, beside LAWS-983.
     remaking anything, read the last version, name what it left out, and bring in every law and equation made since. Say what got better and what was wrong.
 75. **Our shows don't sound like Earth's shows.** A name comes out of our own world first: a boat, a street, a person, a thing we already have. Five names and one
     tentative, each one searched, and say what the search did not cover. On camera he says, "I don't know, and I will find out," and then he does.
+
+## 18 · Chairman laws L76–L77 (custody 1060)
+
+76. **Our world first in a report.** Every subject goes in this order: how it is in OUR WORLD, what Earth teaches and its bias, what the evidence shows, and where
+    the reader can open it. Who is writing gets one short hello. Edition 05 left his reader knowing more about the doctor than the subject, and nothing about our world.
+    Run `node scripts/report-balance-gate.mjs report.html`. HOLD means it does not go to him.
+77. **He reads from the bottom up sometimes.** Every question and every last line has to make sense by itself: say the name of the person, the show or the post.
+    Never "she", "it" or "that one" without saying who or what. Before asking THYLORA for a code review, write the ledger row and let the house check run, so she is reading today's numbers.

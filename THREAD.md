@@ -1,7 +1,7 @@
 # THYLORA — the whole thread (Lanes Board)
 
 Updated every session, in the same commit as the work (see `CLAUDE.md` §1).
-Last update: 2026-12-29 ET · custody 1059 / ledger 1059 · our own workers are on; the Picture Room is live in his dashboard
+Last update: 2026-12-29 ET · custody 1060 / ledger 1060 · The Hum (music room) is live; reports go our world first
 
 | # | Lane | Where it lives | Status | Moved this session | Next action | Needs from Chairman |
 |---|---|---|---|---|---|---|
@@ -82,6 +82,11 @@ Last update: 2026-12-29 ET · custody 1059 / ledger 1059 · our own workers are 
 | 75 | **Our money sign** | dashboard `js/ree.js` · backend REE-VISUAL-001 | 🟢 **LIVE**, smaller one on the branch | Smaller than the number 1, line from the top point to the bottom point, one size on every screen | Match it to his original picture | Send the original picture again |
 | 76 | **Full staff, 25-hour week, bonus** | `docs/WORLD-PACKETS-1046.md` 1 to 3 | **WRITTEN, NOT ON** | 1,364 people planned, same weekly wage, two weeks' bonus | Database save needs his yes | Say go |
 | 77 | **Names, songs, council, Post Watch, buying stories** | `docs/WORLD-PACKETS-1046.md` 5 to 12 | **DRAFT 1** | Six songs, seven names, four council seats | Move into the backend | Pick names |
+| 78 | **The Hum (music room), aboard The NightStep** | `/music-room.html` · dashboard master `7de625c` | 🟢 **LIVE, no song made yet** | Built, reviewed, gated, read back; 393 of 393 | Ship build sheet; read back EI-SONG-0001 | First tap; keep the name? |
+| 79 | **Our own ogre: Mossroe** | `docs/WORLD-PACKETS-1060.md` 1 | **FIRST SCENE** | Real animal, both sides, the land, the first scene | Next scene | Yes to the giant beaver? |
+| 80 | **Reports, our world first** | `scripts/report-balance-gate.mjs` · L76 | 🟢 **GATED** | Edition 06 passes; Edition 05 is held by the same gate | Use it on every report | Read Edition 06 |
+| 81 | **The Quiet Answer · One More Blanket** | `docs/WORLD-PACKETS-1060.md` 2, 3 | 🟢 **NAME LOCKED** / story told plain | His yes to the name | Trademark check; full script | Who knows first on the boat |
+| 82 | **First post and January 1** | `docs/WORLD-PACKETS-1060.md` 5, 6 | **HELD** | Transmission 01 found as his first one | Source or change its health lines | Transmission 01 or the trip riddle first? |
 
 ## Why the "one topic" problem kept coming back — and the fix
 Chat memory resets between sessions, so a promise made in chat dies with the chat.
