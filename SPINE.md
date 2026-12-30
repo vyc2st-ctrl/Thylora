@@ -1,9 +1,9 @@
 # THYLORA HEAD - SPINE FORWARD
-**Checked in:** 2026-12-30 14:09 UTC · **Supabase connector health:** NOT_CHECKED_BY_THIS_WORKFLOW — This GitHub report job does not measure the Supabase connector service health. · **GitHub Actions backend read:** READ_OK — 79 departments; aggregate count only, no department rows read
+**Checked in:** 2026-12-30 23:30 UTC · **Supabase connector health:** NOT_CHECKED_BY_THIS_WORKFLOW — This GitHub report job does not measure the Supabase connector service health. · **GitHub Actions backend read:** READ_OK — 79 departments; aggregate count only, no department rows read
 
 ## Where we left off
-`9c3701e` on `main` · 2026-12-30T06:05:01Z  
-Spine Forward check-in 2026-12-30T06:05Z
+`1b8da8d` on `main` · 2026-12-30T18:30:07Z  
+Root House worker: leads 2026-12-30
 
 
 ## Data source boundary
@@ -25,7 +25,7 @@ Spine Forward check-in 2026-12-30T06:05Z
 | Rosa Delgado-Pryor | enslavement era | STANDING BY | — |
 | Pip | runner | STANDING BY | — |
 
-Research worker last ran 2026-12-29T18:54:24.996Z · 0 leads · 0 provider errors.
+Research worker last ran 2026-12-30T18:30:07.243Z · 0 leads · 0 provider errors.
 
 ## Mathematics
 | Measure | Value |
