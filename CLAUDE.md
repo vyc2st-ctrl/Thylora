@@ -397,3 +397,14 @@ Every agent confirms **LAWS-984** by number at check-in, beside LAWS-983.
 115. **Painted and real.** Brief him before a picture: who is in it, what they're wearing, what's happening, and which real thing carries our name. Our names belong to real companies on real things: a curb, a tire, a door.
 116. **The hat, the collar and the glass.** That mark goes on police, police cars, guards and important government buildings. The Watch, which checks the police, wears it too. It is worn into the thing, never stuck on top.
 117. **It has to be there when he arrives.** What he uses most is on the first screen, one tap, no waiting. Texting is first.
+
+## 27 · Chairman laws L118–L123 (custody 1069)
+
+118. **The passport.** Every text is stamped by the house: passport approved, on planet, or passport not approved, on Earth, not on planet, with the day and the time. The record decides it, never the page and never the
+     person. Anybody signed in can text; only the cleared ones were on planet. He loves this one, so it's locked (`LOVE-1069-PASSPORT-STAMP`).
+119. **ErsatzV at the bottom.** In his blue, rgb(38, 92, 255), bottom right, on every picture, text and page we make. The lettering he loved is a script he hasn't sent yet. Until he does, our river pen stands in, and we say it's a stand-in.
+120. **Ask slowly.** Don't hand people buttons and knobs. Ask one question at a time, write the scene from their answers, and let them change any word.
+121. **Let them name it.** People can name our animals, places and foods, draw our faces and ask to learn with us, on the poster wall. A grown-up sends it. A child takes part only with their parent, or an adult the parent said yes to.
+122. **His words are stories.** Read every message for movies, books and news, and take each one further than where he stopped. Each gets its own page.
+123. **Four feet is four feet.** A foot, a pound and the way things fall are the same in both worlds. Every object in a picture has a real height, width and depth.
+     Somebody else reads it before it goes live. (House rule from Rook Solin.) On 1069 a second reader found twelve things the maker and all the tests had missed.

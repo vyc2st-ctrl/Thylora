@@ -1,7 +1,7 @@
 # THYLORA — the whole thread (Lanes Board)
 
 Updated every session, in the same commit as the work (see `CLAUDE.md` §1).
-Last update: 2026-12-30 ET · custody 1068 / ledger 1068 · Transmission from EdereAirah, clearances, the text button on his first screen, our language page, daily patrol and the doors it closed
+Last update: 2026-12-30 ET · custody 1069 / ledger 1069 · Passport stamp on every text, our own faces and feelings, questions asked one at a time, the poster wall, three drafts
 
 | # | Lane | Where it lives | Status | Moved this session | Next action | Needs from Chairman |
 |---|---|---|---|---|---|---|
@@ -395,3 +395,19 @@ lives in the repo, not in a conversation.
 | Books at the printer | waiting | Opening pages written | His sign-in at KDP |
 | Frankenstein | waiting | Set at the real castle near Darmstadt | His pictures |
 | V Equation picture | waiting | It is his bumblebee picture, not a name for Blue Heart | The picture |
+
+## Custody 1069 lanes (Wed Dec 30 2026, 3:34 PM ET · EA Day 158)
+
+| Lane | Status | Next | Needs from Chairman |
+|---|---|---|---|
+| Passport stamp | 🟢 live | Look at one on a phone | — |
+| ErsatzV in his blue | 🟢 live with stand-in lettering | Swap in his lettering | One picture with it |
+| Faces, feelings, equations | 🟢 live | More of each | — |
+| Questions one at a time | 🟢 live | Watch somebody use it | — |
+| Poster wall | 🟢 live | Read what comes in | Keep or don't keep |
+| Their picture painted into our world | Designed, off | After the first picture is right | His eye on the first picture |
+| School | Draft EI-PPR-0016 | Ask the state which box we're in | The job or college at the end |
+| The Seventh Knot and seven more | Draft EI-PPR-0017 | Full script | — |
+| A Better Call | HELD EI-PPR-0018 | Reading, then his yes | Yes to the exact words |
+| Share for bringing a buyer | Recommended | Write it into the store | Yes or a different number |
+| Subscription against picture cost | Worked out | Build it with sign-in | Yes to the plan |
