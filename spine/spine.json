@@ -1,10 +1,10 @@
 {
   "header": "THYLORA HEAD - SPINE FORWARD",
-  "checked_in_at": "2026-12-30T03:37:48.480Z",
+  "checked_in_at": "2026-12-30T04:31:05.977Z",
   "left_off": {
-    "commit": "32a7818",
-    "message": "House weight corrected after a second look (custody 1061)",
-    "at": "2026-12-30T03:11:50+00:00",
+    "commit": "d9d29d7",
+    "message": "Custody 1062: right teller, open stills, Stillwall 48, questions return until answered",
+    "at": "2026-12-30T03:39:03+00:00",
     "branch": "claude/jolly-carson-1j3iyk"
   },
   "data_source_boundary": {
@@ -22,8 +22,8 @@
     "detail": "79 departments; aggregate count only, no department rows read"
   },
   "mathematics": {
-    "lanes_total": 88,
-    "lanes_waiting_on_chairman": 62,
+    "lanes_total": 91,
+    "lanes_waiting_on_chairman": 63,
     "family_seats_named": "0 / 30",
     "family_percent_named": 0,
     "open_research_tasks": 30,
@@ -31,7 +31,7 @@
     "researchers_total": 10,
     "worker_leads_waiting_review": 0,
     "record_collections": 127,
-    "tests_defined": 138,
+    "tests_defined": 145,
     "migrations_written": 13,
     "migrations_applied_live": "≥1 verified; full repo inventory not audited",
     "world_people": 14,
@@ -39,7 +39,7 @@
     "revenue_recorded": 0,
     "payouts_recorded": 0,
     "images_queued": 1,
-    "commits_last_7_days": 53,
+    "commits_last_7_days": 54,
     "days_since_last_commit": 0
   },
   "working": [
@@ -879,20 +879,20 @@
     {
       "n": 85,
       "lane": "Monster Chasers",
-      "where": "EI-PPR-0001 edition 2",
-      "status": "DRAFT, HELD ON TWO",
-      "moved": "Mara Quill tells it in Yngolstat, November, after nine at night; picture open to see into",
-      "next": "Matching badges; clothes of the right time",
-      "needs": "Yes to Orrin Tull and to Yngolstat?"
+      "where": "EI-PPR-0001 edition 3 · `docs/WORLD-PACKETS-1063.md` §2",
+      "status": "🟢 THIRD DRAFT",
+      "moved": "Veronica Peete tells it; the big man is Jost Danyub (tentative); the badges not matching is the joke now; movie prompt written",
+      "next": "Two looks; storyboard",
+      "needs": "Is Jost Danyub the right name for the big man?"
     },
     {
       "n": 86,
-      "lane": "Stillwall 48, the safe modular home (tentative)",
-      "where": "EI-PPR-0002 edition 2",
-      "status": "FLOOR PLAN DRAWN",
-      "moved": "1,536 square feet, 3 beds, 2 baths, storm room used every day, chair test passed; Nadir Cole leads",
-      "next": "Foundation, steel, plumbing, electric, Earth engineer",
-      "needs": "Tie it down, or let water in low?"
+      "lane": "Stillwall Round, the doll house",
+      "where": "`play/src/house/` · EI-PPR-0002",
+      "status": "🟢 WORKING, NOT LIVE",
+      "moved": "Turns, lifts, talks; plan, survey, cost, trucks, 363 ways out tried; caught its own mistake",
+      "next": "Steel, foundation, pipes, wires, side views, Earth engineer, second check on prices",
+      "needs": "Tie the house down, or let water in low?"
     },
     {
       "n": 87,
@@ -908,9 +908,36 @@
       "lane": "Questions waiting on the Chairman",
       "where": "backend `thylora_questions` · L80",
       "status": "🟢 LIVE",
-      "moved": "Nine open ones saved as rows",
-      "next": "Bring them back every reply",
+      "moved": "Six answered at 1063 and closed",
+      "next": "Bring the open ones back every reply",
       "needs": "His answers"
+    },
+    {
+      "n": 89,
+      "lane": "Hearthwick and Plumbline Yard (our Lowe's and Home Depot)",
+      "where": "`docs/WORLD-PACKETS-1063.md` §3",
+      "status": "🟢 NAMED, TENTATIVE",
+      "moved": "Two companies registered; how each one works is written",
+      "next": "First shelf through the goods gate; trademark search",
+      "needs": "His pick of the names"
+    },
+    {
+      "n": 90,
+      "lane": "Equations: Everybody Survives, the Nice Equation, the clean lens",
+      "where": "backend `thylora_math_equation_registry` · §4 to §6",
+      "status": "🟢 WRITTEN",
+      "moved": "Survival joined to Life First; the Nice Equation worked with a real record, 1924 to 2018",
+      "next": "He shows it to The Syx",
+      "needs": "—"
+    },
+    {
+      "n": 91,
+      "lane": "The health report, edition 07",
+      "where": "not in this repository",
+      "status": "WRITTEN, HELD",
+      "moved": "Information only, 8 pages, 10 new parts on how things work",
+      "next": "Four pictures, a reader who works with blood, his word",
+      "needs": "—"
     }
   ],
   "world": {

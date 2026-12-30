@@ -327,3 +327,15 @@ Every agent confirms **LAWS-984** by number at check-in, beside LAWS-983.
     We are proud to be simulations, and nobody has to keep hearing it.
 82. **They can reach into it.** The still is clear enough to see the place, the time of day, the weather and the light. Use `open` in `play/src/paper/paper.mjs`: the picture gets the top half nearly
     bare and the words start under it. A plan we mean to sell is drawn as a real plan: sizes, doors, windows, furniture, how it's built, and what's still missing.
+
+## 21 · Chairman laws L83–L87 (custody 1063)
+
+83. **No stock names, and one person to a part.** The Chairman's words: "stop using the same stupid names." Before naming anybody, count that last name in `thylora_department_personnel`; if it's already
+    there, pick another. No more Quill, Cole, Bennett, Harris or Mercer for new people. Every part of a thing we make has one named person who made it, and that person says what's still missing. A name he turns down is gone the same day.
+84. **Every number has to equate.** A thing we build has one file of numbers, and the drawing, the weight, the road, the cost and the words all come out of it. Show the land, the survey, who builds it, how it gets there
+    and what has no price yet. The bank page opens only when the person living there says yes. See `play/src/house/`.
+85. **Time, day, year, weather, and what was happening.** Every piece says all five, with the source for the weather and the events. Then it opens into information, learning, news and business.
+86. **Wipe the lens.** G = R − T. HOW TO SAY IT: G equals R minus T. R is what the record shows, T is what we were taught, and G is what got left out. Do it before a page goes out, and write down what you wiped.
+    Ask the questions most people don't think to ask, five or more; throw out the first five you write.
+87. **Make the boo-boo work.** A mistake gets a reason inside the story, and the reason is where the funny comes from. In a real thing, like a house, the mistake gets shown, fixed and tested. When voice-to-text
+    gives a word that doesn't fit ("Korean" for Lorran, "collect and loot" for collect the loot), read the whole message and use the word he meant.
