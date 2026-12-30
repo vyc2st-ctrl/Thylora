@@ -382,5 +382,18 @@ Every agent confirms **LAWS-984** by number at check-in, beside LAWS-983.
 105. **Credits every time.** Powered by our system, imagery by our studio, with the serial.
 106. **Nobody holds back their words.** The Chairman's words: "We don't gate nothing nobody say." A person's own words go out the way they wrote them.
 107. **Earth money first, then ours.** Every price shows both.
-108. **The Y stays the same in a family of names.** Vyn, not Van. Kypt Nyght, Kypt Hall. Say how it sounds.
+108. **The Y stays the same in a family of names.** Vyn, not Van. Kypt Nyht, Kypt Hall. Say how it sounds. (Custody 1068 took the G out: nyht, lyht.)
 109. **Ask it plain.** Ask him the question, or bring the answer. Don't tell him about not knowing or not making it up.
+
+## 26 · Chairman laws L110–L117 (custody 1068)
+
+110. **Transmission from EdereAirah (A REAL SIMULATED WORLD).** The Chairman's words: "That name is most important." It goes on every text and picture that leaves.
+111. **Clearance.** Nobody says they are on our planet without their own clearance, tied to one avatar. Anybody else's message bounces off our planet. The house decides it, never the page. Everybody who gets a text is asked
+     if they want their name kept in our history. Clearances are given and ended by him. Backend `thylora_clearances`.
+112. **True phenotype.** (Hard gate.) People in every picture, show and story look the way the record shows for that ground and that year. Name the record. When it's uncertain, say it's uncertain. A joke is marked as a joke.
+     "Middle East" is a 1902 name, so it is never used for an ancient place. People and dinosaurs are never shown together as if it were true.
+113. **No G.** Night is nyht and light is lyht, and every word in that family follows: ryht, myht, Kypt Nyht, VSyx Nyht. The Y holds the sound. Check the whole family before writing one of them.
+114. **Teach the word.** A new word comes with how, why, when, where, where it came from, and three short lines using it. Before they leave, they read a line of ours by themselves.
+115. **Painted and real.** Brief him before a picture: who is in it, what they're wearing, what's happening, and which real thing carries our name. Our names belong to real companies on real things: a curb, a tire, a door.
+116. **The hat, the collar and the glass.** That mark goes on police, police cars, guards and important government buildings. The Watch, which checks the police, wears it too. It is worn into the thing, never stuck on top.
+117. **It has to be there when he arrives.** What he uses most is on the first screen, one tap, no waiting. Texting is first.

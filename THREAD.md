@@ -1,7 +1,7 @@
 # THYLORA — the whole thread (Lanes Board)
 
 Updated every session, in the same commit as the work (see `CLAUDE.md` §1).
-Last update: 2026-12-30 ET · custody 1067 / ledger 1067 · pictures match the time and carry our name; his office opens first; SyxLyt, furniture floor and Kypt Hall live
+Last update: 2026-12-30 ET · custody 1068 / ledger 1068 · Transmission from EdereAirah, clearances, the text button on his first screen, our language page, daily patrol and the doors it closed
 
 | # | Lane | Where it lives | Status | Moved this session | Next action | Needs from Chairman |
 |---|---|---|---|---|---|---|
@@ -377,3 +377,21 @@ lives in the repo, not in a conversation.
 | Papers EI-PPR-0008 to 0010 | DRAFT | Made and sent | Two lookers each |
 | Behind the scenes video | waiting | First carrier seated: Lucasta Birdsong | A video maker connected |
 | Payments beside Shopify | waiting | Choices listed | An account he opens |
+
+## Custody 1068 lanes (Wed Dec 30 2026)
+
+| Lane | Status | What moved | Next |
+|---|---|---|---|
+| SyxLyt text button | 🟢 live | First screen, one tap; every text names our planet | He sends one |
+| Clearance | 🟢 live | EI-CLR-0001 is his; everybody else bounces off | The second person |
+| Our history | 🟢 live | Anybody who gets a text can leave a first name | He keeps or doesn't |
+| Our language | 🟢 live | `/words.html`; nyht, lyht, ryht, myht locked | A speaker checks the other languages |
+| Patrol | 🟢 live | First walk found doors a stranger could open; closed and tested from outside | First morning walk |
+| Pictures | 🟢 ready, none made | True phenotype, painted and real, our watch mark, where our name goes | His tap |
+| Month's limit | 🟢 live | His own dial in the Picture Room | His to turn |
+| Papers EI-PPR-0011 to 0015 | DRAFT | AI doctor file, agreement, The Watch, movie shelf, nyht book opening | Two lookers each |
+| Committee email | HELD | Written, not sent | Names and his yes |
+| Talking princess, assistant, moving pictures | 🔴 not built | Prices read | One bedtime script |
+| Books at the printer | waiting | Opening pages written | His sign-in at KDP |
+| Frankenstein | waiting | Set at the real castle near Darmstadt | His pictures |
+| V Equation picture | waiting | It is his bumblebee picture, not a name for Blue Heart | The picture |
