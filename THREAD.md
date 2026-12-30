@@ -1,7 +1,7 @@
 # THYLORA — the whole thread (Lanes Board)
 
 Updated every session, in the same commit as the work (see `CLAUDE.md` §1).
-Last update: 2026-12-29 ET · custody 1062 / ledger 1062 · Monster Chasers has its own teller, town and night; Stillwall 48 floor plan; open questions come back until answered
+Last update: 2026-12-30 ET · custody 1067 / ledger 1067 · pictures match the time and carry our name; his office opens first; SyxLyt, furniture floor and Kypt Hall live
 
 | # | Lane | Where it lives | Status | Moved this session | Next action | Needs from Chairman |
 |---|---|---|---|---|---|---|
@@ -362,3 +362,18 @@ lives in the repo, not in a conversation.
 | Container homes | with Muusy | 🔴 joined with Stillwall, not redrawn yet | numbers file, then the drawing |
 | Our Christmas and the help day | `docs/WORLD-PACKETS-1066.md` §2 | tentative | his word |
 | Old newspapers | §3 | planned | first front page |
+
+## Custody 1067 lanes (Wed Dec 30 2026)
+
+| Lane | Status | What moved | Next |
+|---|---|---|---|
+| Pictures | 🟢 ready, none made | Match time and weather, our name in them, read it first | His tap |
+| SyxLyt (six lite) | 🟢 live to try | Five ways to say a text, 2,000-letter scene box, credits, both clocks | Customer sign-in draft by Monday, January 4 |
+| His hub | 🟢 live | Welcome, eight doors, open questions, warmer color | He picks a desk |
+| Furniture floor | 🟢 live | 14 real pieces, sizes, paint, both prices | A supplier who ships |
+| Kypt Hall | 🟢 live for him | Family shelf with a day to open | A door for families |
+| Names | 🟢 | SyxLyt, Tymberlode, Vyn Nysleh locked | His yes on the others |
+| Longlyte | 🟢 | Night of remembrance | Confirm December 21 |
+| Papers EI-PPR-0008 to 0010 | DRAFT | Made and sent | Two lookers each |
+| Behind the scenes video | waiting | First carrier seated: Lucasta Birdsong | A video maker connected |
+| Payments beside Shopify | waiting | Choices listed | An account he opens |

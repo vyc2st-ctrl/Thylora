@@ -1,9 +1,9 @@
 # THYLORA HEAD - SPINE FORWARD
-**Checked in:** 2026-12-30 17:13 UTC · **Supabase connector health:** NOT_CHECKED_BY_THIS_WORKFLOW — This GitHub report job does not measure the Supabase connector service health. · **GitHub Actions backend read:** READ_OK — 79 departments; aggregate count only, no department rows read
+**Checked in:** 2026-12-30 19:03 UTC · **Supabase connector health:** NOT_CHECKED_BY_THIS_WORKFLOW — This GitHub report job does not measure the Supabase connector service health. · **GitHub Actions backend read:** READ_OK — 79 departments; aggregate count only, no department rows read
 
 ## Where we left off
-`ec0f98e` on `claude/jolly-carson-1j3iyk` · 2026-12-30T14:57:41+00:00  
-Texts from our world, our own letters, TynyTyn, and laws L92 to L96 (custody 1065)
+`b197ca1` on `claude/jolly-carson-1j3iyk` · 2026-12-30T17:13:59+00:00  
+Custody 1066: laws L97 to L102, world packet, names with their sounds, lanes
 
 
 ## Data source boundary

@@ -373,3 +373,14 @@ Every agent confirms **LAWS-984** by number at check-in, beside LAWS-983.
 101. **Say how to say it.** Every new name comes with its sound in parentheses. Wyck is always spelled W-Y-C-K. A thing that gets a name he drops is renamed the same day.
 102. **Tell him how it will look before it's made.** For a painting of a real person: the materials, the pigments, the strokes, his yes and theirs. Her smile and her hair stay hers.
      A button does what it says. (House rule from Rook Solin.) Blue Heart was a label for three texts before anybody noticed it had never been done.
+
+## 25 · Chairman laws L103–L109 (custody 1067)
+
+103. **The picture is that hour.** Place, day, hour, weather and temperature all match. A film story goes where the film was really shot, and the team finds that out before he has to ask.
+104. **Our name is on something real in it.** A boat, a sign, a door. Our people wear our clothes. One time and place keeps one look, each picture is its own numbered view, and the look changes slowly with the fashion.
+     He reads what the picture maker is told before anything is made.
+105. **Credits every time.** Powered by our system, imagery by our studio, with the serial.
+106. **Nobody holds back their words.** The Chairman's words: "We don't gate nothing nobody say." A person's own words go out the way they wrote them.
+107. **Earth money first, then ours.** Every price shows both.
+108. **The Y stays the same in a family of names.** Vyn, not Van. Kypt Nyght, Kypt Hall. Say how it sounds.
+109. **Ask it plain.** Ask him the question, or bring the answer. Don't tell him about not knowing or not making it up.
