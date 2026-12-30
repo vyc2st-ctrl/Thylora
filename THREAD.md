@@ -348,3 +348,17 @@ lives in the repo, not in a conversation.
 | Rockefeller report | §4 | first pass | open the 2010 paper itself |
 | Eight place names | §5 | tentative | his ear |
 | Picks app, plan books, schools, tattoo, hotels, farm | Muusy holds them | Rook Solin checks | Muusy |
+
+## Custody 1066 lanes
+
+| Lane | Where | Status | Next |
+|---|---|---|---|
+| World texts, second edition | dashboard d09a55e | 🟢 live, checked signed out; signed in is his to open | his text from a real time, number 4 |
+| Pictures for the twelve times | scenes written | waiting | his tap in the Picture Room |
+| Syndyt by the month | store draft, landing page live | 🟢 draft; nobody can be charged | customer sign-in, draft January 4 |
+| Texts that speak | ITEM-1066-03 | not built | a voice sample |
+| Papers to file | EI-PPR-0005 to 0007, not in this repository | 🟢 sent, draft | two lookers |
+| Tynk coin | EI-PPR-0006 | drawn | two maker quotes |
+| Container homes | with Muusy | 🔴 joined with Stillwall, not redrawn yet | numbers file, then the drawing |
+| Our Christmas and the help day | `docs/WORLD-PACKETS-1066.md` §2 | tentative | his word |
+| Old newspapers | §3 | planned | first front page |

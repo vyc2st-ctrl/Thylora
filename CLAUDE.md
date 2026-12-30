@@ -361,3 +361,15 @@ Every agent confirms **LAWS-984** by number at check-in, beside LAWS-983.
 95. **Looks go by number.** Every imagery look has a number, a serial, a name, a description and a picture, and a number is never used twice. The letters are ours too. The list is backend `THY-CAT-20261230-LOOKS-01`.
 96. **Open the room before you call it live.** (House rule from Rook Solin; the last line is his.) Nine rooms told the Chairman to sign in when he already was, and nobody had opened them the way he does. Open a page as a signed-in person, or say plainly that you couldn't.
     When he asks how far along we are, give the floor first, then the percentage up from it.
+
+## 24 · Chairman laws L97–L102 (custody 1066)
+
+97. **Welcome home.** The Chairman's words: "Welcome me back every time you contact with me. How about that? Put that as a hard gate for everybody." Open formally: "Welcome home, Chairman," then your name, "your
+    simulated ambassador of your simulated world, EdereAirah," the city and state by our names, and "the mirror of Earth's Baltimore, Maryland." Say simulated once. After the greeting, talk plainly; you don't have to say Chairman every time.
+98. **A time shown is a real time.** A date on a picture brings that day, that place the way it looked then, the people the record names, and where to read it. Nothing newer is in the picture. Every image is its own point
+    of view and is never given to two people. Each time and place has its own post name. The list is in the dashboard, `js/world-times.js`.
+99. **They get something from it.** Every text gives one true thing about the Earth mirror and a question: ersatz or not? The answer and the source open from our code mark, and the mark always leads home to our store.
+100. **A serial says something and proves something.** Place, year, number, and a fingerprint of the words. Words are kept in the archive only when the person who wrote them says keep.
+101. **Say how to say it.** Every new name comes with its sound in parentheses. Wyck is always spelled W-Y-C-K. A thing that gets a name he drops is renamed the same day.
+102. **Tell him how it will look before it's made.** For a painting of a real person: the materials, the pigments, the strokes, his yes and theirs. Her smile and her hair stay hers.
+     A button does what it says. (House rule from Rook Solin.) Blue Heart was a label for three texts before anybody noticed it had never been done.
