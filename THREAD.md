@@ -333,3 +333,18 @@ lives in the repo, not in a conversation.
 | The doctor's report, edition 05 | not in this repository | written, held | his word on the exact text |
 | The Quiet Answer | `docs/WORLD-PACKETS-1058.md` §1 | five names, one tentative | his ear on the name |
 | One More Blanket | §3 | who knows first: the captain, working draft | his word |
+
+## Custody 1065 lanes
+
+| Lane | Where | Status | Next |
+|---|---|---|---|
+| Private files on the web address | dashboard d4d30fb, gate faa28135 | 🟢 closed and checked December 30 | old deployment addresses still to check |
+| Syndyt, texts from our world | dashboard 57e548c, gates fc12fc5a, 87f6ceea | 🟢 live; not yet sent from his own phone | his first one |
+| Nine rooms that turned him away | gate 6fae868a | 🟢 fixed: 28 of 28 pages start right, floor was 19 | open each one signed in |
+| Our own letters | dashboard `fonts/` | 🟢 five hands live | themes, then a keyboard |
+| Imagery looks by number | EI-PPR-0004, not in this repository | printed list ready, draft | pictures for 5, 7 and 8 |
+| TynyTyn and its coin | `docs/WORLD-PACKETS-1065.md` §3 | name locked; coin drafted | the read log |
+| Stillwall 48 | not in this repository | 🔴 he does not like the look | redo in our imagery |
+| Rockefeller report | §4 | first pass | open the 2010 paper itself |
+| Eight place names | §5 | tentative | his ear |
+| Picks app, plan books, schools, tattoo, hotels, farm | Muusy holds them | Rook Solin checks | Muusy |

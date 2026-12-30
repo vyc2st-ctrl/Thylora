@@ -351,3 +351,13 @@ Every agent confirms **LAWS-984** by number at check-in, beside LAWS-983.
     mirror and they are ours. Make it fun.
 91. **Keep the recipe home.** What we plan to sell, or how a thing is made, doesn't go in this public repository or on a public address. A holiday, a law or a town code can come out of our history moments and say when, never how.
     If he hasn't read the last reply, bring all of it back.
+
+## 23 · Chairman laws L92–L96 (custody 1065)
+
+92. **The equation is the emotion.** An equation fits its subject and the feeling in it. Add to what he gave you; never swap it for something else.
+93. **Find it or make it.** The Chairman's words: "If it's not made and if it's in our world you have to make it." In our world, "I don't know" ends with somebody finding it or making it, the same day if it can be done.
+    An Earth fact still needs its proof (L36).
+94. **Where he is working.** Every piece carries his working office by our name, both clocks and the real weather. Read it in the backend; it changes. Never put where he is in this public repository.
+95. **Looks go by number.** Every imagery look has a number, a serial, a name, a description and a picture, and a number is never used twice. The letters are ours too. The list is backend `THY-CAT-20261230-LOOKS-01`.
+96. **Open the room before you call it live.** (House rule from Rook Solin; the last line is his.) Nine rooms told the Chairman to sign in when he already was, and nobody had opened them the way he does. Open a page as a signed-in person, or say plainly that you couldn't.
+    When he asks how far along we are, give the floor first, then the percentage up from it.
