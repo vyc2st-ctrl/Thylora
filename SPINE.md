@@ -1,9 +1,9 @@
 # THYLORA HEAD - SPINE FORWARD
-**Checked in:** 2026-12-30 04:31 UTC · **Supabase connector health:** NOT_CHECKED_BY_THIS_WORKFLOW — This GitHub report job does not measure the Supabase connector service health. · **GitHub Actions backend read:** READ_OK — 79 departments; aggregate count only, no department rows read
+**Checked in:** 2026-12-30 05:03 UTC · **Supabase connector health:** NOT_CHECKED_BY_THIS_WORKFLOW — This GitHub report job does not measure the Supabase connector service health. · **GitHub Actions backend read:** READ_OK — 79 departments; aggregate count only, no department rows read
 
 ## Where we left off
-`d9d29d7` on `claude/jolly-carson-1j3iyk` · 2026-12-30T03:39:03+00:00  
-Custody 1062: right teller, open stills, Stillwall 48, questions return until answered
+`7151d6e` on `claude/jolly-carson-1j3iyk` · 2026-12-30T04:31:07+00:00  
+Stillwall Round doll house, laws L83-L87, custody 1063 packets
 
 
 ## Data source boundary
@@ -30,8 +30,8 @@ Research worker last ran 2026-12-26T16:52:35.318Z · 0 leads · 0 provider error
 ## Mathematics
 | Measure | Value |
 |---|---|
-| lanes total | 91 |
-| lanes waiting on chairman | 63 |
+| lanes total | 95 |
+| lanes waiting on chairman | 67 |
 | family seats named | 0 / 30 |
 | family percent named | 0 |
 | open research tasks | 30 |
@@ -47,7 +47,7 @@ Research worker last ran 2026-12-26T16:52:35.318Z · 0 leads · 0 provider error
 | revenue recorded | 0 |
 | payouts recorded | 0 |
 | images queued | 1 |
-| commits last 7 days | 54 |
+| commits last 7 days | 55 |
 | days since last commit | 0 |
 
 ## All lanes
@@ -138,12 +138,16 @@ Research worker last ran 2026-12-26T16:52:35.318Z · 0 leads · 0 provider error
 | 83 | The World Paper: twelve equations | 🟢 LIVE | Second look at EI-PPR-0001 and 0002; Edition 07 on stills | — |
 | 84 | Ready scenes in the Picture Room | 🟢 LIVE, no picture made | Read back the first one he makes | His tap |
 | 85 | Monster Chasers | 🟢 THIRD DRAFT | Two looks; storyboard | Is Jost Danyub the right name for the big man? |
-| 86 | Stillwall Round, the doll house | 🟢 WORKING, NOT LIVE | Steel, foundation, pipes, wires, side views, Earth engineer, second check on prices | Tie the house down, or let water in low? |
+| 86 | Stillwall Round, the doll house | REPLACED BY LANE 92 | Steel, foundation, pipes, wires, side views, Earth engineer, second check on prices | Tie the house down, or let water in low? |
 | 87 | Looking is part of the work (the weakness) | 🔴 98 waiting for a second look | Work the 98 down, oldest first | — |
 | 88 | Questions waiting on the Chairman | 🟢 LIVE | Bring the open ones back every reply | His answers |
 | 89 | Hearthwick and Plumbline Yard (our Lowe's and Home Depot) | 🟢 NAMED, TENTATIVE | First shelf through the goods gate; trademark search | His pick of the names |
 | 90 | Equations: Everybody Survives, the Nice Equation, the clean lens | 🟢 WRITTEN | He shows it to The Syx | — |
 | 91 | The health report, edition 07 | WRITTEN, HELD | Four pictures, a reader who works with blood, his word | — |
+| 92 | Stillwall 48, the real house | 🟢 DRAFT, NOT LIVE | Steel, foundation, price check, two looks | His word if he loves it, so it locks |
+| 93 | Tynymuur, the little world | 🟢 CREW NAMED, TENTATIVE | Time the first little house | His pick on the name |
+| 94 | Love lock and Kypt Nyght | 🟢 LOCK LIVE | Lock the next one the minute he says it | His pick on the name |
+| 95 | Dashboard housekeeping | HELD | One yes, then push | His yes |
 
 ## The world
 **Companies**

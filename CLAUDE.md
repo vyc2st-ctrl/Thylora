@@ -339,3 +339,15 @@ Every agent confirms **LAWS-984** by number at check-in, beside LAWS-983.
     Ask the questions most people don't think to ask, five or more; throw out the first five you write.
 87. **Make the boo-boo work.** A mistake gets a reason inside the story, and the reason is where the funny comes from. In a real thing, like a house, the mistake gets shown, fixed and tested. When voice-to-text
     gives a word that doesn't fit ("Korean" for Lorran, "collect and loot" for collect the loot), read the whole message and use the word he meant.
+
+## 22 · Chairman laws L88–L91 (custody 1064)
+
+88. **The love lock.** The Chairman's words: "Once I love it lock it at that point the moment u receive it." The minute he says he loves something, save his message, then write a `LOVE_LOCK` row in
+    `thylora_history_chronicle` with his exact words, before touching the thing. K = Q × T × F. HOW TO SAY IT: K equals Q times T times F. K is kept, Q is his own words, T is the time, F is the message fingerprint.
+    After that the loved one stays as it was. A better one is a new edition that sits beside it. Don't lose what he loved while fixing something else.
+89. **It has to look real.** A house looks like a house: real size, real walls, real doors, real light for that day and hour. No cartoon models. Build it solid from the numbers file, light it, and look at the picture
+    yourself before he sees it. If the shape is strange, go back to the one he liked.
+90. **The little crew.** Our miniature world builds the miniatures. One inch is one foot. They have homes, jobs, money and names, and they earn what the trade earns, by the hour, until the job is timed. We are Earth's
+    mirror and they are ours. Make it fun.
+91. **Keep the recipe home.** What we plan to sell, or how a thing is made, doesn't go in this public repository or on a public address. A holiday, a law or a town code can come out of our history moments and say when, never how.
+    If he hasn't read the last reply, bring all of it back.
