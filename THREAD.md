@@ -1,7 +1,7 @@
 # THYLORA — the whole thread (Lanes Board)
 
 Updated every session, in the same commit as the work (see `CLAUDE.md` §1).
-Last update: 2026-12-29 ET · custody 1061 / ledger 1061 · nothing blank leaves our world: twelve equations, a register, and two real looks
+Last update: 2026-12-29 ET · custody 1062 / ledger 1062 · Monster Chasers has its own teller, town and night; Stillwall 48 floor plan; open questions come back until answered
 
 | # | Lane | Where it lives | Status | Moved this session | Next action | Needs from Chairman |
 |---|---|---|---|---|---|---|
@@ -89,9 +89,10 @@ Last update: 2026-12-29 ET · custody 1061 / ledger 1061 · nothing blank leaves
 | 82 | **First post and January 1** | `docs/WORLD-PACKETS-1060.md` 5, 6 | **HELD** | Transmission 01 found as his first one | Source or change its health lines | Transmission 01 or the trip riddle first? |
 | 83 | **The World Paper: twelve equations** | `play/src/paper/paper.mjs` · `docs/WORLD-PACKETS-1061.md` · backend `thylora_papers` | 🟢 **LIVE** | Gate 19 of 19; register gives serials and both clocks; READY refuses without two looks | Second look at EI-PPR-0001 and 0002; Edition 07 on stills | — |
 | 84 | **Ready scenes in the Picture Room** | `/picture-room.html` · dashboard master `864dfd0` | 🟢 **LIVE, no picture made** | Six scenes written and waiting; a tap fills the box and makes nothing | Read back the first one he makes | His tap |
-| 85 | **Monster Chasers** | EI-PPR-0001 | **DRAFT, HELD ON TWO** | First paper on his own picture | Same badge in every hand | Yes to Orrin Tull? |
-| 86 | **Stillwall, the safe modular home (tentative)** | EI-PPR-0002 | **FIRST DRAWING** | Our own plan, seam, wind and water math, walk test | Tie-down design; Earth engineer | Lift with the water, or let it in low? |
+| 85 | **Monster Chasers** | EI-PPR-0001 edition 2 | **DRAFT, HELD ON TWO** | Mara Quill tells it in Yngolstat, November, after nine at night; picture open to see into | Matching badges; clothes of the right time | Yes to Orrin Tull and to Yngolstat? |
+| 86 | **Stillwall 48, the safe modular home (tentative)** | EI-PPR-0002 edition 2 | **FLOOR PLAN DRAWN** | 1,536 square feet, 3 beds, 2 baths, storm room used every day, chair test passed; Nadir Cole leads | Foundation, steel, plumbing, electric, Earth engineer | Tie it down, or let water in low? |
 | 87 | **Looking is part of the work (the weakness)** | L79 · backend register | 🔴 **98 waiting for a second look** | The paper door refuses a maker who grades itself | Work the 98 down, oldest first | — |
+| 88 | **Questions waiting on the Chairman** | backend `thylora_questions` · L80 | 🟢 **LIVE** | Nine open ones saved as rows | Bring them back every reply | His answers |
 
 ## Why the "one topic" problem kept coming back — and the fix
 Chat memory resets between sessions, so a promise made in chat dies with the chat.

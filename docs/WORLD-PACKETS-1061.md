@@ -52,3 +52,12 @@ The Chairman's design, turn 617: cement roof, thick prefab slabs, bolted, sealed
 - "Manufactured" and "modular" are two different rules. [Manufactured follows the federal HUD code; modular follows the state and local code](https://www.census.gov/help/topics/faq.what-is-the-difference-between-modular-manufactured-homes.html). The listing he sent wears both labels, so ask which one a given house is built to.
 
 Not settled: soil, footings, windows that take a storm, cost, and an engineer's stamp. Nobody builds from this drawing.
+
+## Second editions (custody 1062)
+
+- **Who tells it.** Monster Chasers is told by Mara Quill, Storykeeper, Story Works, in Yngolstat (tentative; Earth mirror Ingolstadt, where the student in Mary Shelley's book does his work), on a November night. Rook Solin presents.
+- **The gate got three new questions.** Where is this in our world? What is the light doing? Does the story have its own teller? Saying "simulated" more than once is now a zero, and so is a report whose still is too faded to see into.
+- **Stillwall 48 replaces the big plan.** 48 by 32 feet, 1,536 square feet, 3 bedrooms, 2 baths. The Still Room is the house bathroom, so it works every day. Six roof slabs of 8 by 32. Walls are three inches of concrete, four of foam, five of concrete. A middle wall cuts the roof's reach to 15 and a half feet: h = L ÷ 24, 186 ÷ 24 = 7.75, so eight inches is the starting thickness. Weight counted 510,886 pounds; sealed perfectly it floats at about 5.3 feet.
+- **Led by** Nadir Cole, Lead Occupant Survival Engineer. Still to draw before it can be sold: three more sides, foundation, steel and bolts, plumbing, electric, parts list, and then an Earth engineer.
+- **A house plan sells for** [$149 to $1,500 when the set is complete](https://www.costtobuildhouse.com/what-does-a-custom-house-plan-include), by one 2026 guide. The price of ours is the Chairman's.
+

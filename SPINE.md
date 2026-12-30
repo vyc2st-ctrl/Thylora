@@ -1,9 +1,9 @@
 # THYLORA HEAD - SPINE FORWARD
-**Checked in:** 2026-12-30 03:11 UTC · **Supabase connector health:** NOT_CHECKED_BY_THIS_WORKFLOW — This GitHub report job does not measure the Supabase connector service health. · **GitHub Actions backend read:** READ_OK — 79 departments; aggregate count only, no department rows read
+**Checked in:** 2026-12-30 03:37 UTC · **Supabase connector health:** NOT_CHECKED_BY_THIS_WORKFLOW — This GitHub report job does not measure the Supabase connector service health. · **GitHub Actions backend read:** READ_OK — 79 departments; aggregate count only, no department rows read
 
 ## Where we left off
-`f644cb9` on `claude/jolly-carson-1j3iyk` · 2026-12-30T03:10:34+00:00  
-The World Paper: twelve equations, checklist, two looks (custody 1061)
+`32a7818` on `claude/jolly-carson-1j3iyk` · 2026-12-30T03:11:50+00:00  
+House weight corrected after a second look (custody 1061)
 
 
 ## Data source boundary
@@ -30,8 +30,8 @@ Research worker last ran 2026-12-26T16:52:35.318Z · 0 leads · 0 provider error
 ## Mathematics
 | Measure | Value |
 |---|---|
-| lanes total | 87 |
-| lanes waiting on chairman | 61 |
+| lanes total | 88 |
+| lanes waiting on chairman | 62 |
 | family seats named | 0 / 30 |
 | family percent named | 0 |
 | open research tasks | 30 |
@@ -39,7 +39,7 @@ Research worker last ran 2026-12-26T16:52:35.318Z · 0 leads · 0 provider error
 | researchers total | 10 |
 | worker leads waiting review | 0 |
 | record collections | 127 |
-| tests defined | 135 |
+| tests defined | 138 |
 | migrations written | 13 |
 | migrations applied live | ≥1 verified; full repo inventory not audited |
 | world people | 14 |
@@ -47,7 +47,7 @@ Research worker last ran 2026-12-26T16:52:35.318Z · 0 leads · 0 provider error
 | revenue recorded | 0 |
 | payouts recorded | 0 |
 | images queued | 1 |
-| commits last 7 days | 52 |
+| commits last 7 days | 53 |
 | days since last commit | 0 |
 
 ## All lanes
@@ -137,9 +137,10 @@ Research worker last ran 2026-12-26T16:52:35.318Z · 0 leads · 0 provider error
 | 82 | First post and January 1 | HELD | Source or change its health lines | Transmission 01 or the trip riddle first? |
 | 83 | The World Paper: twelve equations | 🟢 LIVE | Second look at EI-PPR-0001 and 0002; Edition 07 on stills | — |
 | 84 | Ready scenes in the Picture Room | 🟢 LIVE, no picture made | Read back the first one he makes | His tap |
-| 85 | Monster Chasers | DRAFT, HELD ON TWO | Same badge in every hand | Yes to Orrin Tull? |
-| 86 | Stillwall, the safe modular home (tentative) | FIRST DRAWING | Tie-down design; Earth engineer | Lift with the water, or let it in low? |
+| 85 | Monster Chasers | DRAFT, HELD ON TWO | Matching badges; clothes of the right time | Yes to Orrin Tull and to Yngolstat? |
+| 86 | Stillwall 48, the safe modular home (tentative) | FLOOR PLAN DRAWN | Foundation, steel, plumbing, electric, Earth engineer | Tie it down, or let water in low? |
 | 87 | Looking is part of the work (the weakness) | 🔴 98 waiting for a second look | Work the 98 down, oldest first | — |
+| 88 | Questions waiting on the Chairman | 🟢 LIVE | Bring them back every reply | His answers |
 
 ## The world
 **Companies**

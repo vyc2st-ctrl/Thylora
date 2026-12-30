@@ -44,13 +44,16 @@ export function paperGate(p, html, fileSha) {
   for (const w of ['EdereAirah', p.house?.city, p.house?.mirror]) if (!shown(w)) z('HOUSE', `${w || 'a place name'} is not printed`);
   if (!/data-mark=/.test(html)) z('HOUSE', 'our mark is missing');
   if (!shown(p.voice?.who) || !shown(p.voice?.job)) z('VOICE', 'the one talking does not give a name and a job');
-  if (!/simulated/i.test(text)) z('VOICE', 'it does not say they are simulated');
+  const said = (text.match(/simulat/gi) || []).length;
+  if (!said) z('VOICE', 'it does not say they are simulated');
+  if (said > 1) z('VOICE', `it says simulated ${said} times. Once is honest, more is selling`);
+  if (p.kind === 'report' && p.acted_by !== undefined && (!shown(p.acted_by) || p.acted_by === p.voice?.who)) z('VOICE', 'the story needs its own teller, by name');
   need('KEY', p.key, [['for', 'nobody is named as the reader'], ['last', 'the last thing between them was not read'], ['why', 'no reason it is coming to them now']]);
   if (p.kind === 'report') { const r = reportGate(html); r.zeros.forEach((q) => z('PROOF', q)); } else if (!has(p.story)) z('PROOF', 'no real story of his is behind it');
   if (!pages.length || !stills.length) for (const k of ['SUBJECT', 'MOMENT', 'PURPOSE', 'THREAD', 'TRUTH']) z(k, 'there is no still of our world');
   pages.forEach((g, i) => { const s = p.stills?.[g.still]; if (!s) z('SUBJECT', `page ${i + 1} is blank`); else if (!has(g.subject) || s.subject !== g.subject) z('SUBJECT', `page ${i + 1} is about ${g.subject}, the still is about ${s.subject}`); if (s && !html.includes(`data-still="${g.still}"`)) z('SUBJECT', `page ${i + 1} never prints its still`); });
   for (const s of stills) {
-    need('MOMENT', s.moment, [['person', 'nobody is named'], ['job', 'the person has no job'], ['doing', 'nobody is doing anything'], ['before', 'nothing happened before it'], ['after', 'nothing happens after it'], ['hour', 'no hour']]);
+    need('MOMENT', s.moment, [['place', 'no place in our world'], ['light', 'nobody said what the light is doing'], ['person', 'nobody is named'], ['job', 'the person has no job'], ['doing', 'nobody is doing anything'], ['before', 'nothing happened before it'], ['after', 'nothing happens after it'], ['hour', 'no hour']]);
     if (s.posed !== false) z('MOMENT', 'nobody checked if they are posing');
     const obj = s.objects || [], jobs = obj.map((o) => String(o.job ?? '').trim().toLowerCase());
     if (obj.length < 3) z('PURPOSE', 'fewer than three things are listed');
@@ -62,6 +65,8 @@ export function paperGate(p, html, fileSha) {
     if (s.acted !== false && !/data-band="our-telling"/.test(html)) z('TRUTH', 'the acted part is not marked');
   }
   const worst = p.inks?.length && p.veil ? Math.min(...p.inks.map((i) => worstContrast(i, p.veil))) : 0;
+  if (p.open !== undefined && !(p.open >= 0.3 && p.open <= 0.6)) z('READ', 'an open still needs three to six tenths of the page');
+  if (p.kind === 'report' && p.open === undefined && p.veil?.alpha > 0.7) z('READ', 'the still is too faded to see into');
   if (!(worst >= 7)) z('READ', `the worst spot is ${worst.toFixed(1)} to 1, and it needs 7`);
   const eyes = new Set((p.eyes || []).filter((e) => has(e.who) && has(e.saw) && fileSha && e.sha256 === fileSha && e.who.toLowerCase() !== String(p.maker).toLowerCase()).map((e) => e.who.toLowerCase()));
   if (eyes.size < 2) z('EYES', `${eyes.size} of 2 people looked at this exact file`);
@@ -69,13 +74,16 @@ export function paperGate(p, html, fileSha) {
   return { result: zeros.length ? 'HOLD' : 'PASS', count: Object.values(ones).reduce((a, b) => a + b, 0), ones, worst_contrast: Number(worst.toFixed(2)), zeros: zeros.map(([k, w]) => `${k}: ${w}`) };
 }
 const esc = (s) => String(s ?? '').replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]);
-const MARK = '<svg data-mark="EI" viewBox="0 0 48 48" width="34" height="34"><circle cx="24" cy="24" r="22" fill="none" stroke="#175cd3" stroke-width="2.4"/><text x="24" y="31" text-anchor="middle" font-family="Liberation Serif,Georgia,serif" font-size="20" fill="#175cd3">E<tspan font-size="12" dy="4">V</tspan></text></svg>';
+const MARK = (c = '#175cd3') => '<svg data-mark="EI" viewBox="0 0 48 48" width="34" height="34"><circle cx="24" cy="24" r="22" fill="none" stroke="#175cd3" stroke-width="2.4"/><text x="24" y="31" text-anchor="middle" font-family="Liberation Serif,Georgia,serif" font-size="20" fill="#175cd3">E<tspan font-size="12" dy="4">V</tspan></text></svg>'.replaceAll('#175cd3', c);
+const deep = (v, a) => `rgba(${rgb(v.color).join(',')},${a})`;
+/** open: that much of the page from the top shows the still nearly bare, so the reader can see into it. The words start under it, on the full veil. */
+const openCss = (p, h) => { const c = p.veil, at = p.open * 100; return `.veil{opacity:1;background:linear-gradient(${deep(c, c.alpha)} 0,${deep(c, c.alpha)} .92in,${deep(c, 0)} 1.35in,${deep(c, 0)} ${at - 9}%,${deep(c, c.alpha)} ${at}%)}.main{padding-top:${(p.open * h - 0.98).toFixed(2)}in}`; };
 /** Every page carries its own still under a veil, with the stamp, house, serial and page number on it. wide: 11 by 8.5. */
 export function paperHtml(p, bodies, stillSrc) {
   const [w, h] = p.wide ? [11, 8.5] : [8.5, 11];
   const css = `@page{size:${w}in ${h}in;margin:0}*{box-sizing:border-box}body{margin:0;color:${p.inks[0]};font:11.4pt/1.42 "Liberation Serif",Georgia,serif}.sheet{position:relative;width:${w}in;height:${h}in;overflow:hidden;break-after:page;padding:.42in .6in .4in;display:flex;flex-direction:column}.sheet:last-child{break-after:auto}.still{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}.veil{position:absolute;inset:0;background:${p.veil.color};opacity:${p.veil.alpha}}.on{position:relative;flex:1;display:flex;flex-direction:column;min-height:0}.top{display:flex;gap:.14in;align-items:center;border-bottom:1.3pt solid ${p.inks[0]};padding-bottom:.08in;font:8.6pt/1.4 "Liberation Sans",Arial,sans-serif}.top b{font-size:10.5pt}.top div:last-child{margin-left:auto;text-align:right}.main{flex:1;min-height:0}.foot{display:flex;justify-content:space-between;gap:.2in;border-top:.7pt solid ${p.inks[0]};padding-top:.06in;font:8pt "Liberation Mono",Courier,monospace}`;
-  const pages = p.pages.map((g, i) => `<div class="sheet"><img class="still" data-still="${esc(g.still)}" src="${esc(stillSrc[g.still])}" alt="${esc(p.stills[g.still]?.says)}"><div class="veil"></div><div class="on"><div class="top">${MARK}<div><b>${esc(p.house.office)}</b><br>${esc(p.house.street)}, ${esc(p.house.city)}, ${esc(p.house.state)}, EdereAirah · Earth mirror: ${esc(p.house.mirror)}</div><div>${esc(p.ea_time)}<br>${esc(p.earth_time)}</div></div><div class="main">${bodies[i]}</div><div class="foot"><span>${esc(p.serial)} · Edition ${esc(p.edition)}</span><span>${(p.tags || []).map(esc).join(' · ')}</span><span>Page ${i + 1} of ${p.pages.length}</span></div></div></div>`).join('');
-  return `<!doctype html><html lang="en"><meta charset="utf-8"><title>${esc(p.title)}</title><style>${css}${p.css || ''}</style><body>${pages}</body></html>`;
+  const pages = p.pages.map((g, i) => `<div class="sheet"><img class="still" data-still="${esc(g.still)}" src="${esc(stillSrc[g.still])}" alt="${esc(p.stills[g.still]?.says)}"><div class="veil"></div><div class="on"><div class="top">${MARK(p.mark)}<div><b>${esc(p.house.office)}</b><br>${esc(p.house.street)}, ${esc(p.house.city)}, ${esc(p.house.state)}, EdereAirah · Earth mirror: ${esc(p.house.mirror)}</div><div>${esc(p.ea_time)}<br>${esc(p.earth_time)}</div></div><div class="main">${bodies[i]}</div><div class="foot"><span>${esc(p.serial)} · Edition ${esc(p.edition)}</span><span>${(p.tags || []).map(esc).join(' · ')}</span><span>Page ${i + 1} of ${p.pages.length}</span></div></div></div>`).join('');
+  return `<!doctype html><html lang="en"><meta charset="utf-8"><title>${esc(p.title)}</title><style>${css}${p.open ? openCss(p, h) : ''}${p.css || ''}</style><body>${pages}</body></html>`;
 }
 /** The same paper as an email. Mail apps drop pictures behind words, so the still sits on top, whole, and the words go under it on our cream. */
 export function emailHtml(p, body, stillUrl) {

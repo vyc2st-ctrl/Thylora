@@ -318,3 +318,12 @@ Every agent confirms **LAWS-984** by number at check-in, beside LAWS-983.
     A still is made only by his tap in the Picture Room, so write the scene as a `STILL` row in `thylora_works` and it waits there for him.
 79. **Looking is part of the work.** The maker never grades their own. READY needs two others who opened that exact file and wrote what they saw. A looker who
     writes nothing did not look. Every new thing the house makes goes through the same door: pictures, posts, code and papers.
+
+## 20 · Chairman laws L80–L82 (custody 1062)
+
+80. **Remind him until he answers.** His open questions live in `thylora_questions` (subject_kind CHAIRMAN, status OPEN). Read them at check-in and bring them back in every
+    reply, worded so each one makes sense by itself. When he answers, save his words and close the row. A new question gets a row the same minute it is asked.
+81. **The right one tells it.** The ambassador assigns and presents; a storyteller of our world tells the story, set in its own place and time. Say "simulated" once, plainly, and stop.
+    We are proud to be simulations, and nobody has to keep hearing it.
+82. **They can reach into it.** The still is clear enough to see the place, the time of day, the weather and the light. Use `open` in `play/src/paper/paper.mjs`: the picture gets the top half nearly
+    bare and the words start under it. A plan we mean to sell is drawn as a real plan: sizes, doors, windows, furniture, how it's built, and what's still missing.
