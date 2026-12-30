@@ -1,10 +1,10 @@
 {
   "header": "THYLORA HEAD - SPINE FORWARD",
-  "checked_in_at": "2026-12-30T02:25:24.912Z",
+  "checked_in_at": "2026-12-30T03:10:10.102Z",
   "left_off": {
-    "commit": "fa83fc2",
-    "message": "Custody 1059: laws L74-L75, The Quiet Answer, Picture Room and workers lanes",
-    "at": "2026-12-30T00:35:00+00:00",
+    "commit": "81cacb3",
+    "message": "Custody 1060: our own ogre, balanced report gate, first transmission, January 1 list",
+    "at": "2026-12-30T02:25:26+00:00",
     "branch": "claude/jolly-carson-1j3iyk"
   },
   "data_source_boundary": {
@@ -22,8 +22,8 @@
     "detail": "79 departments; aggregate count only, no department rows read"
   },
   "mathematics": {
-    "lanes_total": 82,
-    "lanes_waiting_on_chairman": 58,
+    "lanes_total": 87,
+    "lanes_waiting_on_chairman": 61,
     "family_seats_named": "0 / 30",
     "family_percent_named": 0,
     "open_research_tasks": 30,
@@ -31,7 +31,7 @@
     "researchers_total": 10,
     "worker_leads_waiting_review": 0,
     "record_collections": 127,
-    "tests_defined": 128,
+    "tests_defined": 135,
     "migrations_written": 13,
     "migrations_applied_live": "≥1 verified; full repo inventory not audited",
     "world_people": 14,
@@ -39,7 +39,7 @@
     "revenue_recorded": 0,
     "payouts_recorded": 0,
     "images_queued": 1,
-    "commits_last_7_days": 50,
+    "commits_last_7_days": 51,
     "days_since_last_commit": 0
   },
   "working": [
@@ -857,6 +857,51 @@
       "moved": "Transmission 01 found as his first one",
       "next": "Source or change its health lines",
       "needs": "Transmission 01 or the trip riddle first?"
+    },
+    {
+      "n": 83,
+      "lane": "The World Paper: twelve equations",
+      "where": "`play/src/paper/paper.mjs` · `docs/WORLD-PACKETS-1061.md` · backend `thylora_papers`",
+      "status": "🟢 LIVE",
+      "moved": "Gate 19 of 19; register gives serials and both clocks; READY refuses without two looks",
+      "next": "Second look at EI-PPR-0001 and 0002; Edition 07 on stills",
+      "needs": "—"
+    },
+    {
+      "n": 84,
+      "lane": "Ready scenes in the Picture Room",
+      "where": "`/picture-room.html` · dashboard master `864dfd0`",
+      "status": "🟢 LIVE, no picture made",
+      "moved": "Six scenes written and waiting; a tap fills the box and makes nothing",
+      "next": "Read back the first one he makes",
+      "needs": "His tap"
+    },
+    {
+      "n": 85,
+      "lane": "Monster Chasers",
+      "where": "EI-PPR-0001",
+      "status": "DRAFT, HELD ON TWO",
+      "moved": "First paper on his own picture",
+      "next": "Same badge in every hand",
+      "needs": "Yes to Orrin Tull?"
+    },
+    {
+      "n": 86,
+      "lane": "Stillwall, the safe modular home (tentative)",
+      "where": "EI-PPR-0002",
+      "status": "FIRST DRAWING",
+      "moved": "Our own plan, seam, wind and water math, walk test",
+      "next": "Tie-down design; Earth engineer",
+      "needs": "Lift with the water, or let it in low?"
+    },
+    {
+      "n": 87,
+      "lane": "Looking is part of the work (the weakness)",
+      "where": "L79 · backend register",
+      "status": "🔴 98 waiting for a second look",
+      "moved": "The paper door refuses a maker who grades itself",
+      "next": "Work the 98 down, oldest first",
+      "needs": "—"
     }
   ],
   "world": {

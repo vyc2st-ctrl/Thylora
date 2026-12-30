@@ -1,9 +1,9 @@
 # THYLORA HEAD - SPINE FORWARD
-**Checked in:** 2026-12-30 02:25 UTC · **Supabase connector health:** NOT_CHECKED_BY_THIS_WORKFLOW — This GitHub report job does not measure the Supabase connector service health. · **GitHub Actions backend read:** READ_OK — 79 departments; aggregate count only, no department rows read
+**Checked in:** 2026-12-30 03:10 UTC · **Supabase connector health:** NOT_CHECKED_BY_THIS_WORKFLOW — This GitHub report job does not measure the Supabase connector service health. · **GitHub Actions backend read:** READ_OK — 79 departments; aggregate count only, no department rows read
 
 ## Where we left off
-`fa83fc2` on `claude/jolly-carson-1j3iyk` · 2026-12-30T00:35:00+00:00  
-Custody 1059: laws L74-L75, The Quiet Answer, Picture Room and workers lanes
+`81cacb3` on `claude/jolly-carson-1j3iyk` · 2026-12-30T02:25:26+00:00  
+Custody 1060: our own ogre, balanced report gate, first transmission, January 1 list
 
 
 ## Data source boundary
@@ -30,8 +30,8 @@ Research worker last ran 2026-12-26T16:52:35.318Z · 0 leads · 0 provider error
 ## Mathematics
 | Measure | Value |
 |---|---|
-| lanes total | 82 |
-| lanes waiting on chairman | 58 |
+| lanes total | 87 |
+| lanes waiting on chairman | 61 |
 | family seats named | 0 / 30 |
 | family percent named | 0 |
 | open research tasks | 30 |
@@ -39,7 +39,7 @@ Research worker last ran 2026-12-26T16:52:35.318Z · 0 leads · 0 provider error
 | researchers total | 10 |
 | worker leads waiting review | 0 |
 | record collections | 127 |
-| tests defined | 128 |
+| tests defined | 135 |
 | migrations written | 13 |
 | migrations applied live | ≥1 verified; full repo inventory not audited |
 | world people | 14 |
@@ -47,7 +47,7 @@ Research worker last ran 2026-12-26T16:52:35.318Z · 0 leads · 0 provider error
 | revenue recorded | 0 |
 | payouts recorded | 0 |
 | images queued | 1 |
-| commits last 7 days | 50 |
+| commits last 7 days | 51 |
 | days since last commit | 0 |
 
 ## All lanes
@@ -135,6 +135,11 @@ Research worker last ran 2026-12-26T16:52:35.318Z · 0 leads · 0 provider error
 | 80 | Reports, our world first | 🟢 GATED | Use it on every report | Read Edition 06 |
 | 81 | The Quiet Answer · One More Blanket | 🟢 NAME LOCKED / story told plain | Trademark check; full script | Who knows first on the boat |
 | 82 | First post and January 1 | HELD | Source or change its health lines | Transmission 01 or the trip riddle first? |
+| 83 | The World Paper: twelve equations | 🟢 LIVE | Second look at EI-PPR-0001 and 0002; Edition 07 on stills | — |
+| 84 | Ready scenes in the Picture Room | 🟢 LIVE, no picture made | Read back the first one he makes | His tap |
+| 85 | Monster Chasers | DRAFT, HELD ON TWO | Same badge in every hand | Yes to Orrin Tull? |
+| 86 | Stillwall, the safe modular home (tentative) | FIRST DRAWING | Tie-down design; Earth engineer | Lift with the water, or let it in low? |
+| 87 | Looking is part of the work (the weakness) | 🔴 98 waiting for a second look | Work the 98 down, oldest first | — |
 
 ## The world
 **Companies**

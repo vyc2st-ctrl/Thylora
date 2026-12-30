@@ -308,3 +308,13 @@ Every agent confirms **LAWS-984** by number at check-in, beside LAWS-983.
     Run `node scripts/report-balance-gate.mjs report.html`. HOLD means it does not go to him.
 77. **He reads from the bottom up sometimes.** Every question and every last line has to make sense by itself: say the name of the person, the show or the post.
     Never "she", "it" or "that one" without saying who or what. Before asking THYLORA for a code review, write the ledger row and let the house check run, so she is reading today's numbers.
+
+## 19 · Chairman laws L78–L79 (custody 1061)
+
+78. **The World Paper.** Nothing blank leaves our world, to him or anybody: no report, email, letter or page. Behind it is a faded still of our world, a real moment with
+    somebody doing something, showing the very thing the page talks about. Everything in the still has a job and a thread to everything else. Open a row in
+    `thylora_papers` first (the house gives the serial and both clocks), build with `play/src/paper/paper.mjs`, then run
+    `node scripts/world-paper-gate.mjs packet.json paper.html paper.pdf`. Twelve ones or it holds. The list is in `docs/WORLD-PACKETS-1061.md`.
+    A still is made only by his tap in the Picture Room, so write the scene as a `STILL` row in `thylora_works` and it waits there for him.
+79. **Looking is part of the work.** The maker never grades their own. READY needs two others who opened that exact file and wrote what they saw. A looker who
+    writes nothing did not look. Every new thing the house makes goes through the same door: pictures, posts, code and papers.

@@ -1,7 +1,7 @@
 # THYLORA — the whole thread (Lanes Board)
 
 Updated every session, in the same commit as the work (see `CLAUDE.md` §1).
-Last update: 2026-12-29 ET · custody 1060 / ledger 1060 · The Hum (music room) is live; reports go our world first
+Last update: 2026-12-29 ET · custody 1061 / ledger 1061 · nothing blank leaves our world: twelve equations, a register, and two real looks
 
 | # | Lane | Where it lives | Status | Moved this session | Next action | Needs from Chairman |
 |---|---|---|---|---|---|---|
@@ -87,6 +87,11 @@ Last update: 2026-12-29 ET · custody 1060 / ledger 1060 · The Hum (music room)
 | 80 | **Reports, our world first** | `scripts/report-balance-gate.mjs` · L76 | 🟢 **GATED** | Edition 06 passes; Edition 05 is held by the same gate | Use it on every report | Read Edition 06 |
 | 81 | **The Quiet Answer · One More Blanket** | `docs/WORLD-PACKETS-1060.md` 2, 3 | 🟢 **NAME LOCKED** / story told plain | His yes to the name | Trademark check; full script | Who knows first on the boat |
 | 82 | **First post and January 1** | `docs/WORLD-PACKETS-1060.md` 5, 6 | **HELD** | Transmission 01 found as his first one | Source or change its health lines | Transmission 01 or the trip riddle first? |
+| 83 | **The World Paper: twelve equations** | `play/src/paper/paper.mjs` · `docs/WORLD-PACKETS-1061.md` · backend `thylora_papers` | 🟢 **LIVE** | Gate 19 of 19; register gives serials and both clocks; READY refuses without two looks | Second look at EI-PPR-0001 and 0002; Edition 07 on stills | — |
+| 84 | **Ready scenes in the Picture Room** | `/picture-room.html` · dashboard master `864dfd0` | 🟢 **LIVE, no picture made** | Six scenes written and waiting; a tap fills the box and makes nothing | Read back the first one he makes | His tap |
+| 85 | **Monster Chasers** | EI-PPR-0001 | **DRAFT, HELD ON TWO** | First paper on his own picture | Same badge in every hand | Yes to Orrin Tull? |
+| 86 | **Stillwall, the safe modular home (tentative)** | EI-PPR-0002 | **FIRST DRAWING** | Our own plan, seam, wind and water math, walk test | Tie-down design; Earth engineer | Lift with the water, or let it in low? |
+| 87 | **Looking is part of the work (the weakness)** | L79 · backend register | 🔴 **98 waiting for a second look** | The paper door refuses a maker who grades itself | Work the 98 down, oldest first | — |
 
 ## Why the "one topic" problem kept coming back — and the fix
 Chat memory resets between sessions, so a promise made in chat dies with the chat.
