@@ -47,7 +47,7 @@ The Chairman's design, turn 617: cement roof, thick prefab slabs, bolted, sealed
 
 - Eight inch concrete at 150 pounds a cubic foot weighs 100 pounds a square foot. One roof slab is 32,000 pounds.
 - q = 0.00256 × V². At 250 miles an hour, 160 pounds a square foot. The slab's weight does not hold it. The bolts do. FEMA uses [250 miles an hour for home safe rooms](https://basc.pnnl.gov/resource-guides/safe-rooms-and-storm-shelters).
-- d = W ÷ (62.4 × A). 814,400 pounds over 2,560 square feet floats in about 5.1 feet of water if it is sealed perfectly. It has to be tied down, or let water in low on purpose.
+- d = W ÷ (62.4 × A). 856,000 pounds over 2,560 square feet floats in about 5.4 feet of water if it is sealed perfectly. It has to be tied down, or let water in low on purpose.
 - The poured seam has an Earth cousin: [bridge builders pour a very strong concrete between slabs](https://www.fhwa.dot.gov/publications/research/infrastructure/structures/hpc/12042/index.cfm).
 - "Manufactured" and "modular" are two different rules. [Manufactured follows the federal HUD code; modular follows the state and local code](https://www.census.gov/help/topics/faq.what-is-the-difference-between-modular-manufactured-homes.html). The listing he sent wears both labels, so ask which one a given house is built to.
 
