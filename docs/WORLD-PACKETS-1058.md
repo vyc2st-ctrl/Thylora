@@ -4,8 +4,11 @@ Four ideas came in one message. Each one has its own page, its own keeper's seat
 
 ## 1 · The show where he asks and the answer walks in behind him
 
-**Names:** WHERE'D YOU GET THAT? (working pick) · WHO TOLD YOU THAT? · BEFORE THAT · ASK ME ON THE WAY · WHAT WAS THERE FIRST?
-The working pick is the question that inherited thinking can't answer.
+**Names (custody 1059):** THE QUIET ANSWER (tentative) · WHO HELD THE PEN · BEFORE THE ONE BEFORE · PAPER DON'T REMEMBER · THE LAMP ON THE RAIL
+*The Quiet Answer* is his own boat (log 479), so the name comes from our world. He asks out loud and the answer comes up quiet behind him. One search each found no Earth show by these exact names. A nearby one exists, *The Quiet Question*. A trademark check is still owed.
+The first pick, WHERE'D YOU GET THAT?, is out. He said it sounds like somebody else's show.
+
+**His rule for the show (custody 1059):** "If I don't know something, I'd let you know I don't know, and I will find out." He says it on camera. Whatever he didn't know goes on a list at the end of that show, and the next show opens with what he found.
 
 **His idea, as he gave it:** his avatar narrates. He's always on the way somewhere: a plane, one of his boats, his chateau. Something came up in the news on Earth. He asks a question, and what he asks about happens behind him. The question sits at the bottom of the screen. The books show where the answer is. Some shows take one day and go through it.
 
@@ -107,6 +110,8 @@ A ship goes down off Port Saffron. A supply boat picks people up all night. In t
 What nobody asks until the end: if she handed the baby up, where is the baby?
 
 The question it leaves: how many people have to say it didn't happen before you stop counting?
+
+**Who knows first (custody 1059, he wasn't sure, so this is a working draft):** The captain. He reached down in the dark and somebody handed him a baby. He said, "I've got it. I'm coming back for you." When he looked again she was gone. The baby is asleep below in the nineteenth blanket. He keeps saying there was no woman, because he's the one who told her he was coming back. We find out when the girl does.
 
 **Branches:** the picture · a radio play, all sound and water · a book told by the blanket · a stage play in one small boat.
 

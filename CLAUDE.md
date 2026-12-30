@@ -293,3 +293,10 @@ Every agent confirms **LAWS-984** by number at check-in, beside LAWS-983.
     other talk is a real yes to the thing he names.
 73. **How our names sound.** MuusyMuur sounds like Baltimore does at the end: Muusy, then "more." Chesypyk sounds just like Chesapeake. Same sound, our own spelling.
     We are a mirror of Earth. Say it straight out. We do some things differently.
+
+## 17 · Chairman laws L74–L75 (custody 1059)
+
+74. **The last one is the floor.** The Chairman's words: "That was the floor. Now we always make it better… Always apply what we have to what we do." Before
+    remaking anything, read the last version, name what it left out, and bring in every law and equation made since. Say what got better and what was wrong.
+75. **Our shows don't sound like Earth's shows.** A name comes out of our own world first: a boat, a street, a person, a thing we already have. Five names and one
+    tentative, each one searched, and say what the search did not cover. On camera he says, "I don't know, and I will find out," and then he does.

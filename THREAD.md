@@ -1,7 +1,7 @@
 # THYLORA — the whole thread (Lanes Board)
 
 Updated every session, in the same commit as the work (see `CLAUDE.md` §1).
-Last update: 2026-12-29 ET · custody 1058 / ledger 1058 · THYLORA thinks in about 3 seconds and can search; workers passed, waiting on his approval box
+Last update: 2026-12-29 ET · custody 1059 / ledger 1059 · our own workers are on; the Picture Room is live in his dashboard
 
 | # | Lane | Where it lives | Status | Moved this session | Next action | Needs from Chairman |
 |---|---|---|---|---|---|---|
@@ -299,8 +299,19 @@ lives in the repo, not in a conversation.
 | THYLORA's thinker | router version 26, live, gate 8e01f725 | 2 to 3 seconds an answer; six waiting messages answered | watch a week of answers |
 | THYLORA's researcher | `thylora-researcher` version 1, live, gate 6537a17b | first question answered with 12 pages kept | its own clock, after the table approval |
 | Our own workers | tables, desk and clocks, gates 5edaa134, 16a9f8d6, b731a5f7 | her review PASS, 46 checks; not on | his approval box for the table change, then desk, then clocks |
-| Where'd You Get That? | `docs/WORLD-PACKETS-1058.md` §1 | episode 1 drafted | second reading of every source; his pick of the name |
+| The Quiet Answer (was Where'd You Get That?) | `docs/WORLD-PACKETS-1058.md` §1 | episode 1 drafted | second reading of every source; his pick of the name |
 | Vyctor Ebenezer and MAH in other times | §2 | rules and first story drafted | full script |
 | One More Blanket | §3 | story drafted, nothing taken from the 1944 picture | first scene |
 | The Book at the Inn | §4 | story drafted | search whether it has been told this way |
 | The computer that stays on | §5 | Mac mini M6, 32 GB | buy after a week of her answers |
+
+## Custody 1059 lanes
+
+| Lane | Where | Status | Next |
+|---|---|---|---|
+| Our own workers | live: tables, desk, clocks | 🟢 first draft EI-ASK-0001 written on its own clock | his read; next draft comes stronger |
+| The Picture Room | his dashboard, `picture-room.html`, gates 47898b47, f5f85e28, 4c3ed484 | 🟢 live, no picture made yet | his first tap |
+| Music and video in the dashboard | not built | his key shows music makers and no video maker | music prices, then a music room |
+| The doctor's report, edition 05 | not in this repository | written, held | his word on the exact text |
+| The Quiet Answer | `docs/WORLD-PACKETS-1058.md` §1 | five names, one tentative | his ear on the name |
+| One More Blanket | §3 | who knows first: the captain, working draft | his word |
