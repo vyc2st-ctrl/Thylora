@@ -1,7 +1,7 @@
 # THYLORA — the whole thread (Lanes Board)
 
 Updated every session, in the same commit as the work (see `CLAUDE.md` §1).
-Last update: 2026-12-30 ET · custody 1069 / ledger 1069 · Passport stamp on every text, our own faces and feelings, questions asked one at a time, the poster wall, three drafts
+Last update: 2026-12-30 ET · custody 1070 / ledger 1070 · Pass the Lyht, the picture fee and the way in, drafted and tested
 
 | # | Lane | Where it lives | Status | Moved this session | Next action | Needs from Chairman |
 |---|---|---|---|---|---|---|
@@ -411,3 +411,12 @@ lives in the repo, not in a conversation.
 | A Better Call | HELD EI-PPR-0018 | Reading, then his yes | Yes to the exact words |
 | Share for bringing a buyer | Recommended | Write it into the store | Yes or a different number |
 | Subscription against picture cost | Worked out | Build it with sign-in | Yes to the plan |
+
+## Custody 1070 lanes (Wed Dec 30 2026, evening ET · EA Day 158)
+
+| Lane | Status | Next | Needs from Chairman |
+|---|---|---|---|
+| Pass the Lyht (friends share) | Draft, tested, not live | Build into customer sign-in | Yes to the steps |
+| Picture fee by where, when, period | Draft, tested, not live | Show it before anybody pays | Yes to the fee |
+| The way in | Draft | Put it on the clearance page | Yes to the three things |
+| Store products switched on | 🔴 None are active | Cost to make on each one, then switch on the finished ones | — |

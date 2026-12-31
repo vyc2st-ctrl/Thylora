@@ -408,3 +408,10 @@ Every agent confirms **LAWS-984** by number at check-in, beside LAWS-983.
 122. **His words are stories.** Read every message for movies, books and news, and take each one further than where he stopped. Each gets its own page.
 123. **Four feet is four feet.** A foot, a pound and the way things fall are the same in both worlds. Every object in a picture has a real height, width and depth.
      Somebody else reads it before it goes live. (House rule from Rook Solin.) On 1069 a second reader found twelve things the maker and all the tests had missed.
+
+## 28 · Chairman laws L124–L126 (custody 1070)
+
+124. **Small, then it grows.** Somebody who invites a friend earns a small share when that friend really buys, and it grows as friends bring friends. The Chairman's words: "Let's make it really small and let it grow." It is a share of what's
+     left after costs, never paid for signing up, never more than two people deep, and never paid to a child. Steps are in backend `PLAN-1070-01` and wait on his yes.
+125. **Money never opens the door.** Selling grows a share. Getting into our world takes somebody here asking for you by name, something you gave that we kept, and coming back to help somebody else. He still gives the clearance (L111).
+126. **The fee goes by where, when and the time period.** Say why it costs what it costs: each one is work for our researchers. Backend `PLAN-1070-02`.
